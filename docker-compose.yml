@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 Tyson Lee Swetnam
+# SPDX-License-Identifier: MIT
+#
+# Local or single-host deployment, published on the loopback interface only. Put a
+# TLS-terminating reverse proxy in front and set PUBLIC_BASE_URL for anything public.
+services:
+  nasa-mcp:
+    build: .
+    image: nasa-mcp:local
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      NASA_MCP_SERVER__PUBLIC_BASE_URL: "${PUBLIC_BASE_URL:-}"
+      NASA_MCP_SERVER__ALLOWED_HOSTS: "${ALLOWED_HOSTS:-}"
+      # Over HTTP, callers get DEMO_KEY unless the operator opts in (DESIGN.md §8): enabling it
+      # lends the operator's api.nasa.gov key and hourly quota to every caller.
+      # NASA_MCP_NASA__ALLOW_KEY_IN_HTTP_MODE: "true"
+      # NASA_MCP_NASA__API_KEY: "${NASA_MCP_NASA__API_KEY}"
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped

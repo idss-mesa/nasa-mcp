@@ -1,0 +1,259 @@
+{
+ "status": 200,
+ "json": {
+  "hits": 1,
+  "input": "87",
+  "page_number": 1,
+  "page_size": 25,
+  "page_total": 1,
+  "studies": {
+   "OSD-87": {
+    "file_count": 18,
+    "study_files": [
+     {
+      "category": "Study Metadata Files",
+      "date_created": 1741852809.737,
+      "date_updated": 1741852809.737,
+      "file_name": "OSD-87_metadata_OSD-87-ISA.zip",
+      "file_size": 22927,
+      "organization": "OSD",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=OSD-87_metadata_OSD-87-ISA.zip",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296364.838,
+      "date_updated": 1722296364.838,
+      "file_name": "GLDS-87_array_software_versions_GLmicroarray.md",
+      "file_size": 1691,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_software_versions_GLmicroarray.md",
+      "restricted": false,
+      "subcategory": "Processing Info",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296364.916,
+      "date_updated": 1722296364.916,
+      "file_name": "GLDS-87_array_nextflow_processing_info_GLmicroarray.txt",
+      "file_size": 2123,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_nextflow_processing_info_GLmicroarray.txt",
+      "restricted": false,
+      "subcategory": "Processing Info",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296364.992,
+      "date_updated": 1722296364.992,
+      "file_name": "GLDS-87_array_microarray_v0_runsheet.csv",
+      "file_size": 2555,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_microarray_v0_runsheet.csv",
+      "restricted": false,
+      "subcategory": "Processing Info",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.064,
+      "date_updated": 1722296365.064,
+      "file_name": "GLDS-87_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html",
+      "file_size": 31350413,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html",
+      "restricted": false,
+      "subcategory": "Processing Info",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.137,
+      "date_updated": 1722296365.137,
+      "file_name": "GLDS-87_array_raw_intensities_probe_GLmicroarray.csv",
+      "file_size": 269783030,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_raw_intensities_probe_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Raw Data",
+      "subdirectory": "Tables",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.208,
+      "date_updated": 1722296365.208,
+      "file_name": "GLDS-87_array_normalized_intensities_probe_GLmicroarray.csv",
+      "file_size": 269688587,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_normalized_intensities_probe_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Normalized Data",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.287,
+      "date_updated": 1722296365.287,
+      "file_name": "GLDS-87_array_normalized_expression_probeset_GLmicroarray.csv",
+      "file_size": 24204766,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_normalized_expression_probeset_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Normalized Data",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.447,
+      "date_updated": 1722296365.447,
+      "file_name": "GLDS-87_array_differential_expression_GLmicroarray.csv",
+      "file_size": 37159682,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_differential_expression_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Differential gene expression analysis",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.522,
+      "date_updated": 1722296365.522,
+      "file_name": "GLDS-87_array_contrasts_GLmicroarray.csv",
+      "file_size": 143,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_contrasts_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Differential gene expression analysis",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.593,
+      "date_updated": 1722296365.593,
+      "file_name": "GLDS-87_array_SampleTable_GLmicroarray.csv",
+      "file_size": 290,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_SampleTable_GLmicroarray.csv",
+      "restricted": false,
+      "subcategory": "Differential gene expression analysis",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "GeneLab Processed Microarray Data Files",
+      "date_created": 1722296365.669,
+      "date_updated": 1722296365.669,
+      "file_name": "GLDS-87_array_processed_md5sum_GLmicroarray.tsv",
+      "file_size": 654,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_array_processed_md5sum_GLmicroarray.tsv",
+      "restricted": false,
+      "subcategory": "MD5 Checksums",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_14R_(Mouse430_2).CEL.gz",
+      "file_size": 6374949,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_14R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_16R_(Mouse430_2).CEL.gz",
+      "file_size": 6274393,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_16R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_20R_(Mouse430_2).CEL.gz",
+      "file_size": 6384622,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_20R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_52R_(Mouse430_2).CEL.gz",
+      "file_size": 6297226,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_52R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_54R_(Mouse430_2).CEL.gz",
+      "file_size": 6017124,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_54R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     },
+     {
+      "category": "Microarray Data Files",
+      "date_created": 1506033834.109,
+      "date_updated": "",
+      "file_name": "GLDS-87_microarray_58R_(Mouse430_2).CEL.gz",
+      "file_size": 6329707,
+      "organization": "genelab",
+      "remote_url": "/geode-py/ws/studies/OSD-87/download?source=datamanager&file=GLDS-87_microarray_58R_%28Mouse430_2%29.CEL.gz",
+      "restricted": false,
+      "subcategory": "",
+      "subdirectory": "",
+      "visible": true
+     }
+    ]
+   }
+  },
+  "success": true,
+  "total_hits": 1,
+  "valid_input": [
+   "87"
+  ]
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

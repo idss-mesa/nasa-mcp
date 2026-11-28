@@ -1,0 +1,287 @@
+{
+ "status": 200,
+ "json": {
+  "signature": {
+   "version": "1.3",
+   "source": "NASA/JPL Small-Body Database (SBDB) API"
+  },
+  "object": {
+   "orbit_id": "579",
+   "orbit_class": {
+    "name": "Apollo",
+    "code": "APO"
+   },
+   "shortname": "1862 Apollo",
+   "prefix": null,
+   "neo": true,
+   "fullname": "1862 Apollo (1932 HA)",
+   "pha": true,
+   "kind": "an",
+   "spkid": "20001862",
+   "des": "1862"
+  },
+  "phys_par": [
+   {
+    "notes": null,
+    "sigma": null,
+    "title": "absolute magnitude",
+    "name": "H",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "value": "16.09",
+    "ref": "E2026E92",
+    "units": null
+   },
+   {
+    "units": null,
+    "ref": "PDS3 (MPC 17263)",
+    "value": "0.09",
+    "desc": "magnitude slope parameter used in the standard asteroid H/G magnitude law",
+    "sigma": null,
+    "name": "G",
+    "title": "magnitude slope",
+    "notes": "Fit"
+   },
+   {
+    "ref": "Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543",
+    "units": "km",
+    "value": "1.5",
+    "desc": "effective body diameter",
+    "notes": null,
+    "sigma": null,
+    "title": "diameter",
+    "name": "diameter"
+   },
+   {
+    "desc": "body rotation period (synodic)",
+    "sigma": null,
+    "title": "rotation period",
+    "name": "rot_per",
+    "notes": "REFERENCE LIST:[Hahn, G. (1983) in Asteroids, Comets, Meteors. C.-I. Lagerkvist, H. Rickman, eds. Uppsala, pp. 35-44.], [Harris, A.W.; Young, J.W.; Goguen, J.; Hammel, H.B.; Hahn, G. (1987) Icarus 70, 246-256.], [De Angelis, G. (1995) Planet. Space Sci. 43, 649-682.], [Pravec, P.; Wolf, M.; Sarounova, L. (1998) http://www.asu.cas.cz/~ppravec/neo.htm], [Torppa, J.; Aksnes, K.; Dai, Z.; Grav, T.; et al. (2005) Bull. Amer. Astron. Soc. 37, 643.], [Warner, B.D. (2006) Minor Planet Bull. 33, 39-41.], [Kaasalainen, M.; Durech, J.; Warner, B.D.; Krugly, Y.N.; Gaftonyuk, N.M. (2007) Nature 446, 420-422.], [Durech, J.; Vokrouhlicky, D.; Kaasalainen, M.; Weissman, P.; et al. (2008) Astron. Astrophys. 488, 345-350.], [Higgins, D. (2008) Minor Planet Bull. 35, 30-32.], [Polishook, D. (2012) Minor Planet Bull. 39, 187-192.], [Rozitis, B.; Duddy, S.R.; Green, S.F.; Lowry, S.C. (2013) Astron. Astrophys. 555, A20.], [Warner, Brian D. (2014) Minor Planet Bull. 41, 213-224.], [Warner, B.D.; Stephens, R.D. (2022) Minor Planet Bull. 49, 83-89.]",
+    "units": "h",
+    "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+    "value": "3.065"
+   },
+   {
+    "ref": "Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543",
+    "units": null,
+    "value": "0.25",
+    "desc": "geometric albedo",
+    "notes": null,
+    "title": "geometric albedo",
+    "sigma": null,
+    "name": "albedo"
+   },
+   {
+    "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+    "units": null,
+    "value": "0.819",
+    "desc": "color index B-V magnitude difference",
+    "sigma": "0.009",
+    "title": "B-V",
+    "name": "BV",
+    "notes": "#obs=8; phase (min.=5.36, mean=19.14, max.=52.03) deg."
+   },
+   {
+    "value": "0.481",
+    "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+    "units": null,
+    "notes": "#obs=6; phase (min.=5.36, mean=20.96, max.=52.03) deg.",
+    "sigma": "0.048",
+    "title": "U-B",
+    "name": "UB",
+    "desc": "color index U-B magnitude difference"
+   },
+   {
+    "notes": "used 7 color indices; used ground-based radiometric albedo",
+    "sigma": null,
+    "name": "spec_T",
+    "title": "Tholen spectral type",
+    "desc": "Tholen spectral taxonomic classification",
+    "value": "Q",
+    "units": null,
+    "ref": "EAR-A-5-DDR-TAXONOMY-V4.0"
+   },
+   {
+    "desc": "SMASSII spectral taxonomic classification",
+    "notes": "based on a high-resolution spectrum by Xu et al. (1995) or Bus and Binzel (2002)",
+    "sigma": null,
+    "name": "spec_B",
+    "title": "SMASSII spectral type",
+    "units": null,
+    "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+    "value": "Q"
+   }
+  ],
+  "orbit": {
+   "producer": "Otto Matic",
+   "t_jup": "4.413",
+   "n_dop_obs_used": 9,
+   "model_pars": [
+    {
+     "units": "au/d^2",
+     "value": "-3.657e-15",
+     "kind": "EST",
+     "n": 1,
+     "desc": "non-gravitational transverse acceleration parameter",
+     "name": "A2",
+     "sigma": "1.995E-16",
+     "title": "non-grav. transverse accel."
+    },
+    {
+     "value": "1.",
+     "kind": "SET",
+     "units": null,
+     "title": "normalizing factor",
+     "sigma": null,
+     "name": "ALN",
+     "desc": "normalizing factor [default 0.1112620426]",
+     "n": 0
+    },
+    {
+     "title": "non-grav. model exp. k",
+     "sigma": null,
+     "name": "NK",
+     "n": 0,
+     "desc": "non-grav. model constant, exponent k [default 4.6142]",
+     "kind": "SET",
+     "value": "0.",
+     "units": null
+    },
+    {
+     "value": "2.",
+     "kind": "SET",
+     "units": null,
+     "title": "non-grav. model exp. m",
+     "sigma": null,
+     "name": "NM",
+     "desc": "non-grav. model constant, exponent m [default 2.15]",
+     "n": 0
+    },
+    {
+     "value": "1.",
+     "kind": "SET",
+     "units": "au",
+     "sigma": null,
+     "name": "R0",
+     "title": "normalizing distance",
+     "n": 0,
+     "desc": "normalizing distance, au [default 2.808 au]"
+    }
+   ],
+   "cov_epoch": "2458331.5",
+   "not_valid_before": null,
+   "n_obs_used": 3701,
+   "not_valid_after": null,
+   "orbit_id": "579",
+   "first_obs": "1930-12-13",
+   "equinox": "J2000",
+   "n_del_obs_used": 8,
+   "source": "JPL",
+   "epoch": "2461200.5",
+   "last_obs": "2026-04-15",
+   "condition_code": "0",
+   "comment": "Nongravitational accels. using nonstandard g(r) = (1 au/ r)^2",
+   "two_body": null,
+   "soln_date": "2026-08-31 06:24:24",
+   "sb_used": "SB441-N16",
+   "data_arc": "34822",
+   "pe_used": "DE441",
+   "elements": [
+    {
+     "sigma": "1.6e-09",
+     "name": "e",
+     "title": "eccentricity",
+     "label": "e",
+     "value": "0.56",
+     "units": null
+    },
+    {
+     "value": "1.47",
+     "units": "au",
+     "label": "a",
+     "title": "semi-major axis",
+     "sigma": "2e-10",
+     "name": "a"
+    },
+    {
+     "sigma": "2.4e-09",
+     "name": "q",
+     "title": "perihelion distance",
+     "label": "q",
+     "value": "0.647",
+     "units": "au"
+    },
+    {
+     "units": "deg",
+     "value": "6.35",
+     "name": "i",
+     "sigma": "7.5e-08",
+     "title": "inclination; angle with respect to x-y ecliptic plane",
+     "label": "i"
+    },
+    {
+     "sigma": "8.3e-07",
+     "name": "om",
+     "title": "longitude of the ascending node",
+     "label": "node",
+     "units": "deg",
+     "value": "35.5"
+    },
+    {
+     "name": "w",
+     "sigma": "6.8e-07",
+     "title": "argument of perihelion",
+     "label": "peri",
+     "units": "deg",
+     "value": "286"
+    },
+    {
+     "units": "deg",
+     "value": "224",
+     "title": "mean anomaly",
+     "sigma": "5.9e-07",
+     "name": "ma",
+     "label": "M"
+    },
+    {
+     "label": "tp",
+     "sigma": "1.1e-06",
+     "name": "tp",
+     "title": "time of perihelion passage",
+     "units": "TDB",
+     "value": "2461445.955"
+    },
+    {
+     "sigma": "1.3e-07",
+     "title": "sidereal orbital period",
+     "name": "per",
+     "label": "period",
+     "value": "651",
+     "units": "d"
+    },
+    {
+     "units": "deg/d",
+     "value": "0.553",
+     "label": "n",
+     "sigma": "1.1e-10",
+     "title": "mean motion",
+     "name": "n"
+    },
+    {
+     "title": "aphelion distance",
+     "sigma": "3.1e-10",
+     "name": "ad",
+     "label": "Q",
+     "units": "au",
+     "value": "2.29"
+    }
+   ],
+   "moid": "0.0263",
+   "moid_jup": "3.06",
+   "rms": "0.46"
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

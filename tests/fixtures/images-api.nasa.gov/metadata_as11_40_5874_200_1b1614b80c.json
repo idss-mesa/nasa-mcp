@@ -1,0 +1,9 @@
+{
+ "status": 200,
+ "json": {
+  "location": "https://images-assets.nasa.gov/image/as11-40-5874/metadata.json"
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

@@ -1,0 +1,1194 @@
+{
+ "status": 200,
+ "json": [
+  {
+   "activityID": "2024-05-09T09:24:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-09T09:24Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    },
+    {
+     "displayName": "STEREO A: SECCHI/COR2"
+    }
+   ],
+   "sourceLocation": "S20W25",
+   "activeRegionNum": 13664,
+   "note": "Halo CME visible in SOHO LASCO C2, C3, and STEREO A COR2 imagery. This halo is associated with the X2.2 class flare from AR13664 peaking at 2024-05-09T09:13Z. A clear EUV wave is visible in SDO/AIA 193 and 211 crossing towards the central meridian and towards the limb in the southwest. Post-eruptive arcades are present in SDO/AIA 193 and 131. Brightening is visible in SDO/AIA 304.",
+   "morphologyKeywords": [
+    "Loop and Shock Candidate"
+   ],
+   "sourceSignatureKeywords": [
+    "Flare",
+    "Double ribbon flare",
+    "Post eruption arcade",
+    "Moving/Opening field lines",
+    "Brightening",
+    "Dimming",
+    "EUV Wave"
+   ],
+   "generalNoteKeywords": [
+    "Faint event; may affect type assignment",
+    "Halo CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-09T11:56Z",
+     "latitude": -6.0,
+     "longitude": 19.0,
+     "halfAngle": 45.0,
+     "speed": 1330.0,
+     "type": "O",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "These parameters are based on the best fit of the BULK of the CME. Measured speeds varied between 1200km/s to 1500km/s.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": 21.2,
+     "tilt": null,
+     "submissionTime": "2024-05-09T16:28Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30620/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-09T16:43Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-11T05:02Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.0,
+       "kp_18": null,
+       "kp_90": 6,
+       "kp_135": 8,
+       "kp_180": 8,
+       "estimatedDuration": 27.2,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30626/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T21:29Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T01:10Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T09:24:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-09T17:00Z",
+       "au": 5.5,
+       "estimatedShockArrivalTime": "2024-05-11T05:04Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.0,
+       "kp_18": null,
+       "kp_90": 6,
+       "kp_135": 8,
+       "kp_180": 8,
+       "estimatedDuration": 26.2,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30633/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T21:31Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T01:15Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T09:24:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-09T20:28Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-10T13:03Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 4.1,
+       "kp_18": null,
+       "kp_90": 8,
+       "kp_135": 9,
+       "kp_180": 9,
+       "estimatedDuration": 22.4,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30651/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T04:05Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-10T07:53Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-08T12:24:00-CME-001",
+        "2024-05-08T05:36:00-CME-001",
+        "2024-05-08T19:12:00-CME-001",
+        "2024-05-09T09:24:00-CME-001",
+        "2024-05-08T22:24:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-09T20:46Z",
+       "au": 5.5,
+       "estimatedShockArrivalTime": "2024-05-10T12:50Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 4.1,
+       "kp_18": null,
+       "kp_90": 8,
+       "kp_135": 9,
+       "kp_180": 9,
+       "estimatedDuration": 22.1,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30652/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T04:00Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Psyche",
+         "arrivalTime": "2024-05-16T00:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-10T07:47Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-08T12:24:00-CME-001",
+        "2024-05-08T05:36:00-CME-001",
+        "2024-05-08T19:12:00-CME-001",
+        "2024-05-09T09:24:00-CME-001",
+        "2024-05-08T22:24:00-CME-001"
+       ]
+      }
+     ]
+    },
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-09T11:21Z",
+     "latitude": -12.0,
+     "longitude": 14.0,
+     "halfAngle": 45.0,
+     "speed": 1561.0,
+     "type": "O",
+     "featureCode": "SH",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "SHOCK parameters based off of best fit in SOHO LASCO C3 and STEREO A COR2 imagery.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": 25.6,
+     "tilt": null,
+     "submissionTime": "2024-05-09T18:45Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30638/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-09T19:00Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-10T23:45Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 4.9,
+       "kp_18": null,
+       "kp_90": 7,
+       "kp_135": 8,
+       "kp_180": 9,
+       "estimatedDuration": 26.2,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30639/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T11:16Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-10T20:03Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T09:24:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-09T19:18Z",
+       "au": 5.5,
+       "estimatedShockArrivalTime": "2024-05-10T23:51Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 4.8,
+       "kp_18": null,
+       "kp_90": 7,
+       "kp_135": 8,
+       "kp_180": 9,
+       "estimatedDuration": 25.1,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30643/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T11:18Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-10T20:17Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T09:24:00-CME-001"
+       ]
+      }
+     ]
+    }
+   ],
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-09T08:45:00-FLR-001"
+    },
+    {
+     "activityID": "2024-05-10T13:35:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-10T14:50:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-10T15:00:00-GST-001"
+    },
+    {
+     "activityID": "2024-05-10T18:01:00-MPC-001"
+    },
+    {
+     "activityID": "2024-05-11T09:30:00-IPS-001"
+    },
+    {
+     "activityID": "2024-05-15T13:55:00-RBE-001"
+    }
+   ],
+   "sentNotifications": [
+    {
+     "messageID": "20240509-AL-006",
+     "messageIssueTime": "2024-05-09T17:04Z",
+     "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30628/1"
+    },
+    {
+     "messageID": "20240509-AL-010",
+     "messageIssueTime": "2024-05-09T21:24Z",
+     "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30653/1"
+    }
+   ],
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30619/-1",
+   "submissionTime": "2024-05-09T16:26Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-09T18:23:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-09T18:23Z",
+   "instruments": [
+    {
+     "displayName": "STEREO A: SECCHI/COR2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    }
+   ],
+   "sourceLocation": "S18W29",
+   "activeRegionNum": 13664,
+   "note": "Partial halo CME associated with an X1.1 flare from AR 3664 (S18W29) with a full halo faint shock and slightly brighter fuzzy-fronted bulk. The start time is possibly earlier that 18:23Z  as the start of this event is covered by a data gap in SOHO due to a maneuver. Coronal signatures include a large ejecta from AR 3664 seen starting north-westwards ~17:36ZZ in AIA 304, a significant-area dimming mostly extending northward and westward of the flare location and stretching as far as the two coronal holes north of the equator.",
+   "morphologyKeywords": [
+    "Flux Rope and Shock Candidate"
+   ],
+   "sourceSignatureKeywords": [
+    "Flare",
+    "Filament eruption",
+    "Dimming",
+    "EUV Wave"
+   ],
+   "generalNoteKeywords": [
+    "Event fails/disappears before exiting COR2",
+    "Data gap",
+    "Halo CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-09T21:58Z",
+     "latitude": -6.0,
+     "longitude": 30.0,
+     "halfAngle": 44.0,
+     "speed": 895.0,
+     "type": "C",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Analysis of the slightly brighter, mostly western bulk front of this CME based on the location of the flare and dimming and on the good fit with two coronagraphs.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2024-05-09T22:32Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30656/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-09T22:48Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-11T07:55Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.7,
+       "kp_18": null,
+       "kp_90": 5,
+       "kp_135": 6,
+       "kp_180": 7,
+       "estimatedDuration": 24.6,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30659/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-13T03:24Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-10T21:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T01:31Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T18:23:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-10T20:02Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-12T03:09Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.4,
+       "kp_18": null,
+       "kp_90": 5,
+       "kp_135": 7,
+       "kp_180": 7,
+       "estimatedDuration": 21.4,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30698/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-13T23:29Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T21:13Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T18:23:00-CME-001",
+        "2024-05-10T07:12:00-CME-001"
+       ]
+      }
+     ]
+    },
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-09T20:27Z",
+     "latitude": -5.0,
+     "longitude": 12.0,
+     "halfAngle": 45.0,
+     "speed": 1236.0,
+     "type": "O",
+     "featureCode": "SH",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Analysis of the fainter full halo shock front, made by fitting this front in two coronagraphs.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2024-05-09T22:30Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30657/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-10T01:59Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-10T19:02Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.0,
+       "kp_18": null,
+       "kp_90": 7,
+       "kp_135": 8,
+       "kp_180": 8,
+       "estimatedDuration": 25.8,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30669/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-12T09:20Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-10T22:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-10T15:20Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T18:23:00-CME-001"
+       ]
+      }
+     ]
+    }
+   ],
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-09T17:23:00-FLR-001"
+    },
+    {
+     "activityID": "2024-05-10T13:35:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-10T14:50:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-11T20:30:00-IPS-001"
+    }
+   ],
+   "sentNotifications": [
+    {
+     "messageID": "20240509-AL-011",
+     "messageIssueTime": "2024-05-09T23:35Z",
+     "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30662/1"
+    }
+   ],
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30655/-1",
+   "submissionTime": "2024-05-09T22:26Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-10T02:12:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T02:12Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    },
+    {
+     "displayName": "STEREO A: SECCHI/COR2"
+    }
+   ],
+   "sourceLocation": "N30E90",
+   "activeRegionNum": null,
+   "note": "Slow CME with a myriad of successive front features, culminating in a wide funnel-like flux rope. Source is likely a faint but significant opening of field lines behind the NE limb seen in EUVI A around 2024-05-10T00Z.",
+   "morphologyKeywords": [
+    "Flux Rope and Shock Candidate"
+   ],
+   "sourceSignatureKeywords": [
+    "Post eruption arcade",
+    "Moving/Opening field lines"
+   ],
+   "generalNoteKeywords": [
+    "Faint event; may affect type assignment",
+    "Outflowing material at the back of the CME",
+    "Prominence material (filamentary structures)"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-10T22:51Z",
+     "latitude": 44.0,
+     "longitude": -90.0,
+     "halfAngle": 41.0,
+     "speed": 232.0,
+     "type": "S",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Very speculative analysis based on a fit with two coronagraphs. The source could be much further behind the limb.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2024-05-12T20:22Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30789/-1",
+     "enlilList": []
+    }
+   ],
+   "linkedEvents": null,
+   "sentNotifications": null,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30788/-1",
+   "submissionTime": "2024-05-12T20:20Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-10T07:12:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T07:12Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    },
+    {
+     "displayName": "STEREO A: SECCHI/COR2"
+    }
+   ],
+   "sourceLocation": "S18W37",
+   "activeRegionNum": 13664,
+   "note": "This CME is visible as an asymmetrical halo directed primarily towards the west in SOHO LASCO C2/C3 and STEREO A COR2 imagery. The source is an eruption and X3.9 flare from Active Region 13664 (S18W37) starting around 2024-05-10T06:45Z as seen in SDO AIA 131, 171, 193, 304 imagery. An EUV wave is seen in SDO AIA 193 imagery extending to north of the flare to N20W40 and east to S25E20. Post eruptive arcades begin to form around 2024-05-10T08:00Z as seen in SDO AIA 171 and 193 imagery.",
+   "morphologyKeywords": [],
+   "sourceSignatureKeywords": [
+    "Flare",
+    "Post eruption arcade",
+    "Dimming",
+    "EUV Wave"
+   ],
+   "generalNoteKeywords": [
+    "Halo CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-10T10:35Z",
+     "latitude": -2.0,
+     "longitude": 31.0,
+     "halfAngle": 41.0,
+     "speed": 1018.0,
+     "type": "O",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Bulk measurement based on the brightest, inner feature. Measured parameters based on the source eruption and best fit between SOHO LASCO C3 and STEREO A COR2. Multiple bulk measurements produced speeds ranging from 1018 to 1133 km/s and longitudes spanning from 31 to 37 degrees.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": 15.2,
+     "tilt": null,
+     "submissionTime": "2024-05-10T13:18Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30671/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-10T13:19Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-12T14:00Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.6,
+       "kp_18": null,
+       "kp_90": 5,
+       "kp_135": 7,
+       "kp_180": 7,
+       "estimatedDuration": 24.7,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30673/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-14T12:28Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-12T02:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-12T07:16Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-10T07:12:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-10T20:02Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-12T03:09Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.4,
+       "kp_18": null,
+       "kp_90": 5,
+       "kp_135": 7,
+       "kp_180": 7,
+       "estimatedDuration": 21.4,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30698/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-13T23:29Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T21:13Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-09T18:23:00-CME-001",
+        "2024-05-10T07:12:00-CME-001"
+       ]
+      }
+     ]
+    },
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-10T09:32Z",
+     "latitude": -10.0,
+     "longitude": 15.0,
+     "halfAngle": 45.0,
+     "speed": 1332.0,
+     "type": "O",
+     "featureCode": "SH",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Measurement of the shock portion which extends towards the south and east compared to the bulk. Measured parameters based on the best fit between SOHO LASCO C3 and STEREO A COR2, which deviates east of the source location.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": 17.1,
+     "tilt": null,
+     "submissionTime": "2024-05-10T13:17Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30672/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-10T14:38Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-12T01:55Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 4.9,
+       "kp_18": null,
+       "kp_90": 7,
+       "kp_135": 8,
+       "kp_180": 9,
+       "estimatedDuration": 26.0,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30683/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-13T20:17Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-11T22:24Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-10T07:12:00-CME-001"
+       ]
+      }
+     ]
+    }
+   ],
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-10T06:27:00-FLR-001"
+    },
+    {
+     "activityID": "2024-05-10T13:35:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-10T14:50:00-SEP-001"
+    },
+    {
+     "activityID": "2024-05-12T08:55:00-IPS-001"
+    },
+    {
+     "activityID": "2024-05-12T21:00:00-GST-001"
+    }
+   ],
+   "sentNotifications": [
+    {
+     "messageID": "20240510-AL-003",
+     "messageIssueTime": "2024-05-10T13:38Z",
+     "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30674/1"
+    }
+   ],
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30670/-1",
+   "submissionTime": "2024-05-10T13:04Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-10T16:36:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T16:36Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    }
+   ],
+   "sourceLocation": "",
+   "activeRegionNum": null,
+   "note": "Faint slightly assymmetrical CME seen in only in SOHO LASCO C2 and C3 with no front seen in COR2A despite image availability. No clear source found.",
+   "morphologyKeywords": [
+    "Loop"
+   ],
+   "sourceSignatureKeywords": [],
+   "generalNoteKeywords": [
+    "Faint event; may affect type assignment",
+    "Event fails/disappears before exiting COR2",
+    "Halo CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-11T02:02Z",
+     "latitude": -41.0,
+     "longitude": null,
+     "halfAngle": 45.0,
+     "speed": 393.0,
+     "type": "S",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "Plane-of-sky",
+     "note": "No source for CME found. CME is not seen in STEREO coronagraph, so only POS analysis is definitive.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2024-05-12T20:12Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30787/-1",
+     "enlilList": []
+    }
+   ],
+   "linkedEvents": null,
+   "sentNotifications": null,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30786/-1",
+   "submissionTime": "2024-05-12T20:10Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-10T21:17:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T21:17Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    }
+   ],
+   "sourceLocation": "",
+   "activeRegionNum": null,
+   "note": "A very faint CME partially overlapping with 2024-05-10T21:28Z CME and other outflows/fronts. No clear source was found on disk but there are some signs of smaller eruptions along a very long filament centered loosely around S35E01 to the east of Active Region 13664. The filament seems to finally erupt after 2024-05-10T21Z. This CME is fully covered by a data gap in STEREO A imagery.",
+   "morphologyKeywords": [],
+   "sourceSignatureKeywords": [
+    "Filament eruption"
+   ],
+   "generalNoteKeywords": [
+    "Faint event; may affect type assignment",
+    "Event fails/disappears before exiting COR2",
+    "Data gap",
+    "Event partially overlaps with another CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-11T02:29Z",
+     "latitude": -76.0,
+     "longitude": null,
+     "halfAngle": 25.0,
+     "speed": 678.0,
+     "type": "C",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "Plane-of-sky",
+     "note": "The CME is fully covered by a data gap in STEREO and the source is uncertain, so only POS analysis is definitive.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2025-02-07T23:24Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30752/-1",
+     "enlilList": []
+    }
+   ],
+   "linkedEvents": null,
+   "sentNotifications": null,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30751/-1",
+   "submissionTime": "2025-02-07T23:21Z",
+   "versionId": 3
+  },
+  {
+   "activityID": "2024-05-10T21:28:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T21:28Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    },
+    {
+     "displayName": "SOHO: LASCO/C3"
+    },
+    {
+     "displayName": "STEREO A: SECCHI/COR2"
+    }
+   ],
+   "sourceLocation": "S35E01",
+   "activeRegionNum": null,
+   "note": "A narrow faint CME to the south with an uncertain source. It might be associated with some eruptive activities occurring along a very long filament centered loosely around S35E01 to the east of AR 3664 which finally erupts after 21Z: the area close to filament center shows eruptive  activity/dimming/restructuring around 16Z, 18Z and after 20Z.",
+   "morphologyKeywords": [
+    "Loop"
+   ],
+   "sourceSignatureKeywords": [
+    "Post eruption arcade",
+    "Filament eruption",
+    "Brightening"
+   ],
+   "generalNoteKeywords": [
+    "Possible collision with previous CME",
+    "Faint event; may affect type assignment",
+    "Event fails/disappears before exiting COR2",
+    "Event partially overlaps with another CME"
+   ],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-11T02:27Z",
+     "latitude": -42.0,
+     "longitude": 2.0,
+     "halfAngle": 18.0,
+     "speed": 717.0,
+     "type": "C",
+     "featureCode": "LE",
+     "imageType": "running difference",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Analysis is based on a good fit of the narrow CME front in two coronagraphs and is loosely supported by the location of the gradually erupting filament, however this source is tenuous because the final eruption of the filament seems to happen after the start of the CME at 2024-05-10T21:28Z.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2025-02-07T23:26Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30754/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-12T15:46Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-13T07:34Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.9,
+       "kp_18": null,
+       "kp_90": 4,
+       "kp_135": 6,
+       "kp_180": 6,
+       "estimatedDuration": 42.7,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30783/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-14T19:24Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Mars",
+         "arrivalTime": "2024-05-13T23:50Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "OSIRIS-APEX",
+         "arrivalTime": "2024-05-13T08:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-12T05:49Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-12T21:22Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-11T01:36:00-CME-001",
+        "2024-05-10T21:28:00-CME-001",
+        "2024-05-10T23:13:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-13T00:35Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-13T12:23Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 6.1,
+       "kp_18": null,
+       "kp_90": 3,
+       "kp_135": 5,
+       "kp_180": 5,
+       "estimatedDuration": 42.2,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30801/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-15T04:37Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Mars",
+         "arrivalTime": "2024-05-14T06:18Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-12T07:59Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-13T01:07Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-11T01:36:00-CME-001",
+        "2024-05-10T21:28:00-CME-001",
+        "2024-05-10T23:13:00-CME-001",
+        "2024-05-11T03:12:00-CME-002"
+       ]
+      }
+     ]
+    }
+   ],
+   "linkedEvents": null,
+   "sentNotifications": null,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30753/-1",
+   "submissionTime": "2024-05-12T11:35Z",
+   "versionId": 1
+  },
+  {
+   "activityID": "2024-05-10T23:13:00-CME-001",
+   "catalog": "M2M_CATALOG",
+   "startTime": "2024-05-10T23:13Z",
+   "instruments": [
+    {
+     "displayName": "SOHO: LASCO/C2"
+    }
+   ],
+   "sourceLocation": "S35E01",
+   "activeRegionNum": null,
+   "note": "Super faint halo in C2 only (covered by gap in STA). Possible source is the eruption of the large filament to the S of disk center after 2024-05-10T21Z.",
+   "morphologyKeywords": [],
+   "sourceSignatureKeywords": [],
+   "generalNoteKeywords": [],
+   "cmeAnalyses": [
+    {
+     "isMostAccurate": true,
+     "levelOfData": 0,
+     "time21_5": "2024-05-11T06:00Z",
+     "latitude": -22.0,
+     "longitude": 0.0,
+     "halfAngle": 42.0,
+     "speed": 445.0,
+     "type": "S",
+     "featureCode": "LE",
+     "imageType": "direct",
+     "measurementTechnique": "SWPC_CAT",
+     "note": "Analysis with one coronagraph only (C2), with a default half width, so this analysis is very speculative.",
+     "minorHalfWidth": null,
+     "speedMeasuredAtHeight": null,
+     "tilt": null,
+     "submissionTime": "2024-05-12T20:02Z",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/30785/-1",
+     "enlilList": [
+      {
+       "modelCompletionTime": "2024-05-12T15:46Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-13T07:34Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 5.9,
+       "kp_18": null,
+       "kp_90": 4,
+       "kp_135": 6,
+       "kp_180": 6,
+       "estimatedDuration": 42.7,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30783/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-14T19:24Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Mars",
+         "arrivalTime": "2024-05-13T23:50Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "OSIRIS-APEX",
+         "arrivalTime": "2024-05-13T08:00Z",
+         "isGlancingBlow": true,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-12T05:49Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-12T21:22Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-11T01:36:00-CME-001",
+        "2024-05-10T21:28:00-CME-001",
+        "2024-05-10T23:13:00-CME-001"
+       ]
+      },
+      {
+       "modelCompletionTime": "2024-05-13T00:35Z",
+       "au": 2.0,
+       "estimatedShockArrivalTime": "2024-05-13T12:23Z",
+       "isEarthGB": false,
+       "isEarthMinorImpact": false,
+       "rmin_re": 6.1,
+       "kp_18": null,
+       "kp_90": 3,
+       "kp_135": 5,
+       "kp_180": 5,
+       "estimatedDuration": 42.2,
+       "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/30801/-1",
+       "impactList": [
+        {
+         "location": "Lucy",
+         "arrivalTime": "2024-05-15T04:37Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Mars",
+         "arrivalTime": "2024-05-14T06:18Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "Parker Solar Probe",
+         "arrivalTime": "2024-05-12T07:59Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        },
+        {
+         "location": "STEREO A",
+         "arrivalTime": "2024-05-13T01:07Z",
+         "isGlancingBlow": false,
+         "isMinorImpact": false
+        }
+       ],
+       "cmeIDs": [
+        "2024-05-11T01:36:00-CME-001",
+        "2024-05-10T21:28:00-CME-001",
+        "2024-05-10T23:13:00-CME-001",
+        "2024-05-11T03:12:00-CME-002"
+       ]
+      }
+     ]
+    }
+   ],
+   "linkedEvents": null,
+   "sentNotifications": null,
+   "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/30784/-1",
+   "submissionTime": "2024-05-12T20:01Z",
+   "versionId": 1
+  }
+ ],
+ "headers": {
+  "content-type": "application/json"
+ }
+}

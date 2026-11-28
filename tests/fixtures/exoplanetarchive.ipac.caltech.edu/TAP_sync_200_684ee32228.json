@@ -1,0 +1,12 @@
+{
+ "status": 200,
+ "json": [
+  {
+   "pl_name": "51 Peg b",
+   "disc_year": 1995
+  }
+ ],
+ "headers": {
+  "content-type": "application/json"
+ }
+}

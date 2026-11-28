@@ -1,0 +1,7 @@
+{
+ "status": 400,
+ "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'NOPE': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n",
+ "headers": {
+  "content-type": "application/xml"
+ }
+}

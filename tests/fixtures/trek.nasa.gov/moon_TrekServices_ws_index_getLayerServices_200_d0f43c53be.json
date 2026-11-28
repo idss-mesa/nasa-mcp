@@ -1,0 +1,35 @@
+{
+ "status": 200,
+ "json": {
+  "responseHeader": {
+   "status": 0,
+   "QTime": 0,
+   "params": {
+    "q": "item_UUID:9a05d86b-ffa4-4d5d-be54-9a8e90b27bce",
+    "indent": "on",
+    "version": "2.2",
+    "wt": "json"
+   }
+  },
+  "response": {
+   "numFound": 1,
+   "start": 0,
+   "docs": [
+    {
+     "serviceType": "Mosaic",
+     "endPoint": "https://trek.nasa.gov/tiles/Moon/EQ/LRO_WAC_Mosaic_Global_303ppd",
+     "protocol": "WMTS",
+     "item_UUID": "9a05d86b-ffa4-4d5d-be54-9a8e90b27bce",
+     "wmts_mode": "rest",
+     "layerId": "LRO_WAC_Mosaic_Global_303ppd",
+     "item_DBID": 290009,
+     "id": "8a1d504d-a05d-4a82-955a-6012081b09bc",
+     "_version_": 1881152950447898624
+    }
+   ]
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

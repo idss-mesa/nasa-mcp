@@ -1,0 +1,1317 @@
+{
+ "status": 200,
+ "json": [
+  "gov.nasa.gsfc.sscweb.schema.ObservatoryResponse",
+  {
+   "Observatory": [
+    "java.util.ArrayList",
+    [
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "ace",
+       "Name": "ACE",
+       "Resolution": 720,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1997-08-25T17:48:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2027-01-11T23:49:00.000+00:00"
+       ],
+       "ResourceId": "spase://SMWG/Observatory/ACE"
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "active",
+       "Name": "Active",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1989-09-29T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1991-10-04T08:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "adityal1",
+       "Name": "Aditya-L1",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2024-06-29T00:05:30.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2027-02-20T00:59:30.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aec",
+       "Name": "AE-C",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1973-12-17T08:01:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1978-12-10T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aed",
+       "Name": "AE-D",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1975-10-17T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1976-02-29T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aee",
+       "Name": "AE-E",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1975-11-20T21:04:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1981-06-10T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aepex",
+       "Name": "AEPEX",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-05-20T22:04:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-12T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aerocube6a",
+       "Name": "AEROCUBE-6A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-06-29T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-13T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aerocube6b",
+       "Name": "AEROCUBE-6B",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-06-29T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-12T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aim",
+       "Name": "AIM",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2007-04-25T23:04:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2024-08-19T00:00:00.000+00:00"
+       ],
+       "ResourceId": "spase://SMWG/Observatory/AIM"
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "akebono",
+       "Name": "Akebono",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1989-02-23T13:05:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-04-23T00:00:00.000+00:00"
+       ],
+       "ResourceId": "spase://SMWG/Observatory/Akebono"
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "alouette1",
+       "Name": "Alouette-1",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1965-01-01T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1972-09-25T00:00:00.000+00:00"
+       ],
+       "ResourceId": "spase://SMWG/Observatory/Alouette1"
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "alouette2",
+       "Name": "Alouette-2",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1966-01-27T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1975-07-31T00:00:00.000+00:00"
+       ],
+       "ResourceId": "spase://SMWG/Observatory/Alouette2"
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "apex",
+       "Name": "APEX-MAIN",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1991-12-17T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2003-11-04T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aqua",
+       "Name": "Aqua",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2002-05-04T12:33:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-14T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "arase",
+       "Name": "Arase (ERG)",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-12-20T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-13T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "ariel4",
+       "Name": "ARIEL-4",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1972-01-16T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1978-11-26T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "artemis2orion",
+       "Name": "Artemis2-Orion",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-04-02T01:58:32.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-04-10T23:52:32.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "artemisp1",
+       "Name": "ARTEMIS_P1",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2007-02-18T00:13:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-11-17T23:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "artemisp1pred",
+       "Name": "ARTEMIS_P1 (6-year Predict)",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2008-07-18T00:30:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2032-09-27T23:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "artemisp2",
+       "Name": "ARTEMIS_P2",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2007-02-18T00:13:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-11-16T23:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "artemisp2pred",
+       "Name": "ARTEMIS_P2 (6-year Predict)",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2008-07-18T00:30:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2032-09-27T23:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "astrid2",
+       "Name": "ASTRID II",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "1998-12-12T00:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2002-04-03T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "aura",
+       "Name": "Aura",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2004-07-15T11:01:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2026-12-14T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1a",
+       "Name": "BARREL-1A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-28T13:39:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-13T23:36:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1b",
+       "Name": "BARREL-1B",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-02T10:39:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-08T04:46:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1c",
+       "Name": "BARREL-1C",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-16T19:25:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-25T07:34:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1d",
+       "Name": "BARREL-1D",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-04T17:19:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-21T07:32:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1g",
+       "Name": "BARREL-1G",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-14T13:58:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-26T17:13:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1h",
+       "Name": "BARREL-1H",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-19T17:58:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-11T08:31:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1i",
+       "Name": "BARREL-1I",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-09T19:28:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-15T00:24:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1j",
+       "Name": "BARREL-1J",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-01T18:37:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-14T20:52:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1k",
+       "Name": "BARREL-1K",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-05T18:07:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-20T13:37:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1m",
+       "Name": "BARREL-1M",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-06T19:25:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-11T16:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1o",
+       "Name": "BARREL-1O",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-09T14:41:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-17T08:16:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1q",
+       "Name": "BARREL-1Q",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-20T21:55:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-06T16:21:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1r",
+       "Name": "BARREL-1R",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-21T22:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-23T09:56:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1s",
+       "Name": "BARREL-1S",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-22T16:45:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-27T03:07:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1t",
+       "Name": "BARREL-1T",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-24T16:58:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-15T00:07:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1u",
+       "Name": "BARREL-1U",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-26T17:55:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-09T02:19:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel1v",
+       "Name": "BARREL-1V",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-01-30T18:40:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-02-05T22:11:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2a",
+       "Name": "BARREL-2A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-16T14:45:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-03T13:16:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2b",
+       "Name": "BARREL-2B",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-17T20:43:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-06T05:55:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2c",
+       "Name": "BARREL-2C",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-20T19:52:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-25T07:46:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2d",
+       "Name": "BARREL-2D",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-27T17:13:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-28T21:43:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2e",
+       "Name": "BARREL-2E",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-30T17:19:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-11T04:58:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2f",
+       "Name": "BARREL-2F",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-01T17:36:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-03T14:28:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2i",
+       "Name": "BARREL-2I",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-12-31T13:04:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-13T20:56:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2k",
+       "Name": "BARREL-2K",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-04T13:50:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-12T23:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2l",
+       "Name": "BARREL-2L",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-06T18:18:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-03T06:13:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2m",
+       "Name": "BARREL-2M",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-11T12:34:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-13T05:17:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2n",
+       "Name": "BARREL-2N",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-18T14:26:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-19T01:38:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2o",
+       "Name": "BARREL-2O",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-26T19:00:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-09T05:31:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2p",
+       "Name": "BARREL-2P",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-30T12:43:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-11T07:34:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2q",
+       "Name": "BARREL-2Q",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-02T15:52:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-02-04T06:25:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2t",
+       "Name": "BARREL-2T",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-12-27T13:30:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-17T01:10:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2w",
+       "Name": "BARREL-2W",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2013-12-31T18:52:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-11T12:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2x",
+       "Name": "BARREL-2X",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-04T20:25:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-21T13:18:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel2y",
+       "Name": "BARREL-2Y",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-11T20:46:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2014-01-19T08:20:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3a",
+       "Name": "BARREL-3A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-10T15:10:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-10T20:33:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3b",
+       "Name": "BARREL-3B",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-13T05:46:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-13T17:19:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3c",
+       "Name": "BARREL-3C",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-17T13:25:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-17T22:52:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3d",
+       "Name": "BARREL-3D",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-19T07:17:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-19T12:49:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3e",
+       "Name": "BARREL-3E",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-21T08:19:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-22T18:37:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3f",
+       "Name": "BARREL-3F",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-25T07:52:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-26T08:25:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel3g",
+       "Name": "BARREL-3G",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-25T10:16:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2015-08-26T09:11:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4a",
+       "Name": "BARREL-4A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-13T23:56:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-14T05:42:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4b",
+       "Name": "BARREL-4B",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-16T21:40:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-17T03:52:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4c",
+       "Name": "BARREL-4C",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-21T12:13:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-22T15:34:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4d",
+       "Name": "BARREL-4D",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-21T19:34:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-22T13:22:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4e",
+       "Name": "BARREL-4E",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-24T18:34:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-25T09:41:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4f",
+       "Name": "BARREL-4F",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-28T19:55:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-29T01:48:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4g",
+       "Name": "BARREL-4G",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-29T20:08:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-30T13:35:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel4h",
+       "Name": "BARREL-4H",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-30T19:31:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2016-08-31T07:50:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel5a",
+       "Name": "BARREL-5A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2018-06-25T00:31:00.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2018-06-26T20:58:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel6a",
+       "Name": "BARREL-6A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2018-12-09T21:19:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2019-02-21T04:52:59.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "barrel7a",
+       "Name": "BARREL-7A",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2019-12-29T15:08:30.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2020-04-01T23:59:30.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "bepicolombo",
+       "Name": "BepiColombo",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2018-10-20T02:13:30.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2027-03-13T22:59:30.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "biosentinel",
+       "Name": "BioSentinel",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2023-12-01T00:01:30.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2024-12-30T23:59:30.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "calipso",
+       "Name": "CALIPSO",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2006-04-28T17:58:59.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2023-08-01T00:00:00.000+00:00"
+       ]
+      }
+     ],
+     [
+      "gov.nasa.gsfc.sscweb.schema.ObservatoryDescription",
+      {
+       "Id": "carruthers",
+       "Name": "Carruthers",
+       "Resolution": 60,
+       "StartTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2025-09-25T00:00:29.000+00:00"
+       ],
+       "EndTime": [
+        "javax.xml.datatype.XMLGregorianCalendar",
+        "2027-01-11T23:59:30.000+00:00"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "headers": {
+  "content-type": "application/json"
+ }
+}

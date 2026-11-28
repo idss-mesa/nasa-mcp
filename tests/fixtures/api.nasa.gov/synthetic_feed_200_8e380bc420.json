@@ -1,0 +1,107 @@
+{
+ "status": 200,
+ "json": {
+  "element_count": 13,
+  "near_earth_objects": {
+   "2026-11-28": [
+    {
+     "absolute_magnitude_h": 16.68,
+     "close_approach_data": [
+      {
+       "close_approach_date": "2026-11-28",
+       "close_approach_date_full": "2026-Nov-28 02:47",
+       "epoch_date_close_approach": 1795834020000,
+       "miss_distance": {
+        "astronomical": "0.0707668351",
+        "kilometers": "10586567.797601237",
+        "lunar": "27.5282988539",
+        "miles": "6578188.1947895906"
+       },
+       "orbiting_body": "Earth",
+       "relative_velocity": {
+        "kilometers_per_hour": "63753.5161531346",
+        "kilometers_per_second": "17.7093100425",
+        "miles_per_hour": "39613.9556341519"
+       }
+      }
+     ],
+     "estimated_diameter": {
+      "feet": {
+       "estimated_diameter_max": 8995.4942441161,
+       "estimated_diameter_min": 4022.9073242104
+      },
+      "kilometers": {
+       "estimated_diameter_max": 2.7418265579,
+       "estimated_diameter_min": 1.2261821132
+      },
+      "meters": {
+       "estimated_diameter_max": 2741.8265578682,
+       "estimated_diameter_min": 1226.1821131815
+      },
+      "miles": {
+       "estimated_diameter_max": 1.7036915101,
+       "estimated_diameter_min": 0.7619140058
+      }
+     },
+     "id": "2217628",
+     "is_potentially_hazardous_asteroid": true,
+     "is_sentry_object": false,
+     "name": "217628 Lugh (1990 HA)",
+     "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2217628",
+     "neo_reference_id": "2217628"
+    }
+   ],
+   "2026-11-27": [
+    {
+     "absolute_magnitude_h": 25.1,
+     "close_approach_data": [
+      {
+       "close_approach_date": "2026-11-27",
+       "close_approach_date_full": "2026-Nov-27 04:36",
+       "epoch_date_close_approach": 1795754160000,
+       "miss_distance": {
+        "astronomical": "0.4596304077",
+        "kilometers": "68759729.979151599",
+        "lunar": "178.7962285953",
+        "miles": "42725315.0098621062"
+       },
+       "orbiting_body": "Earth",
+       "relative_velocity": {
+        "kilometers_per_hour": "69729.802912989",
+        "kilometers_per_second": "19.3693896981",
+        "miles_per_hour": "43327.3878155736"
+       }
+      }
+     ],
+     "estimated_diameter": {
+      "feet": {
+       "estimated_diameter_max": 186.2194458756,
+       "estimated_diameter_min": 83.279867942
+      },
+      "kilometers": {
+       "estimated_diameter_max": 0.0567596853,
+       "estimated_diameter_min": 0.0253837029
+      },
+      "meters": {
+       "estimated_diameter_max": 56.7596852866,
+       "estimated_diameter_min": 25.3837029364
+      },
+      "miles": {
+       "estimated_diameter_max": 0.0352688224,
+       "estimated_diameter_min": 0.0157726969
+      }
+     },
+     "id": "3367900",
+     "is_potentially_hazardous_asteroid": false,
+     "is_sentry_object": false,
+     "name": "(2007 CM26)",
+     "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3367900",
+     "neo_reference_id": "3367900"
+    }
+   ]
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

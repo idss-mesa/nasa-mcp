@@ -1,0 +1,214 @@
+{
+ "status": 200,
+ "json": {
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+   "total": 5,
+   "successful": 5,
+   "skipped": 0,
+   "failed": 0
+  },
+  "hits": {
+   "total": 43,
+   "max_score": 7.3023324,
+   "hits": [
+    {
+     "_index": "study",
+     "_type": "docs",
+     "_id": "9d_6g4QB28eYt3lGLbXf",
+     "_score": 7.3023324,
+     "_source": {
+      "Space Program": "",
+      "Flight Program": "",
+      "Study Assay Measurement Type": "protein expression profiling",
+      "Study Protocol Description": "Twenty milligrams of each mouse liver were washed with PBS, homogenized in 200 μL lysis buffer (4% SDS in 0.1 M Tris-HCl pH 8.5) and centrifuged at 3000× g at 4 °C for 5 min. Total protein content was measured according to the BCA method. A total protein amount of 100 μg for each sample was used for tryptic digestion according to the common FASP protocol. Briefly, detergents in the samples were exchanged with 100 mM Tris-HCl (pH 8.5) using Microcon filters (10 kDa cut off, Millipore, Bedford, MA, USA). Protein disulfide bridges were reduced with 100 mM 1,4-dithiothreitol in 100 mM Tris-HCl (pH 8.5), alkylation of thiols was performed with 55 mM iodacetamide in 8 M urea/100 mM Tris-HCl (pH 8.5). Tryptic digestion with a trypsin (Sequencing Grade Modified, Promega, Madison, WI, USA) to protein ratio of 1:100 was carried out overnight at 37 °C in a 50 mM tetraethylammonium bicarbonate (pH 8.5) followed by an additional digestion step under the same conditions with 2 h duration.     We separated 2 μg peptides for each sample with high-performance liquid chromatography (HPLC, Ultimate 3000 Nano LC System, Thermo Scientific, Rockwell, IL, USA) in a 15-cm long C18 column with an inner diameter of 75 μm (Acclaim® PepMap™ RSLC, Thermo Fisher Scientific, Rockwell, IL, USA). The peptides were eluted with a gradient from 5–35% buffer B (80% acetonitrile, 0.1% formic acid) over 115 min at a flow rate of 0.3 μL−1 min. Total run time including 90 min to reach 99% buffer B, flushing 10 min with 99% buffer B and 15 min re-equilibration to buffer A (0.1% formic acid) amounted 155 min. Further analysis was performed with a Q Exactive HF mass spectrometer (Q ExactiveTM HF Hybrid Quadrupole-OrbitrapTM Mass spectrometer, Thermo Fisher Scientific, Rockwell, IL, USA). Mass spectra were acquired at a resolution of 60,000 (MS) and 15,000 (MS/MS) in a m/z range of 400−1500 (MS) and 200–2000 (MS/MS). An isolation threshold of 100,000 counts was determined for precursor’s selection and up to top 25 precursors were chosen for fragmentation with high-energy collisional dissociation (HCD) at 25 NCE and 100 ms accumulation time. Precursors with a charged state of +1 were rejected and all measured precursors were excluded from measurement for 20 s. At least three technical runs were measured for each sample.\n\nSeveral technical replicates of our biological replicates were measured and the mass spectrometer did not perform well on all of the technical replicates (e.g. voltage issues/lack of ionization spray during measurement). Therefore, we excluded some technical replicates leading to an unequal number of technical replicates.     The obtained raw data were processed using the MaxQuant software (version 1.5.5.1, Jürgen Cox, Max Planck Institute of Biochemistry, Martinsried, Germany) with the built-in search engine Andromeda. Protein sequences of the complete mouse proteome provided by Uniprot (August 2016) was used for protein identification with Andromeda. Carbamidomethylation of cysteines was set as fixed modification and protein N-terminal acetylation as well as oxidation of methionines was set as variable modification for the peptide search. A maximum mass deviation of 4.5 ppm was allowed for precursor’s identification and 20 ppm were set as match tolerance for fragment identification (acquisition in Orbitrap). Up to two missed cleavages were allowed for trypsin digestion. The software option “Match between runs” was enabled and features within a time window of 0.7 min were used to match between runs. The false discovery rates (FDR) for peptide and protein identifications were set to 1%. Only unique peptides were used for label-free quantification (LFQ) according to the method described by Cox et al.\n\nRaw files were converted into a .mzML file format using ProteoWizard 3.0.10875.     Male C57/BL6 mice (four–five months old) were selected for spaceflight and ground control experiments. At the time of spaceflight and at the start of the related ground control experiments, the mice had average weight 22 ± 2 g. All mice were pathogen-free. To avoid violent behavior mice were trained before the flight and ground control experiment to form the stable groups of three mice each. Animals were adapted to paste diet. Stable cohorts of three mice were housed in each habitat during spaceflight and ground control experiment. During spaceflight the mice were fed with paste-like food with 76–78% water content developed at IBMP RAS. The mice were kept in a natural light-dark cycle (12 h light and 12 h dark). In our experiment, we compared liver proteomes of the mice which passed 30 days (from 19 April 2013 to 19 May 2013) in a biosatellite in space and sampled 13–25 h after landing (flight group) with mice of the same spaceflight sampled seven days after landing (post-flight group). Mice held in a biosatellite on Earth in the similar cage from 26 July 2013 to 26 August 2013 under the corresponding housing and climate conditions (temperature, humidity, and atmosphere gas composition) served as control group. The environmental conditions as well as food delivery were continuously recorded during spaceflight.     All mice were euthanized by cervical dislocation; livers were immediately sampled and stored at −80 °C until further procedures.     On-board dosimetry details including schematics are available at: https://genelab-data.ndc.nasa.gov/genelab/environmental/radiation/BION-M1/\n  Summary dosimetry is given per sample. Ground Control samples were assumed to have had background radiation exposure, but exposure was not actually measured.",
+      "Material Type": "Liver",
+      "Study Identifier": "OSD-209",
+      "Study Person": {
+       "First Name": "Viktoria Victor",
+       "Middle Initials": "",
+       "Last Name": "Anselm Zgoda"
+      },
+      "ESA Acronym": "",
+      "Acknowledgments": "",
+      "Managing NASA Center": "",
+      "Data Source Type": "cgene",
+      "Mission": {
+       "Start Date": "19-Apr-2013",
+       "End Date": "19-May-2013",
+       "Name": "Bion-M1"
+      },
+      "Study Grant Number": "16-44-03007",
+      "Experiment Platform": "",
+      "Study Factor Name": "Spaceflight     Dissection Timeline     Absorbed Radiation Dose",
+      "Study Publication Author List": "Viktoria Anselm  Svetlana Novikova 2  and Victor Zgoda",
+      "Study Assay Technology Platform": "Exactive (Thermo Scientific)",
+      "Authoritative Source URL": "OSD-209/",
+      "Project Identifier": "Bion-M1",
+      "thumbnail": "/geode-py/ws/studies/OSD-209/image",
+      "Project Title": "",
+      "Study Public Release Date": 1503360000.0,
+      "Project Link": "",
+      "Study Publication Title": "Re-Adaption on Earth after Spaceflights Affects the Mouse Liver Proteome",
+      "organism": "Mus musculus",
+      "Accession": "OSD-209",
+      "Study Assay Technology Type": "mass spectrometry",
+      "Study Title": "Re-Adaption on Earth after Spaceflights Affects the Mouse Liver Proteome",
+      "Study Protocol Type": "extraction     mass spectrometry     data transformation     mouse habitation     sample collection     Radiation Dosimetry",
+      "Project Type": "Spaceflight Study",
+      "Study Funding Agency": "Russian Scientific Foundation",
+      "Study Factor Type": "Space Flight     dissection protocol     Absorbed Radiation Dose",
+      "Factor Value": "",
+      "Study Description": "Harsh environmental conditions including microgravity and radiation during prolonged spaceflights are known to alter hepatic metabolism. Our studies have focused on the analysis of possible changes in metabolic pathways in livers of mice which experienced 30 days of spaceflight with and without an additional re-adaption period of 7 days compared to control mice on Earth. Utilizing shotgun mass spectrometry and label-free quantification, we performed proteomic profiling to investigate mice livers from the spaceflight project “Bion-M 1”. No significant alterations in protein levels were observed between control mice liver and spaceflight mice which is possibly caused by insufficient fold change detection combined with high variances within the groups. In contrast, our results show that more than a third of the quantified protein levels are altered comparing the liver proteome of mice with and without re-adaption time after their spaceflight. Proteins related to amino acid metabolism showed higher levels after re-adaption, which may indicate higher rates of gluconeogenesis. Members of the peroxisome proliferator-activated receptor pathway reconstitute their level after 7 days due to a decrease in fold change, which indicates decreased signs of non-alcoholic fatty liver disease. Moreover, bile acid secretion regenerates on Earth due to reconstitution of related transmembrane proteins and elevated levels of the drug-metabolising enzymes belonging to the CYP superfamily decrease 7 days after the spaceflight. Thus, our study demonstrates reconstitution of pharmacological response and early signs of non-alcoholic fatty liver disease recover within 7 days, whereas glucose uptake should be monitored due to alterations in gluconeogenesis.",
+      "Study Protocol Name": "extraction     mass spectrometry     data transformation     mouse habitation protocol     sample collection     radiation dosimetry",
+      "Characteristics": "",
+      "Parameter Value": "",
+      "Identifiers": "GLDS-209",
+      "Data Source Accession": "PXD005102"
+     },
+     "highlight": {
+      "all": [
+       "Twenty milligrams of each <em>mouse</em> <em>liver</em> were washed with PBS, homogenized in 200 μL lysis buffer (4% SDS",
+       "<em>Liver</em>",
+       "<em>cgene</em>",
+       "Re-Adaption on Earth after Spaceflights Affects the <em>Mouse</em> <em>Liver</em> Proteome",
+       "Re-Adaption on Earth after Spaceflights Affects the <em>Mouse</em> <em>Liver</em> Proteome"
+      ]
+     }
+    },
+    {
+     "_index": "study",
+     "_type": "docs",
+     "_id": "iZ6XD44BKCnU7lGjHbkg",
+     "_score": 6.3408175,
+     "_source": {
+      "Authoritative Source URL": "OSD-686/",
+      "Flight Program": "International Space Station (ISS)",
+      "Mission": {
+       "End Date": "09/17/2017",
+       "Start Date": "08/14/2017",
+       "Name": "SpaceX-12"
+      },
+      "Material Type": "Liver",
+      "Project Identifier": "MHU-2",
+      "Accession": "OSD-686",
+      "Identifiers": "GLDS-617",
+      "Study Identifier": "OSD-686",
+      "Study Protocol Name": "Animal Husbandry     sample collection     Nucleic Acid Extraction     Library Construction     Nucleic Acid Sequencing     GeneLab raw data processing protocol     GeneLab RNAseq data processing protocol",
+      "Study Assay Technology Type": "RNA Sequencing (RNA-Seq)",
+      "Acknowledgments": "Liver samples of mice were provided by the Japan Aerospace Exploration Agency (Tsukuba, Japan) for the recruitment of rodent sample sharing. The mRNA obtained from the livers of mice was sequenced at Rhelixa Inc. (Chiyoda, Japan). We would like to thank Editage (www.editage.com) for English language editing.",
+      "Study Assay Technology Platform": "Illumina NovaSeq 6000",
+      "Study Person": {
+       "Last Name": "Kurosawa Sugimoto Imai Atsuji Yamada Kawano Ohtsu Suzuki",
+       "Middle Initials": "",
+       "First Name": "Ryo Ryota Hiroe Kohei Koji Yusuke Iwao Kengo"
+      },
+      "Study Protocol Type": "Animal Husbandry     sample collection     Nucleic Acid Extraction     Library Construction     Nucleic Acid Sequencing     data transformation     data transformation",
+      "Space Program": "JAXA",
+      "Study Title": "Impact of spaceflight and artificial gravity on sulfur metabolism in mouse liver: sulfur metabolomic and transcriptomic analysis",
+      "Study Factor Type": "Space Flight     Gravity, Altered",
+      "Study Public Release Date": 1709596800.0,
+      "Parameter Value": "",
+      "thumbnail": "/geode-py/ws/studies/OSD-686/image",
+      "Study Factor Name": "Spaceflight     Altered Gravity",
+      "Study Assay Measurement Type": "transcription profiling",
+      "Project Type": "Spaceflight Study",
+      "Factor Value": "",
+      "Data Source Accession": "GSE240751",
+      "Project Title": "",
+      "Study Funding Agency": "I.O.’s work was supported by JSPS KAKENHI Grant Number JP19H05679, “Post-Koch Ecology” (Principal Investigator: N. Takaya, University of Tsukuba, Tsukuba, Japan); JP19H05687. His work was supported in part by JSPS KAKENHI Grant Number JP19K22327A. His work was supported in part by the Cabinet Office, Government of Japan, Cross-ministerial Strategic Innovation Promotion Program (SIP), “Technologies for Smart Bio-industry and Agriculture” (funding agency: Bio-oriented Technology Research Advancement Institution, NARO), and the Program on Open Innovation Platform with Enterprises, Research Institute and Academia from JST (JSTOPERA; Program Grant Number JPMJOP1832), Japan.",
+      "Study Protocol Description": "All mouse experiments were approved by the Institutional Animal Care and Use Committee of the University of Tsukuba, JAXA, Explore Biolabs, and NASA, and were conducted in accordance with the applicable guidelines in Japan and the United States of America. All animal procedures conformed to the ARRIVE guidelines for reporting animal research. The mouse liver samples were unanalyzed samples from the mouse breeding experiments performed by JAXA on the International Space Station (ISS) Kibo in 2017 as described in https://doi.org/10.1038/s41526-019-0077-0. Briefly, pre-launch acclimation was conducted in the Space Station Processing Facility Science Annex at the Kennedy Space Center (KSC) (FL, USA). Five-week-old C57BL/6J male mice (stock number 000664) were purchased from The Jackson Laboratory (Bar Harbor, ME, USA) for space and ground control experiments. Twelve flight mice were given a health check by the NASA Launch Facility veterinarian before installation into the transportation cage unit (TCU). The selected mice were installed into the TCU and launched to the ISS via Space-X12 on August 14, 2017 (GMT). The Space-X12 arrived at the ISS on August 17, 2017 (GMT), and mice were relocated from the TCU to the habitat cage units (HCU) by an astronaut. We divided the mice into two groups of six mice each [AG (approximately 1 g, at a centrifugation speed of 77 rpm) and MG], and they were caged in the ISS for approximately 30 days. This time span was determined based on the flight schedule of this mission (mission : MHU-2). The mice were relocated from the HCU to the TCU for return to Earth on September 16, 2017 (GMT), and the Dragon vehicle loading the TCU splashed down in the Pacific Ocean off the coast of California on September 17, 2017 (GMT). The environmental conditions of housing were as close as possible to acclimation conditions at KSC, and mouse diets and water consumption were the same as those used during the flight as previously described; for example, the temperature was controlled at 23 +/- 3 C in flight and 23.0 C on the ground, the humidity was controlled at 40 +/- 15% in flight and 47.3% on the ground, and the CO2 concentration was 0.29% for A1G mice onboard, 0.33% for MG mice onboard, and 0.04% on the ground. All the mice were sacrificed and dissected within 36.5 h of splashdown. Isoflurane-anesthetized mice were euthanized by exsanguination.     The organs were removed and snap-frozen in liquid N2, kept in a − 80 C freezer. A ground control experiment was conducted from January 18 to March 22, 2018, at JAXA (Tsukuba, Japan).     A piece of liver weighing 20–30 mg was cut from each liver sample on dry ice. Homogenization was performed using a disposable homogenizer (Biomasher II, AS ONE CORPORATION, Osaka, Japan) on ice. RNA was isolated and purified using NucleoSpin RNA (Takara, Kusatsu, Shiga, Japan) according to the manufacturer’s instructions. RNA was eluted in 40 ul RNase-free water per sample. The concentration and absorbance ratios of all RNA samples were measured using a NanoDrop 2000 spectrophotometer (Thermo Fisher Scientific, Waltham, MA, USA).     The Poly(A) mRNA Magnetic Isolation Module (New England Biolabs, Ipswich, MA, USA) for poly(A) RNA preparation and NEBNext Ultra Directional RNA Library Prep Kit for Illumina (New England Biolabs, Ipswich, MA, USA) were used for library preparation.     The messenger RNA (mRNA) obtained from the livers of mice was sequenced using NovaSeq 6000 (Illumina Inc., San Diego, CA).     Fastq format was checked with fastq_utils v0.25.1. Quality assessment of reads was performed with FastQC v0.12.1 and reports were combined with MultiQC v1.26. rRNA percentages of reads were estimated with the 'hts_SeqScreener' program of htstream v1.3.3 screened against a fasta file of Mus-musculus rRNA sequences retrieved from NCBI on 01-Sep-2021.     Data were processed as described in GL-DPPD-7101-G (https://github.com/nasa/GeneLab_Data_Processing/blob/master/RNAseq/Pipeline_GL-DPPD-7101_Versions/GL-DPPD-7101-G.md), using NF_RCP version 2.0.2 (https://github.com/nasa/GeneLab_RNASeq_Workflow/tree/NF_RCP_2.0.2). In short, raw fastq files were filtered using Trim Galore! (version 0.6.10) powered by Cutadapt (version 4.2). Trimmed fastq file quality was evaluated with FastQC (version 0.12.1), and MultiQC (version 1.26) was used to generate MultiQC reports. Mus Musculus STAR and RSEM references were built using STAR (version 2.7.11b) and RSEM (version 1.3.3), respectively, Ensembl release 112, genome assembly GRCm39 (Mus_musculus.GRCm39.dna.primary_assembly.fa) and the following gtf annotation file: Mus_musculus.GRCm39.112.gtf. Trimmed reads were aligned to the Mus Musculus STAR reference with STAR (version 2.7.11b) and alignment log files were compiled with MultiQC (version 1.26). Aligned reads were assessed for strandedness using RSeQC infer_experiment.py (version 5.0.4), gene body coverage using RSeQC geneBody_coverage.py (version 5.0.4), inner distance was assessed using RSeQC inner_distance.py (version 5.0.4), and distribution of RNA features using RSeQC read_distribution.py (version 5.0.4). Aligned reads from all samples were quantified using RSEM (version 1.3.3), with strandedness set to reverse and RSEM count log files were compiled with MultiQC (version 1.26). To create a set of rRNA-removed quantification data, Ensembl IDs mapping to ribosomal RNA (rRNA) were removed from the RSEM gene count data. Both the original set of RSEM quantification data and the rRNA-removed data were subject to differential gene expression analysis as follows. A runsheet was generated with dp_tools (version 1.3.8) and the runsheet and quantification data were imported to R (version 4.4.2) with tximport (version 1.34.0) and normalized with DESeq2 (version 1.46.0) median of ratios method. Normalized gene counts were subject to differential expression analysis. Differential expression analysis was performed in R (version 4.4.2) using DESeq2 (version 1.46.0); all groups were compared pairwise using the Wald test and the likelihood ratio test was used to generate the F statistic p-value. Gene annotations were assigned using the custom annotation tables generated in-house as detailed in GL-DPPD-7110-A (https://github.com/nasa/GeneLab_Data_Processing/blob/GL_RefAnnotTable-A_1.1.0/GeneLab_Reference_Annotations/Pipeline_GL-DPPD-7110_Versions/GL-DPPD-7110-A/GL-DPPD-7110-A.md), with STRINGdb (version 2.16.4), PANTHER.db (version 1.0.12), and org.Mm.eg.db (version 3.19.1).",
+      "Experiment Platform": "Multiple Artificial- gravity Research System (MARS)",
+      "Characteristics": "",
+      "Study Grant Number": "",
+      "Study Publication Author List": "Kurosawa R  Sugimoto R  Imai H  Atsuji K  Yamada K  Kawano Y  Ohtsu I  Suzuki K.",
+      "Project Link": "",
+      "Study Publication Title": "Impact of spaceflight and artificial gravity on sulfur metabolism in mouse liver: sulfur metabolomic and transcriptomic analysis.",
+      "Managing NASA Center": "Kennedy Space Center (KSC)",
+      "Study Description": "Spaceflight induces hepatic damage, partially owing to oxidative stress caused by the space environment such as microgravity and space radiation. We examined the roles of anti-oxidative sulfur-containing compounds on hepatic damage after spaceflight. We analyzed the livers of mice on board the International Space Station for 30 days. During spaceflight, half of the mice were exposed to artificial earth gravity (1 g) using centrifugation cages. Sulfur-metabolomics of the livers of mice after spaceflight revealed a decrease in sulfur antioxidants (ergothioneine, glutathione, cysteine, taurine, thiamine, etc.) and their intermediates (cysteine sulfonic acid, hercynine, N-acethylserine, serine, etc.) compared to the controls on the ground. Furthermore, RNA-sequencing showed upregulation of gene sets related to oxidative stress and sulfur metabolism, and downregulation of gene sets related to glutathione reducibility in the livers of mice after spaceflight, compared to controls on the ground. These changes were partially mitigated by exposure to 1 g centrifugation. For the first time, we observed a decrease in sulfur antioxidants based on a comprehensive analysis of the livers of mice after spaceflight. Our data suggest that a decrease in sulfur-containing compounds owing to both microgravity and other spaceflight environments (radiation and stressors) contributes to liver damage after spaceflight.",
+      "organism": "Mus musculus",
+      "Data Source Type": "cgene",
+      "ESA Acronym": ""
+     },
+     "highlight": {
+      "all": [
+       "<em>Liver</em>",
+       "Impact of spaceflight and artificial gravity on sulfur metabolism in <em>mouse</em> <em>liver</em>: sulfur metabolomic",
+       "The <em>mouse</em> <em>liver</em> samples were unanalyzed samples from the <em>mouse</em> breeding experiments performed by JAXA",
+       "Impact of spaceflight and artificial gravity on sulfur metabolism in <em>mouse</em> <em>liver</em>: sulfur metabolomic",
+       "<em>cgene</em>"
+      ]
+     }
+    },
+    {
+     "_index": "study",
+     "_type": "docs",
+     "_id": "I9_6g4QB28eYt3lGMbZC",
+     "_score": 6.319148,
+     "_source": {
+      "Space Program": "NASA",
+      "Flight Program": "Space Transportation System (STS)",
+      "Study Assay Measurement Type": "transcription profiling",
+      "Study Protocol Description": "Data collected from placebo mice flown on STS-135 as part of the CBTM-3 payload sponsored by Amgen and BioServe Space Technologies. On July 8, 2011, age- and weight-matched female C57BL/6CR mice (n equals 15/group) were placed into three Animal Enclosure Modules (AEMs, 2 groups of 5 per AEM separated by a wire mesh) and flown on the Space Shuttle Atlantis (STS-135) for 13 days. There were two sets of ground controls housed at the Space Life Science Laboratory (SLSL) at KSC. Due to the nature of the NASA BSP program, we did not receive tissues from all mice for all assays.Ground AEM control mice were placed into the same hardware used in flight and environmental parameters such as temperature and CO2 levels were matched as closely as possible based on 48-hour delayed telemetry data. Conditions were controlled for temperature, humidity, and a 12:12 hr light:dark cycle; food (food bars developed by NASA Ames) and water was provided ad libitum. Vivarium control mice were housed in standard shoebox cages and fed standard rodent chow. Vivarium mice were used to normalize cell counts, minimizing day-to-day variability.     Mice were euthanized and dissected within 3-5 hours of landing. As part of the primary science, all mice underwent dual energy X-ray absorptiometry (DEXA) densitometry (Piximus, Inc., Fitchburg, WI) immediately prior to anesthesia and euthanization. Mice were anesthetized with 3-5% isoflurane and euthanized with 100% CO2 and exsanguination. These studies were approved by the NASA Ames and University of Colorado at Boulder Institutional Animal Care and Use Committees (IACUCs).\n\nTissue Handling: Tissues were harvested, weighed, and processed at the KSC. Each spleen was cut in half, placed into complete Roswell Park Memorial Institute-1640 (RPMI-1640) medium with 20% bovine calf serum and shipped on ice via overnight courier to LLU for further processing. Both adrenal and liver tissues were snap frozen in liquid nitrogen at the time of dissection and stored at -80C until analysis.     The absorbed dose from ionizing radiation received by the flight specimens was estimated using TLD passive dosimeters located in the middeck of the space shuttle, where the payload was located. More specifically, we computed the average between three dosimeters (DLOC1, DLOC2, and DLOC3) for the mission and we divided it by the total duration of the mission to estimate the average absorbed dose rate in mGy/day. This dose rate did not include any shielding effects from the hardware where the specimens resided. The total absorbed dose in water was then computed by simply multiplying the average dose rate with the duration of the experiment. The duration of the experiment was defined as the time in space during which the specimen was 'living'. Once the specimen was frozen or fixed, the experiment was considered stopped. A table with these detailed computations for all space shuttle datasets is available on GeneLab at https://genelab.nasa.gov/environmental/radiation. The ground samples were not assessed for radiation exposure.     Data were processed as described in GL-DPPD-7114 (https://github.com/nasa/GeneLab_Data_Processing/blob/master/Microarray/Affymetrix/Pipeline_GL-DPPD-7114_Versions/GL-DPPD-7114.md) using NF_MAAffymetrix version 1.0.5 (https://github.com/nasa/GeneLab_Data_Processing/tree/NF_MAAffymetrix_1.0.5/Microarray/Affymetrix/Workflow_Documentation/NF_MAAffymetrix). In short, a RunSheet containing raw data file location and processing metadata from the study's *ISA.zip file was generated using dp_tools (version 1.3.4). The raw array data files were loaded into R (version 4.1.3) using oligo (version 1.58.0). Raw data quality assurance density plot, pseudo images, MA plots, and boxplots were generated using oligo (version 1.58.0). The raw probe level intensity data was background corrected and normalized across arrays via the oligo (version 1.58.0) quantile method. Normalized probe level data quality assurance density plot, pseudo images, MA plots, and boxplots were generated using oligo (version 1.58.0). Normalized probe level data was summarized to the probeset level using the oligo (version 1.58.0) RMA method. Ensembl gene ID mappings were retrieved for each probeset using biomaRt (version 2.50.0), Ensembl database (ensembl.org, release 107). Differential expression analysis was performed in R (version 4.1.3) using limma (version 3.50.3); all groups were compared pairwise for each probeset to generate a moderated t-statistic and associated p- and adjusted p-value. Gene annotations were assigned for every probeset that mapped to exactly one Ensembl gene ID using the custom annotation tables generated in-house as detailed in GL-DPPD-7110 (https://github.com/nasa/GeneLab_Data_Processing/blob/GL_RefAnnotTable_1.0.0/GeneLab_Reference_Annotations/Pipeline_GL-DPPD-7110_Versions/GL-DPPD-7110/GL-DPPD-7110.md), with STRINGdb (version 2.8.4), PANTHER.db (version 1.0.11), and org.Mm.eg.db (version 3.15.0).     RNA isolation was performed using the RNeasy Mini Kit (Qiagen, Inc. Valencia, CA) as per the manufacturer's instructions. A maximum of 30-mg frozen liver/mouse tissue was used.\n\nTarget Preparation/Processing for GeneChip Analysis: After isolation, RNA was frozen at -80C and shipped on dry ice to the University of California, Irvine (UCI) Genomics High-Throughput Facility (GHTF) for further analysis. The following protocol was provided by the UCI GHTF. Isolated total RNA samples were processed as recommended by Affymetrix, Inc. (Affymetrix GeneChip Whole Transcript Sense Target Labeling Assay Manual, Affymetrix, Inc., Santa Clara, CA). In brief, total RNA was initially isolated as described above and then put through an RNeasy spin column (Qiagen, Chatsworth, CA) for further clean up. Eluted total RNAs were quantified by NanoDrop (ThermoScientific, Wilmington, DE) and the concentrations of sample aliquots were adjusted to 100 ng/ul. Total RNA samples were assessed for quality prior to performing target preparation/processing steps by loading approximately 25-250 ng of each sample onto a RNA 6000 Nano LabChip, which was evaluated on an Agilent Biolanalyzer 2100 (Agilent Technologies, Palo Alto, CA).     The Ambion whole transcript (WT) expression kit (Life Technologies, Carlsbad, CA) was used to prepare RNA samples for whole transcriptome microarray analysis. Briefly, random hexamers that were tagged with a T7 promoter were used in first strand synthesis of cDNA. Then, using the T7 promoter, second strand synthesis was performed and the double-stranded cDNA was subsequently used as a template in an in vitro transcription reaction to generate many copies of antisense cRNA. 10 ug of antisense cRNA was input into a second cycle cDNA reaction using reverse transcriptase and random hexamers to produce single- stranded DNA in the sense orientation. The single-stranded DNA was fragmented to an average length of 70 bases and then labeled using a recombinant terminal deoxynucleotidyl transferase (TdT) and an Affymetrix proprietary DNA labeling reagent that was covalently linked to biotin.     Two ug of the labeled, fragmented single-stranded cDNA was hybridized at 45C with rotation for 17 hours (Affymetrix GeneChip Hybridization Oven 640) to probe sets present on an Affymetrix GeneChip 1.0ST array. The GeneChip arrays were washed and then stained with streptavidin-phycoerythrin on an Affymetrix Fluidics Station 450 (Fluidics protocol FS450_007).     Arrays were scanned using GeneChip Scanner 3000 7G and Command Console Software v. 3.2.3 to produce .CEL intensity files.",
+      "Material Type": "Liver",
+      "Study Identifier": "OSD-25",
+      "Study Person": {
+       "First Name": "Michael Xiao Nina Karen",
+       "Middle Initials": "J Wen",
+       "Last Name": "Pecaut Mao Nishiyama Jonscher"
+      },
+      "ESA Acronym": "",
+      "Acknowledgments": "",
+      "Managing NASA Center": "Ames Research Center (ARC)",
+      "Data Source Type": "cgene",
+      "Mission": {
+       "Start Date": "07/08/2011",
+       "End Date": "07/21/2011",
+       "Name": "STS-135"
+      },
+      "Study Grant Number": "NNX10AJ31G",
+      "Experiment Platform": "Animal Enclosure Module (AEM)",
+      "Study Factor Name": "Spaceflight",
+      "Study Publication Author List": "Mao XW  Pecaut MJ  Stodieck LS  Ferguson VL  Bateman TA  Bouxsein ML  Gridley DS.     Gridley DS  Mao XW  Stodieck LS  Ferguson VL  Bateman TA  Moldovan M  Cunningham CE  Jones TA  Slater JM  Pecaut MJ.     Mao XW  Pecaut MJ  Stodieck LS  Ferguson VL  Bateman TA  Bouxsein M  Jones TA  Moldovan M  Cunningham CE  Chieu J  Gridley DS.     Jonscher KR  Alfonso-Garcia A  Suhalim JL  Orlicky DJ  Potma EO  Ferguson VL  Bouxsein ML  Bateman TA  Stodieck LS  Levi M  Friedman JE  Gridley DS  Pecaut MJ.     Pecaut MJ  Mao XW  Bellinger DL  Jonscher KR  Stodieck LS  Ferguson VL  Bateman TA  Mohney RP  Gridley DS     Blaber EA  Pecaut MJ  Jonscher KR.     Beheshti A  Ray S  Fogle H  Berrios D  Costes SV     Beheshti A  Cekanaviciute E  Smith DJ  Costes SV",
+      "Study Assay Technology Platform": "Affymetrix",
+      "Authoritative Source URL": "OSD-25/",
+      "Project Identifier": "CBTM-3",
+      "thumbnail": "/geode-py/ws/studies/OSD-25/image",
+      "Project Title": "Commercial Biomedical Test Module-3",
+      "Study Public Release Date": 1446076800.0,
+      "Project Link": "https://lsda.jsc.nasa.gov/scripts/experiment/exper.aspx?exp_index=1983",
+      "Study Publication Title": "Biological and metabolic response in STS-135 space-flown mouse skin.     Changes in mouse thymus and spleen after return from the STS-135 mission in space.     Spaceflight environment induces mitochondrial oxidative damage in ocular tissue.     Spaceflight Activates Lipotoxic Pathways in Mouse Liver     Is spaceflight-induced immune dysfunction linked to systemic changes in metabolism     Spaceflight Activates Autophagy Programs and the Proteasome in Mouse Liver     A microRNA signature and TGF-β1 response were identified as the key master regulators for spaceflight response     Global transcriptomic analysis suggests carbon dioxide as an environmental stressor in spaceflight: A systems biology GeneLab case study",
+      "organism": "Mus musculus",
+      "Accession": "OSD-25",
+      "Study Assay Technology Type": "DNA microarray",
+      "Study Title": "STS-135 Liver Transcriptomics",
+      "Study Protocol Type": "mouse habitation     sample collection     Radiation Dosimetry     data transformation     RNA extraction     labeling     nucleic acid hybridization     data collection",
+      "Project Type": "Spaceflight Study",
+      "Study Funding Agency": "This study was supported by the NASA Cooperative Agreement NNX10AJ31G 'Cooperative Research in Proton Space Radiation', the LLUMC (Loma Linda University Medical Center) Department of Radiation Medicine and the University of Colorado Anschutz Medical Center Department of Anesthesiology. Liver samples were obtained through the NASA Biospecimen Sharing Program.",
+      "Study Factor Type": "Space Flight",
+      "Factor Value": "",
+      "Study Description": "Mice were flown onboard STS-135 and returned to Earth for analysis. Livers were collected within 3-4 hours of landing and snap frozen in liquid nitrogen. Samples were shipped to UCI Genomics High Throughput Facility for analysis.",
+      "Study Protocol Name": "mouse habitation     sample collection     radiation dosimetry     GeneLab microarray data processing protocol     RNA extraction     labeling     nucleic acid hybridization     data collection",
+      "Characteristics": "",
+      "Parameter Value": "",
+      "Identifiers": "GLDS-25",
+      "Data Source Accession": ""
+     },
+     "highlight": {
+      "all": [
+       "A maximum of 30-mg frozen <em>liver</em>/<em>mouse</em> tissue was used.",
+       "<em>Liver</em>",
+       "<em>cgene</em>",
+       "Spaceflight Activates Lipotoxic Pathways in <em>Mouse</em> <em>Liver</em>     Is spaceflight-induced immune dysfunction",
+       "STS-135 <em>Liver</em> Transcriptomics"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

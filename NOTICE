@@ -1,0 +1,91 @@
+nasa-mcp
+Copyright (c) 2026 Tyson Lee Swetnam
+Licensed under the MIT License (see LICENSE). The copyright holder is an open owner
+decision (DESIGN.md §16, O1). Documentation (docs/) is licensed CC BY 4.0.
+
+------------------------------------------------------------------------------
+Third-party code
+------------------------------------------------------------------------------
+
+Parts of this software are adapted from idss-mesa/neon-mcp
+(https://github.com/idss-mesa/neon-mcp, commit 9655dc909da753efebe5fd6e8d33b006e3274982),
+Copyright (c) 2026 The Regents of the University of New Mexico, MIT License, by way of the
+sibling projects daymet-mcp and weather-station-mcp (same licence and holder as this
+project):
+
+  - src/nasa_mcp/registry.py, server.py, logging.py, models/common.py and
+    transport/streamable_http.py follow the structure of the neon-mcp modules of the
+    same names (adapted; see the module docstrings).
+  - scripts/gen_llms_txt.py, scripts/okf_validate.py and
+    scripts/postbuild_agent_surface.py are vendored from neon-mcp (which took them from
+    the UNM-CARC/docs OKF bundle) with project names and texts changed;
+    scripts/gen_tools_reference.py and scripts/gen_config_reference.py are rewritten after
+    the neon-mcp scripts of the same names.
+  - zensical.toml follows the neon-mcp theme and Markdown settings.
+
+The MIT License text of neon-mcp:
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this
+  software and associated documentation files (the "Software"), to deal in the Software
+  without restriction, including without limitation the rights to use, copy, modify,
+  merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to the following
+  conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies
+  or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+  PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+  HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+  CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+  OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+------------------------------------------------------------------------------
+NASA and third-party data (not covered by the MIT License)
+------------------------------------------------------------------------------
+
+nasa-mcp is not endorsed by or affiliated with NASA. Data, images and text returned by
+this server stay under each source's terms:
+
+  - NASA material is generally not subject to copyright in the United States. Credit
+    NASA (and the mission, center or photographer when named), do not use the NASA
+    insignia or logotype, and do not imply NASA endorsement. NASA Images and Media
+    Usage Guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+  - Astronomy Picture of the Day (APOD): many images are copyrighted by their authors,
+    as named in each entry's credit/copyright fields. Do not reuse them without the
+    author's permission. Credit: Astronomy Picture of the Day, NASA / Michigan
+    Technological University (https://apod.nasa.gov/).
+  - NASA Image and Video Library: items may contain third-party material; check each
+    item's description and photographer fields.
+  - NASA Exoplanet Archive: publications should include the acknowledgement "This
+    research has made use of the NASA Exoplanet Archive, which is operated by the
+    California Institute of Technology, under contract with the National Aeronautics
+    and Space Administration under the Exoplanet Exploration Program", and cite the
+    DOI of the table used (Planetary Systems Composite Parameters: 10.26133/NEA13).
+  - GIBS: "We acknowledge the use of imagery provided by services from NASA's Global
+    Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information
+    System (ESDIS)."
+  - OSDR: cite each study by its OSD accession and DOI.
+  - TLE API (https://tle.ivanstanojevic.me/): a third-party service by Ivan Stanojević,
+    listed on api.nasa.gov but not operated by NASA; its data are mirrored from
+    CelesTrak (https://celestrak.org/). Credit the TLE API and CelesTrak, not NASA.
+
+Every tool result carries the credit line for its service in source.citation.
+
+Test fixtures (tests/fixtures/):
+
+  - 51 recorded fixtures: small extracts of responses from the 16 service hosts,
+    fetched on 2026-11-27 without credentials (except api.nasa.gov, see below), with
+    the User-Agent "nasa-mcp/<version> (+https://github.com/idss-mesa/nasa-mcp)".
+    Large bodies were reduced (largest JSON list halved until the file fits 48 KB;
+    GIBS capabilities reduced to a few layers); tests/fixtures/manifest.json gives
+    each original request, transform and date.
+  - api.nasa.gov/synthetic_*.json (NeoWs feed, lookup, browse; InSight): SYNTHETIC
+    fixtures built by scripts/make_synthetic_fixtures.py from DEMO_KEY responses saved
+    during research on 2026-11-27, with arrays trimmed and every link and api_key
+    removed. They carry origin "synthetic" in the manifest.
+
+No API key value is stored in any fixture; scripts/record_fixtures.py check fails if one
+appears.

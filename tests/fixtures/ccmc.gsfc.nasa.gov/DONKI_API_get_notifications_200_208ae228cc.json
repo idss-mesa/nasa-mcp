@@ -1,0 +1,76 @@
+{
+ "status": 200,
+ "json": [
+  {
+   "messageType": "FLR",
+   "messageID": "20240510-AL-001",
+   "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30667/1",
+   "messageIssueTime": "2024-05-10T06:51Z",
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-10T06:41:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30666/-1"
+    },
+    {
+     "activityID": "2024-05-10T06:27:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30666/-1"
+    }
+   ],
+   "messageBody": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Auto-generated Space Weather Notification - Flare intensity has crossed the threshold of M5.0\n##\n## Message Issue Date: 2024-05-10T06:51:02Z\n## Message ID: 20240510-AL-001\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n \n\nSignificant flare detected by GOES.  Flare intensity has crossed the threshold of M5.0.\n\nFlare M5.0 crossing time: 2024-05-10T06:41Z. \n\nIncreased energetic proton fluxes possible. Updates on this event will be provided when available.\n\n## Notes: \n\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
+  },
+  {
+   "messageType": "FLR",
+   "messageID": "20240510-AL-002",
+   "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30668/1",
+   "messageIssueTime": "2024-05-10T11:37Z",
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-10T06:41:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30666/-1"
+    },
+    {
+     "activityID": "2024-05-10T06:27:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30666/-1"
+    }
+   ],
+   "messageBody": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Space Weather Notification - X3.9 Flare\n##\n## Message Issue Date: 2024-05-10T11:37:53Z\n## Message ID: 20240510-AL-002\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n\nSignificant flare detected by GOES.\n\nFlare start time: 2024-05-10T06:27Z. \n\nFlare peak time: 2024-05-10T06:54Z.\n\nFlare intensity: X3.9 class.\n\nSource region: S18W37 (Active Region 13664) (based on SDO imagery).\n\nIncreased energetic proton fluxes possible. Updates on this event will be provided when available.\n\nActivity ID: 2024-05-10T06:27:00-FLR-001.\n\n## Notes: \n\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
+  },
+  {
+   "messageType": "FLR",
+   "messageID": "20240510-AL-006",
+   "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30681/1",
+   "messageIssueTime": "2024-05-10T14:15Z",
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-10T14:08:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30680/-1"
+    },
+    {
+     "activityID": "2024-05-10T13:58:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30680/-1"
+    }
+   ],
+   "messageBody": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Auto-generated Space Weather Notification - Flare intensity has crossed the threshold of M5.0\n##\n## Message Issue Date: 2024-05-10T14:15:08Z\n## Message ID: 20240510-AL-006\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n \n\nSignificant flare detected by GOES.  Flare intensity has crossed the threshold of M5.0.\n\nFlare M5.0 crossing time: 2024-05-10T14:08Z. \n\nIncreased energetic proton fluxes possible. Updates on this event will be provided when available.\n\n## Notes: \n\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
+  },
+  {
+   "messageType": "FLR",
+   "messageID": "20240510-AL-007",
+   "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/30682/1",
+   "messageIssueTime": "2024-05-10T14:28Z",
+   "linkedEvents": [
+    {
+     "activityID": "2024-05-10T14:08:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30680/-1"
+    },
+    {
+     "activityID": "2024-05-10T13:58:00-FLR-001",
+     "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/FLR/30680/-1"
+    }
+   ],
+   "messageBody": "## Community Coordinated Modeling Center Database Of Notifications, Knowledge, Information ( CCMC DONKI )\n## Message Type: Space Weather Notification - M5.9 Flare\n##\n## Message Issue Date: 2024-05-10T14:28:15Z\n## Message ID: 20240510-AL-007\n##\n## Disclaimer: NOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly.\n\n\n## Summary:\n\nSignificant flare detected by GOES.\n\nFlare start time: 2024-05-10T13:58Z. \n\nFlare peak time: 2024-05-10T14:11Z.\n\nFlare intensity: M5.9 class.\n\nSource region: S16W40 (Active Region 13664) (based on SDO imagery).\n\nIncreased energetic proton fluxes possible. Updates on this event will be provided when available.\n\nActivity ID: 2024-05-10T13:58:00-FLR-001.\n\n## Notes: \n\n\n\nCommunity Coordinated Modeling Center Database Of Notifications, Knowledge, Information (CCMC DONKI) Disclaimer\n\nData and/or information stored within the CCMC DONKI is provided \"as is\" without any warranty of any kind, either expressed, implied, or statutory, including, but not limited to, any warranty that the data and/or information will conform to specifications, any implied warranties of merchantability, fitness for a particular purpose, or freedom from infringement, any warranty that the information will be error free, or any warranty that documentation, if provided, will conform to the data and/or information. In no event shall the United States Government, or its contractors or subcontractors, be liable for any damages, including, but not limited to, direct, indirect, special or consequential damages, arising out of, resulting from, or in any way connected with this information, whether or not based upon warranty, contract, tort, or otherwise, whether or not injury was sustained by persons or property or otherwise, and whether or not loss was sustained from, or arose out of the results of, or use of, the data and/or information. The United States Government disclaims all warranties and liabilities regarding third party data and/or information, if present in the data and/or information generated and/or compiled by CCMC DONKI, and distributes it \"as is\".\n\nUse of data and/or information stored within the CCMC DONKI does not, in any manner, constitute an endorsement by NASA of any test results, resulting designs, hardware, or other matters. Use of data and/or information stored within the CCMC DONKI does not, in any manner, constitute the grant of a license to RECIPIENT under any NASA copyright, patent, patent application or other intellectual property.\n\nThe terms of this disclaimer shall be construed, and the legal relations between the parties hereto shall be determined, in accordance with United States federal law.\n\nNOAA's Space Weather Prediction Center is the United States Government official source for space weather forecasts. This \"Experimental Research Information\" consists of preliminary NASA research products and should be interpreted and used accordingly."
+  }
+ ],
+ "headers": {
+  "content-type": "application/json"
+ }
+}

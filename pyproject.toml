@@ -1,0 +1,150 @@
+# SPDX-FileCopyrightText: 2026 Tyson Lee Swetnam
+# SPDX-License-Identifier: MIT
+
+[build-system]
+# Exact pin. The same version is hash-locked in uv.lock through the `build` dependency group;
+# the Dockerfile and CI build with --no-build-isolation from that verified environment.
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nasa-mcp"
+dynamic = ["version"]
+description = "Model Context Protocol (MCP 2026-07-28) server for NASA open data APIs: APOD, NeoWs, DONKI, EPIC, EONET, the Image and Video Library, JPL SSD/CNEOS, the Exoplanet Archive, GIBS, Trek, OSDR, SSCWeb, TechPort, TechTransfer and TLE."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "nasa-mcp contributors" }]
+keywords = ["mcp", "nasa", "api.nasa.gov", "apod", "asteroids", "space-weather", "exoplanets", "earth-observation", "model-context-protocol"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = [
+    # MCP 2026-07-28 (stateless core); SDK 2.x low-level Server.
+    "mcp>=2.0,<3",
+    "httpx>=0.28,<1",
+    "pydantic>=2.7,<3",
+    "pyyaml>=6,<7",
+    "structlog>=24,<27",
+    "anyio>=4,<5",
+    "starlette>=0.40,<2",
+    "uvicorn>=0.30,<1",
+    "jsonschema>=4,<5",
+    "defusedxml>=0.7,<1",
+]
+
+[project.urls]
+Homepage = "https://github.com/idss-mesa/nasa-mcp"
+Documentation = "https://idss-mesa.github.io/nasa-mcp/"
+Issues = "https://github.com/idss-mesa/nasa-mcp/issues"
+
+[project.optional-dependencies]
+docs = ["zensical>=0.0.60,<0.1", "pyyaml>=6,<7"]
+dev = [
+    "pytest>=8,<10",
+    "pytest-asyncio>=0.23,<2",
+    "pytest-cov>=5,<8",
+    "hypothesis>=6,<7",
+    "jsonschema>=4,<5",
+    "ruff>=0.6,<0.16",
+    "mypy>=1.10,<2",
+    "types-PyYAML>=6,<7",
+]
+
+[dependency-groups]
+# Build backend (and hatchling's editable-install helper), hash-locked in uv.lock.
+build = ["hatchling==1.33.0", "editables==0.5"]
+
+[project.scripts]
+nasa-mcp = "nasa_mcp.__main__:main"
+
+[tool.hatch.version]
+path = "src/nasa_mcp/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nasa_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/nasa_mcp", "tests", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]
+
+[tool.uv]
+# Hash-pinned lock: uv.lock, including the build backend (`build` group). Docker and CI install
+# with `uv sync --frozen --no-build-isolation`, so no unhashed build dependency is fetched.
+required-version = ">=0.5"
+default-groups = ["build"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [
+    "site",
+    "docs",
+    # vendored from idss-mesa/neon-mcp (itself from UNM-CARC/docs); keep close to upstream
+    "scripts/okf_validate.py",
+    "scripts/gen_llms_txt.py",
+    "scripts/postbuild_agent_surface.py",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "S", "RUF"]
+ignore = [
+    "S105",  # hardcoded-password heuristics fire on constants named *TOKEN*
+    "S106",
+    "S107",
+    "RUF001",  # en dashes / arrows / degree signs in prose are intentional
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 120
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S108", "S311", "S603", "B011", "RUF012"]
+"scripts/**" = ["S603", "S607", "S101", "S310"]
+"scripts/gen_tools_reference.py" = ["E501"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+markers = [
+    "network: talks to the real NASA services (opt-in: pytest -m network)",
+    "apikey: spends api.nasa.gov quota; uses NASA_MCP_NASA__API_KEY or DEMO_KEY (combine with network)",
+]
+addopts = "-ra -m 'not network'"
+filterwarnings = ["ignore::DeprecationWarning:hypothesis.*"]
+
+[tool.coverage.run]
+source = ["nasa_mcp"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 85
+show_missing = true
+skip_covered = true
+exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError", "@overload", "\\.\\.\\."]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["jsonschema", "jsonschema.*", "defusedxml", "defusedxml.*"]
+ignore_missing_imports = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true

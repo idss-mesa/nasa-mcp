@@ -1,0 +1,1306 @@
+{
+ "status": 200,
+ "json": [
+  {
+   "identifier": "20240601004554",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601004554",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.603027,
+    "lon": 157.404785
+   },
+   "dscovr_j2000_position": {
+    "x": 750817.556251,
+    "y": 1220017.9875,
+    "z": 538335.596369
+   },
+   "lunar_j2000_position": {
+    "x": 368391.994159,
+    "y": -8020.3864,
+    "z": -13183.322036
+   },
+   "sun_j2000_position": {
+    "x": 50152094.144241,
+    "y": 131355886.873613,
+    "z": 56940543.85478
+   },
+   "attitude_quaternions": {
+    "q0": -0.26812,
+    "q1": 0.71483,
+    "q2": -0.48401,
+    "q3": 0.42763
+   },
+   "date": "2024-06-01 00:41:06",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.603027,
+     "lon": 157.404785
+    },
+    "dscovr_j2000_position": {
+     "x": 750817.556251,
+     "y": 1220017.9875,
+     "z": 538335.596369
+    },
+    "lunar_j2000_position": {
+     "x": 368391.994159,
+     "y": -8020.3864,
+     "z": -13183.322036
+    },
+    "sun_j2000_position": {
+     "x": 50152094.144241,
+     "y": 131355886.873613,
+     "z": 56940543.85478
+    },
+    "attitude_quaternions": {
+     "q0": -0.26812,
+     "q1": 0.71483,
+     "q2": -0.48401,
+     "q3": 0.42763
+    }
+   }
+  },
+  {
+   "identifier": "20240601015122",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601015122",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.646973,
+    "lon": 140.983887
+   },
+   "dscovr_j2000_position": {
+    "x": 749789.149227,
+    "y": 1220583.860302,
+    "z": 538274.359375
+   },
+   "lunar_j2000_position": {
+    "x": 368477.897808,
+    "y": -4349.084025,
+    "z": -11199.926438
+   },
+   "sun_j2000_position": {
+    "x": 50043577.249622,
+    "y": 131391783.699662,
+    "z": 56956110.020852
+   },
+   "attitude_quaternions": {
+    "q0": -0.268595,
+    "q1": 0.714915,
+    "q2": -0.48359,
+    "q3": 0.42766
+   },
+   "date": "2024-06-01 01:46:33",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.646973,
+     "lon": 140.983887
+    },
+    "dscovr_j2000_position": {
+     "x": 749789.149227,
+     "y": 1220583.860302,
+     "z": 538274.359375
+    },
+    "lunar_j2000_position": {
+     "x": 368477.897808,
+     "y": -4349.084025,
+     "z": -11199.926438
+    },
+    "sun_j2000_position": {
+     "x": 50043577.249622,
+     "y": 131391783.699662,
+     "z": 56956110.020852
+    },
+    "attitude_quaternions": {
+     "q0": -0.268595,
+     "q1": 0.714915,
+     "q2": -0.48359,
+     "q3": 0.42766
+    }
+   }
+  },
+  {
+   "identifier": "20240601025649",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601025649",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.610352,
+    "lon": 124.628906
+   },
+   "dscovr_j2000_position": {
+    "x": 748759.3125,
+    "y": 1221149.375,
+    "z": 538212.9375
+   },
+   "lunar_j2000_position": {
+    "x": 368517.928972,
+    "y": -676.131145,
+    "z": -9214.551939
+   },
+   "sun_j2000_position": {
+    "x": 49935032,
+    "y": 131427600,
+    "z": 56971640
+   },
+   "attitude_quaternions": {
+    "q0": -0.26904,
+    "q1": 0.71499,
+    "q2": -0.483095,
+    "q3": 0.427812
+   },
+   "date": "2024-06-01 02:52:00",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.610352,
+     "lon": 124.628906
+    },
+    "dscovr_j2000_position": {
+     "x": 748759.3125,
+     "y": 1221149.375,
+     "z": 538212.9375
+    },
+    "lunar_j2000_position": {
+     "x": 368517.928972,
+     "y": -676.131145,
+     "z": -9214.551939
+    },
+    "sun_j2000_position": {
+     "x": 49935032,
+     "y": 131427600,
+     "z": 56971640
+    },
+    "attitude_quaternions": {
+     "q0": -0.26904,
+     "q1": 0.71499,
+     "q2": -0.483095,
+     "q3": 0.427812
+    }
+   }
+  },
+  {
+   "identifier": "20240601040217",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601040217",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.654297,
+    "lon": 108.325195
+   },
+   "dscovr_j2000_position": {
+    "x": 747727.841123,
+    "y": 1221714.399999,
+    "z": 538151.25
+   },
+   "lunar_j2000_position": {
+    "x": 368512.042631,
+    "y": 2996.149822,
+    "z": -7228.455626
+   },
+   "sun_j2000_position": {
+    "x": 49826429.333442,
+    "y": 131463341.40543,
+    "z": 56987142.133318
+   },
+   "attitude_quaternions": {
+    "q0": -0.26948,
+    "q1": 0.715089,
+    "q2": -0.48268,
+    "q3": 0.42784
+   },
+   "date": "2024-06-01 03:57:28",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.654297,
+     "lon": 108.325195
+    },
+    "dscovr_j2000_position": {
+     "x": 747727.841123,
+     "y": 1221714.399999,
+     "z": 538151.25
+    },
+    "lunar_j2000_position": {
+     "x": 368512.042631,
+     "y": 2996.149822,
+     "z": -7228.455626
+    },
+    "sun_j2000_position": {
+     "x": 49826429.333442,
+     "y": 131463341.40543,
+     "z": 56987142.133318
+    },
+    "attitude_quaternions": {
+     "q0": -0.26948,
+     "q1": 0.715089,
+     "q2": -0.48268,
+     "q3": 0.42784
+    }
+   }
+  },
+  {
+   "identifier": "20240601050744",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601050744",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.646973,
+    "lon": 91.896973
+   },
+   "dscovr_j2000_position": {
+    "x": 746695.189486,
+    "y": 1222278.655849,
+    "z": 538089.392743
+   },
+   "lunar_j2000_position": {
+    "x": 368460.154181,
+    "y": 6668.239937,
+    "z": -5241.377077
+   },
+   "sun_j2000_position": {
+    "x": 49717826.346159,
+    "y": 131499002.666641,
+    "z": 57002604.333322
+   },
+   "attitude_quaternions": {
+    "q0": -0.26998,
+    "q1": 0.71514,
+    "q2": -0.48223,
+    "q3": 0.42795
+   },
+   "date": "2024-06-01 05:02:55",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.646973,
+     "lon": 91.896973
+    },
+    "dscovr_j2000_position": {
+     "x": 746695.189486,
+     "y": 1222278.655849,
+     "z": 538089.392743
+    },
+    "lunar_j2000_position": {
+     "x": 368460.154181,
+     "y": 6668.239937,
+     "z": -5241.377077
+    },
+    "sun_j2000_position": {
+     "x": 49717826.346159,
+     "y": 131499002.666641,
+     "z": 57002604.333322
+    },
+    "attitude_quaternions": {
+     "q0": -0.26998,
+     "q1": 0.71514,
+     "q2": -0.48223,
+     "q3": 0.42795
+    }
+   }
+  },
+  {
+   "identifier": "20240601061311",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601061311",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.632324,
+    "lon": 75.541992
+   },
+   "dscovr_j2000_position": {
+    "x": 745661.077083,
+    "y": 1222842.5375,
+    "z": 538027.21875
+   },
+   "lunar_j2000_position": {
+    "x": 368362.336816,
+    "y": 10339.687519,
+    "z": -3253.561862
+   },
+   "sun_j2000_position": {
+    "x": 49609191.333268,
+    "y": 131534591.466688,
+    "z": 57018034.533343
+   },
+   "attitude_quaternions": {
+    "q0": -0.27044,
+    "q1": 0.71521,
+    "q2": -0.48181,
+    "q3": 0.42803
+   },
+   "date": "2024-06-01 06:08:22",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.632324,
+     "lon": 75.541992
+    },
+    "dscovr_j2000_position": {
+     "x": 745661.077083,
+     "y": 1222842.5375,
+     "z": 538027.21875
+    },
+    "lunar_j2000_position": {
+     "x": 368362.336816,
+     "y": 10339.687519,
+     "z": -3253.561862
+    },
+    "sun_j2000_position": {
+     "x": 49609191.333268,
+     "y": 131534591.466688,
+     "z": 57018034.533343
+    },
+    "attitude_quaternions": {
+     "q0": -0.27044,
+     "q1": 0.71521,
+     "q2": -0.48181,
+     "q3": 0.42803
+    }
+   }
+  },
+  {
+   "identifier": "20240601071839",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601071839",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.654297,
+    "lon": 59.216309
+   },
+   "dscovr_j2000_position": {
+    "x": 744625.330433,
+    "y": 1223405.937501,
+    "z": 537964.84725
+   },
+   "lunar_j2000_position": {
+    "x": 368218.56323,
+    "y": 14010.972925,
+    "z": -1264.749294
+   },
+   "sun_j2000_position": {
+    "x": 49500497.147816,
+    "y": 131570102.299075,
+    "z": 57033436.666682
+   },
+   "attitude_quaternions": {
+    "q0": -0.27091,
+    "q1": 0.71528,
+    "q2": -0.48138,
+    "q3": 0.42809
+   },
+   "date": "2024-06-01 07:13:50",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.654297,
+     "lon": 59.216309
+    },
+    "dscovr_j2000_position": {
+     "x": 744625.330433,
+     "y": 1223405.937501,
+     "z": 537964.84725
+    },
+    "lunar_j2000_position": {
+     "x": 368218.56323,
+     "y": 14010.972925,
+     "z": -1264.749294
+    },
+    "sun_j2000_position": {
+     "x": 49500497.147816,
+     "y": 131570102.299075,
+     "z": 57033436.666682
+    },
+    "attitude_quaternions": {
+     "q0": -0.27091,
+     "q1": 0.71528,
+     "q2": -0.48138,
+     "q3": 0.42809
+    }
+   }
+  },
+  {
+   "identifier": "20240601082406",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601082406",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.617676,
+    "lon": 42.883301
+   },
+   "dscovr_j2000_position": {
+    "x": 743588.43778,
+    "y": 1223968.697373,
+    "z": 537902.167474
+   },
+   "lunar_j2000_position": {
+    "x": 368028.854993,
+    "y": 17679.773701,
+    "z": 723.801937
+   },
+   "sun_j2000_position": {
+    "x": 49391805.7814,
+    "y": 131605536.216085,
+    "z": 57048801.907838
+   },
+   "attitude_quaternions": {
+    "q0": -0.27134,
+    "q1": 0.715335,
+    "q2": -0.48095,
+    "q3": 0.4282
+   },
+   "date": "2024-06-01 08:19:17",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.617676,
+     "lon": 42.883301
+    },
+    "dscovr_j2000_position": {
+     "x": 743588.43778,
+     "y": 1223968.697373,
+     "z": 537902.167474
+    },
+    "lunar_j2000_position": {
+     "x": 368028.854993,
+     "y": 17679.773701,
+     "z": 723.801937
+    },
+    "sun_j2000_position": {
+     "x": 49391805.7814,
+     "y": 131605536.216085,
+     "z": 57048801.907838
+    },
+    "attitude_quaternions": {
+     "q0": -0.27134,
+     "q1": 0.715335,
+     "q2": -0.48095,
+     "q3": 0.4282
+    }
+   }
+  },
+  {
+   "identifier": "20240601092933",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601092933",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.632324,
+    "lon": 26.499023
+   },
+   "dscovr_j2000_position": {
+    "x": 742549.84375,
+    "y": 1224530.965799,
+    "z": 537839.29971
+   },
+   "lunar_j2000_position": {
+    "x": 367793.179534,
+    "y": 21347.504138,
+    "z": 2712.858871
+   },
+   "sun_j2000_position": {
+    "x": 49283055.280918,
+    "y": 131640896.377776,
+    "z": 57064133.814102
+   },
+   "attitude_quaternions": {
+    "q0": -0.27181,
+    "q1": 0.7154,
+    "q2": -0.48052,
+    "q3": 0.42829
+   },
+   "date": "2024-06-01 09:24:45",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.632324,
+     "lon": 26.499023
+    },
+    "dscovr_j2000_position": {
+     "x": 742549.84375,
+     "y": 1224530.965799,
+     "z": 537839.29971
+    },
+    "lunar_j2000_position": {
+     "x": 367793.179534,
+     "y": 21347.504138,
+     "z": 2712.858871
+    },
+    "sun_j2000_position": {
+     "x": 49283055.280918,
+     "y": 131640896.377776,
+     "z": 57064133.814102
+    },
+    "attitude_quaternions": {
+     "q0": -0.27181,
+     "q1": 0.7154,
+     "q2": -0.48052,
+     "q3": 0.42829
+    }
+   }
+  },
+  {
+   "identifier": "20240601103500",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601103500",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.646973,
+    "lon": 10.114746
+   },
+   "dscovr_j2000_position": {
+    "x": 741510.138499,
+    "y": 1225092.580956,
+    "z": 537776.178097
+   },
+   "lunar_j2000_position": {
+    "x": 367511.651887,
+    "y": 25011.843721,
+    "z": 4701.161652
+   },
+   "sun_j2000_position": {
+    "x": 49174299.808338,
+    "y": 131676171.072914,
+    "z": 57079431.006344
+   },
+   "attitude_quaternions": {
+    "q0": -0.27226,
+    "q1": 0.71549,
+    "q2": -0.48003,
+    "q3": 0.42839
+   },
+   "date": "2024-06-01 10:30:12",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.646973,
+     "lon": 10.114746
+    },
+    "dscovr_j2000_position": {
+     "x": 741510.138499,
+     "y": 1225092.580956,
+     "z": 537776.178097
+    },
+    "lunar_j2000_position": {
+     "x": 367511.651887,
+     "y": 25011.843721,
+     "z": 4701.161652
+    },
+    "sun_j2000_position": {
+     "x": 49174299.808338,
+     "y": 131676171.072914,
+     "z": 57079431.006344
+    },
+    "attitude_quaternions": {
+     "q0": -0.27226,
+     "q1": 0.71549,
+     "q2": -0.48003,
+     "q3": 0.42839
+    }
+   }
+  },
+  {
+   "identifier": "20240601114028",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601114028",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.632324,
+    "lon": -6.218262
+   },
+   "dscovr_j2000_position": {
+    "x": 740468.995878,
+    "y": 1225653.610547,
+    "z": 537712.767689
+   },
+   "lunar_j2000_position": {
+    "x": 367184.166656,
+    "y": 28674.206159,
+    "z": 6689.477058
+   },
+   "sun_j2000_position": {
+    "x": 49065518.263259,
+    "y": 131711372.716165,
+    "z": 57094694.800011
+   },
+   "attitude_quaternions": {
+    "q0": -0.27276,
+    "q1": 0.715541,
+    "q2": -0.479666,
+    "q3": 0.428396
+   },
+   "date": "2024-06-01 11:35:39",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.632324,
+     "lon": -6.218262
+    },
+    "dscovr_j2000_position": {
+     "x": 740468.995878,
+     "y": 1225653.610547,
+     "z": 537712.767689
+    },
+    "lunar_j2000_position": {
+     "x": 367184.166656,
+     "y": 28674.206159,
+     "z": 6689.477058
+    },
+    "sun_j2000_position": {
+     "x": 49065518.263259,
+     "y": 131711372.716165,
+     "z": 57094694.800011
+    },
+    "attitude_quaternions": {
+     "q0": -0.27276,
+     "q1": 0.715541,
+     "q2": -0.479666,
+     "q3": 0.428396
+    }
+   }
+  },
+  {
+   "identifier": "20240601124555",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601124555",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.654297,
+    "lon": -22.587891
+   },
+   "dscovr_j2000_position": {
+    "x": 739426.137788,
+    "y": 1226214.126275,
+    "z": 537649.075736
+   },
+   "lunar_j2000_position": {
+    "x": 366810.919819,
+    "y": 32332.272,
+    "z": 8676.546707
+   },
+   "sun_j2000_position": {
+    "x": 48956678.175722,
+    "y": 131746502.533263,
+    "z": 57109927.042796
+   },
+   "attitude_quaternions": {
+    "q0": -0.27316,
+    "q1": 0.7156,
+    "q2": -0.47918,
+    "q3": 0.42858
+   },
+   "date": "2024-06-01 12:41:07",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.654297,
+     "lon": -22.587891
+    },
+    "dscovr_j2000_position": {
+     "x": 739426.137788,
+     "y": 1226214.126275,
+     "z": 537649.075736
+    },
+    "lunar_j2000_position": {
+     "x": 366810.919819,
+     "y": 32332.272,
+     "z": 8676.546707
+    },
+    "sun_j2000_position": {
+     "x": 48956678.175722,
+     "y": 131746502.533263,
+     "z": 57109927.042796
+    },
+    "attitude_quaternions": {
+     "q0": -0.27316,
+     "q1": 0.7156,
+     "q2": -0.47918,
+     "q3": 0.42858
+    }
+   }
+  },
+  {
+   "identifier": "20240601135123",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601135123",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.632324,
+    "lon": -39.001465
+   },
+   "dscovr_j2000_position": {
+    "x": 738382.22309,
+    "y": 1226774.014561,
+    "z": 537585.178845
+   },
+   "lunar_j2000_position": {
+    "x": 366391.843452,
+    "y": 35986.518665,
+    "z": 10662.62895
+   },
+   "sun_j2000_position": {
+    "x": 48847839.398788,
+    "y": 131781543.733317,
+    "z": 57125123.466659
+   },
+   "attitude_quaternions": {
+    "q0": -0.27365,
+    "q1": 0.71565,
+    "q2": -0.47873,
+    "q3": 0.42869
+   },
+   "date": "2024-06-01 13:46:34",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.632324,
+     "lon": -39.001465
+    },
+    "dscovr_j2000_position": {
+     "x": 738382.22309,
+     "y": 1226774.014561,
+     "z": 537585.178845
+    },
+    "lunar_j2000_position": {
+     "x": 366391.843452,
+     "y": 35986.518665,
+     "z": 10662.62895
+    },
+    "sun_j2000_position": {
+     "x": 48847839.398788,
+     "y": 131781543.733317,
+     "z": 57125123.466659
+    },
+    "attitude_quaternions": {
+     "q0": -0.27365,
+     "q1": 0.71565,
+     "q2": -0.47873,
+     "q3": 0.42869
+    }
+   }
+  },
+  {
+   "identifier": "20240601145650",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601145650",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.588379,
+    "lon": -55.349121
+   },
+   "dscovr_j2000_position": {
+    "x": 737336.858837,
+    "y": 1227333.26665,
+    "z": 537521.046353
+   },
+   "lunar_j2000_position": {
+    "x": 365927.021732,
+    "y": 39636.499973,
+    "z": 12647.479058
+   },
+   "sun_j2000_position": {
+    "x": 48738968.266539,
+    "y": 131816504.868427,
+    "z": 57140287.866684
+   },
+   "attitude_quaternions": {
+    "q0": -0.27415,
+    "q1": 0.715729,
+    "q2": -0.47837,
+    "q3": 0.42864
+   },
+   "date": "2024-06-01 14:52:01",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.588379,
+     "lon": -55.349121
+    },
+    "dscovr_j2000_position": {
+     "x": 737336.858837,
+     "y": 1227333.26665,
+     "z": 537521.046353
+    },
+    "lunar_j2000_position": {
+     "x": 365927.021732,
+     "y": 39636.499973,
+     "z": 12647.479058
+    },
+    "sun_j2000_position": {
+     "x": 48738968.266539,
+     "y": 131816504.868427,
+     "z": 57140287.866684
+    },
+    "attitude_quaternions": {
+     "q0": -0.27415,
+     "q1": 0.715729,
+     "q2": -0.47837,
+     "q3": 0.42864
+    }
+   }
+  },
+  {
+   "identifier": "20240601160217",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601160217",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.617676,
+    "lon": -71.726074
+   },
+   "dscovr_j2000_position": {
+    "x": 736290.033334,
+    "y": 1227891.974902,
+    "z": 537456.600115
+   },
+   "lunar_j2000_position": {
+    "x": 365416.486127,
+    "y": 43281.758422,
+    "z": 14630.849603
+   },
+   "sun_j2000_position": {
+    "x": 48630071.466776,
+    "y": 131851398.465837,
+    "z": 57155415.998861
+   },
+   "attitude_quaternions": {
+    "q0": -0.274594,
+    "q1": 0.715765,
+    "q2": -0.477885,
+    "q3": 0.428837
+   },
+   "date": "2024-06-01 15:57:28",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.617676,
+     "lon": -71.726074
+    },
+    "dscovr_j2000_position": {
+     "x": 736290.033334,
+     "y": 1227891.974902,
+     "z": 537456.600115
+    },
+    "lunar_j2000_position": {
+     "x": 365416.486127,
+     "y": 43281.758422,
+     "z": 14630.849603
+    },
+    "sun_j2000_position": {
+     "x": 48630071.466776,
+     "y": 131851398.465837,
+     "z": 57155415.998861
+    },
+    "attitude_quaternions": {
+     "q0": -0.274594,
+     "q1": 0.715765,
+     "q2": -0.477885,
+     "q3": 0.428837
+    }
+   }
+  },
+  {
+   "identifier": "20240601170744",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601170744",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.610352,
+    "lon": -88.044434
+   },
+   "dscovr_j2000_position": {
+    "x": 735241.836549,
+    "y": 1228450.035257,
+    "z": 537391.89255
+   },
+   "lunar_j2000_position": {
+    "x": 364860.293179,
+    "y": 46921.840716,
+    "z": 16612.49469
+   },
+   "sun_j2000_position": {
+    "x": 48521142.666745,
+    "y": 131886211.589852,
+    "z": 57170512.873781
+   },
+   "attitude_quaternions": {
+    "q0": -0.275058,
+    "q1": 0.715844,
+    "q2": -0.477462,
+    "q3": 0.428878
+   },
+   "date": "2024-06-01 17:02:55",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.610352,
+     "lon": -88.044434
+    },
+    "dscovr_j2000_position": {
+     "x": 735241.836549,
+     "y": 1228450.035257,
+     "z": 537391.89255
+    },
+    "lunar_j2000_position": {
+     "x": 364860.293179,
+     "y": 46921.840716,
+     "z": 16612.49469
+    },
+    "sun_j2000_position": {
+     "x": 48521142.666745,
+     "y": 131886211.589852,
+     "z": 57170512.873781
+    },
+    "attitude_quaternions": {
+     "q0": -0.275058,
+     "q1": 0.715844,
+     "q2": -0.477462,
+     "q3": 0.428878
+    }
+   }
+  },
+  {
+   "identifier": "20240601181311",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601181311",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.646973,
+    "lon": -104.421387
+   },
+   "dscovr_j2000_position": {
+    "x": 734192.235416,
+    "y": 1229007.361384,
+    "z": 537326.883333
+   },
+   "lunar_j2000_position": {
+    "x": 364258.375468,
+    "y": 50557.228576,
+    "z": 18592.673463
+   },
+   "sun_j2000_position": {
+    "x": 48412186.036693,
+    "y": 131920946.183894,
+    "z": 57185575.722784
+   },
+   "attitude_quaternions": {
+    "q0": -0.27553,
+    "q1": 0.71592,
+    "q2": -0.47699,
+    "q3": 0.42898
+   },
+   "date": "2024-06-01 18:08:22",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.646973,
+     "lon": -104.421387
+    },
+    "dscovr_j2000_position": {
+     "x": 734192.235416,
+     "y": 1229007.361384,
+     "z": 537326.883333
+    },
+    "lunar_j2000_position": {
+     "x": 364258.375468,
+     "y": 50557.228576,
+     "z": 18592.673463
+    },
+    "sun_j2000_position": {
+     "x": 48412186.036693,
+     "y": 131920946.183894,
+     "z": 57185575.722784
+    },
+    "attitude_quaternions": {
+     "q0": -0.27553,
+     "q1": 0.71592,
+     "q2": -0.47699,
+     "q3": 0.42898
+    }
+   }
+  },
+  {
+   "identifier": "20240601191839",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601191839",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.654297,
+    "lon": -120.761719
+   },
+   "dscovr_j2000_position": {
+    "x": 733140.9346,
+    "y": 1229564.333334,
+    "z": 537261.604167
+   },
+   "lunar_j2000_position": {
+    "x": 363611.077744,
+    "y": 54185.611215,
+    "z": 20570.129016
+   },
+   "sun_j2000_position": {
+    "x": 48303169.814483,
+    "y": 131955608.000035,
+    "z": 57200609.520144
+   },
+   "attitude_quaternions": {
+    "q0": -0.27597,
+    "q1": 0.71596,
+    "q2": -0.4765,
+    "q3": 0.42917
+   },
+   "date": "2024-06-01 19:13:50",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.654297,
+     "lon": -120.761719
+    },
+    "dscovr_j2000_position": {
+     "x": 733140.9346,
+     "y": 1229564.333334,
+     "z": 537261.604167
+    },
+    "lunar_j2000_position": {
+     "x": 363611.077744,
+     "y": 54185.611215,
+     "z": 20570.129016
+    },
+    "sun_j2000_position": {
+     "x": 48303169.814483,
+     "y": 131955608.000035,
+     "z": 57200609.520144
+    },
+    "attitude_quaternions": {
+     "q0": -0.27597,
+     "q1": 0.71596,
+     "q2": -0.4765,
+     "q3": 0.42917
+    }
+   }
+  },
+  {
+   "identifier": "20240601202406",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601202406",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.603027,
+    "lon": -137.145996
+   },
+   "dscovr_j2000_position": {
+    "x": 732088.559003,
+    "y": 1230120.533334,
+    "z": 537196.091667
+   },
+   "lunar_j2000_position": {
+    "x": 362918.312353,
+    "y": 57807.468716,
+    "z": 22545.120681
+   },
+   "sun_j2000_position": {
+    "x": 48194156.35737,
+    "y": 131990189.600061,
+    "z": 57215604.888542
+   },
+   "attitude_quaternions": {
+    "q0": -0.27643,
+    "q1": 0.71605,
+    "q2": -0.4761,
+    "q3": 0.42918
+   },
+   "date": "2024-06-01 20:19:17",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.603027,
+     "lon": -137.145996
+    },
+    "dscovr_j2000_position": {
+     "x": 732088.559003,
+     "y": 1230120.533334,
+     "z": 537196.091667
+    },
+    "lunar_j2000_position": {
+     "x": 362918.312353,
+     "y": 57807.468716,
+     "z": 22545.120681
+    },
+    "sun_j2000_position": {
+     "x": 48194156.35737,
+     "y": 131990189.600061,
+     "z": 57215604.888542
+    },
+    "attitude_quaternions": {
+     "q0": -0.27643,
+     "q1": 0.71605,
+     "q2": -0.4761,
+     "q3": 0.42918
+    }
+   }
+  },
+  {
+   "identifier": "20240601212934",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601212934",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.610352,
+    "lon": -153.500977
+   },
+   "dscovr_j2000_position": {
+    "x": 731034.456049,
+    "y": 1230676.25,
+    "z": 537130.25
+   },
+   "lunar_j2000_position": {
+    "x": 362179.796619,
+    "y": 61424.193495,
+    "z": 24518.408833
+   },
+   "sun_j2000_position": {
+    "x": 48085084.812281,
+    "y": 132024699.999998,
+    "z": 57230566.721195
+   },
+   "attitude_quaternions": {
+    "q0": -0.276921,
+    "q1": 0.716099,
+    "q2": -0.475708,
+    "q3": 0.429204
+   },
+   "date": "2024-06-01 21:24:45",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.610352,
+     "lon": -153.500977
+    },
+    "dscovr_j2000_position": {
+     "x": 731034.456049,
+     "y": 1230676.25,
+     "z": 537130.25
+    },
+    "lunar_j2000_position": {
+     "x": 362179.796619,
+     "y": 61424.193495,
+     "z": 24518.408833
+    },
+    "sun_j2000_position": {
+     "x": 48085084.812281,
+     "y": 132024699.999998,
+     "z": 57230566.721195
+    },
+    "attitude_quaternions": {
+     "q0": -0.276921,
+     "q1": 0.716099,
+     "q2": -0.475708,
+     "q3": 0.429204
+    }
+   }
+  },
+  {
+   "identifier": "20240601223501",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601223501",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.57373,
+    "lon": -169.841309
+   },
+   "dscovr_j2000_position": {
+    "x": 729979.212501,
+    "y": 1231231.180955,
+    "z": 537064.165591
+   },
+   "lunar_j2000_position": {
+    "x": 361396.592035,
+    "y": 65030.73164,
+    "z": 26487.23722
+   },
+   "sun_j2000_position": {
+    "x": 47976014.656415,
+    "y": 132059121.599966,
+    "z": 57245497.599985
+   },
+   "attitude_quaternions": {
+    "q0": -0.277391,
+    "q1": 0.716143,
+    "q2": -0.475222,
+    "q3": 0.429361
+   },
+   "date": "2024-06-01 22:30:12",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.57373,
+     "lon": -169.841309
+    },
+    "dscovr_j2000_position": {
+     "x": 729979.212501,
+     "y": 1231231.180955,
+     "z": 537064.165591
+    },
+    "lunar_j2000_position": {
+     "x": 361396.592035,
+     "y": 65030.73164,
+     "z": 26487.23722
+    },
+    "sun_j2000_position": {
+     "x": 47976014.656415,
+     "y": 132059121.599966,
+     "z": 57245497.599985
+    },
+    "attitude_quaternions": {
+     "q0": -0.277391,
+     "q1": 0.716143,
+     "q2": -0.475222,
+     "q3": 0.429361
+    }
+   }
+  },
+  {
+   "identifier": "20240601234028",
+   "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+   "image": "epic_1b_20240601234028",
+   "version": "03",
+   "centroid_coordinates": {
+    "lat": 20.617676,
+    "lon": 173.811035
+   },
+   "dscovr_j2000_position": {
+    "x": 728922.314808,
+    "y": 1231785.537004,
+    "z": 536997.726782
+   },
+   "lunar_j2000_position": {
+    "x": 360567.80666,
+    "y": 68631.233083,
+    "z": 28453.869407
+   },
+   "sun_j2000_position": {
+    "x": 47866883.999793,
+    "y": 132093480.298624,
+    "z": 57260396.000028
+   },
+   "attitude_quaternions": {
+    "q0": -0.277869,
+    "q1": 0.716191,
+    "q2": -0.474859,
+    "q3": 0.42938
+   },
+   "date": "2024-06-01 23:35:40",
+   "coords": {
+    "centroid_coordinates": {
+     "lat": 20.617676,
+     "lon": 173.811035
+    },
+    "dscovr_j2000_position": {
+     "x": 728922.314808,
+     "y": 1231785.537004,
+     "z": 536997.726782
+    },
+    "lunar_j2000_position": {
+     "x": 360567.80666,
+     "y": 68631.233083,
+     "z": 28453.869407
+    },
+    "sun_j2000_position": {
+     "x": 47866883.999793,
+     "y": 132093480.298624,
+     "z": 57260396.000028
+    },
+    "attitude_quaternions": {
+     "q0": -0.277869,
+     "q1": 0.716191,
+     "q2": -0.474859,
+     "q3": 0.42938
+    }
+   }
+  }
+ ],
+ "headers": {
+  "content-type": "application/json"
+ }
+}

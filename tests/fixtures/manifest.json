@@ -1,0 +1,501 @@
+{
+ "note": "Small extracts of NASA API responses recorded with the generic nasa-mcp User-Agent; the api.nasa.gov key is never stored (keys drop api_key). See NOTICE for data terms.",
+ "today": "2026-11-27",
+ "fixtures": [
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/CME?endDate=2024-05-12&startDate=2024-05-09",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_CME_200_2f359699c4.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 34262 B (was 61637 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/FLR?endDate=2024-05-12&startDate=2024-05-09",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_FLR_200_b03c969789.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/GST?endDate=2024-05-12&startDate=2024-05-09",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_GST_200_1c206b4123.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/SEP?endDate=2026-11-27&startDate=2026-11-26",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_SEP_200_25610f76e2.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/notifications?endDate=2024-05-10&startDate=2024-05-10&type=FLR",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_notifications_200_208ae228cc.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ccmc.gsfc.nasa.gov/DONKI-API/get/notifications?endDate=2024-05-11&startDate=2024-05-10&type=all",
+   "file": "ccmc.gsfc.nasa.gov/DONKI_API_get_notifications_200_6635a7c9ae.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 30891 B (was 135049 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET eonet.gsfc.nasa.gov/api/v3/categories",
+   "file": "eonet.gsfc.nasa.gov/api_v3_categories_200_2c20fc4a4d.json",
+   "status": 200,
+   "contentType": "application/rss+xml; charset=utf-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&end=2026-11-20&limit=5&start=2026-11-01&status=all",
+   "file": "eonet.gsfc.nasa.gov/api_v3_events_200_a4dc1d0af3.json",
+   "status": 200,
+   "contentType": "application/rss+xml; charset=utf-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET epic.gsfc.nasa.gov/api/natural/available",
+   "file": "epic.gsfc.nasa.gov/api_natural_available_200_166ed62228.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 27722 B (was 55442 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET epic.gsfc.nasa.gov/api/natural/date/2024-06-01",
+   "file": "epic.gsfc.nasa.gov/api_natural_date_2024_06_01_200_7cfd690ecd.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET exoplanetarchive.ipac.caltech.edu/TAP/sync?format=json&maxrec=10&query=select+pl_name%2Chostname%2Csy_snum%2Csy_pnum%2Cdiscoverymethod%2Cdisc_year%2Cdisc_facility%2Cpl_orbper%2Cpl_orbsmax%2Cpl_rade%2Cpl_bmasse%2Cpl_orbeccen%2Cpl_eqt%2Cpl_insol%2Cst_spectype%2Cst_teff%2Cst_rad%2Cst_mass%2Csy_dist%2Cra%2Cdec%2Csy_vmag+from+pscomppars+where+hostname+%3D+%27TRAPPIST-1%27+and+sy_dist+%3E%3D+0+order+by+sy_dist+asc",
+   "file": "exoplanetarchive.ipac.caltech.edu/TAP_sync_200_3dbdfc662f.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET exoplanetarchive.ipac.caltech.edu/TAP/sync?format=json&maxrec=10&query=select+pl_name%2Chostname%2Csy_snum%2Csy_pnum%2Cdiscoverymethod%2Cdisc_year%2Cdisc_facility%2Cpl_orbper%2Cpl_orbsmax%2Cpl_rade%2Cpl_bmasse%2Cpl_orbeccen%2Cpl_eqt%2Cpl_insol%2Cst_spectype%2Cst_teff%2Cst_rad%2Cst_mass%2Csy_dist%2Cra%2Cdec%2Csy_vmag+from+pscomppars+where+hostname+%3D+%27TRAPPIST-1%27+order+by+sy_dist+asc",
+   "file": "exoplanetarchive.ipac.caltech.edu/TAP_sync_200_adb9bee688.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET exoplanetarchive.ipac.caltech.edu/TAP/sync?format=json&maxrec=500&query=select+nope+from+pscomppars",
+   "file": "exoplanetarchive.ipac.caltech.edu/TAP_sync_400_fc684f5f46.json",
+   "status": 400,
+   "contentType": "application/xml",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET exoplanetarchive.ipac.caltech.edu/TAP/sync?format=json&maxrec=500&query=select+top+5+pl_name%2C+disc_year+from+pscomppars+where+disc_year+%3D+1995",
+   "file": "exoplanetarchive.ipac.caltech.edu/TAP_sync_200_684ee32228.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET exoplanetarchive.ipac.caltech.edu/TAP/sync?format=json&query=select+top+1+pl_name+from+pscomppars",
+   "file": "exoplanetarchive.ipac.caltech.edu/TAP_sync_200_90a66d1060.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET gibs.earthdata.nasa.gov/layer-metadata/v1.0/MODIS_Terra_CorrectedReflectance_TrueColor.json",
+   "file": "gibs.earthdata.nasa.gov/layer_metadata_v1_0_MODIS_Terra_CorrectedReflectance_TrueCol_200_b1e07f2897.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+   "file": "gibs.earthdata.nasa.gov/wmts_epsg4326_best_1_0_0_WMTSCapabilities_xml_200_cfbb02aaa8.json",
+   "status": 200,
+   "contentType": "text/xml; charset=UTF-8",
+   "transform": "subset: kept 4 of 1332 layers (MODIS_Terra_CorrectedReflectance_TrueColor, VIIRS_SNPP_CorrectedReflectance_TrueColor, VIIRS_NOAA20_CorrectedReflectance_TrueColor, BlueMarble_ShadedRelief)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET images-api.nasa.gov/asset/as11-40-5874",
+   "file": "images-api.nasa.gov/asset_as11_40_5874_200_81a4337cd5.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET images-api.nasa.gov/metadata/as11-40-5874",
+   "file": "images-api.nasa.gov/metadata_as11_40_5874_200_1b1614b80c.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET images-api.nasa.gov/search?media_type=image&page=1&page_size=3&q=apollo+11",
+   "file": "images-api.nasa.gov/search_200_9556f44824.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET images-api.nasa.gov/search?page_size=1&q=apollo+11",
+   "file": "images-api.nasa.gov/search_200_dc799de01d.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET images-assets.nasa.gov/image/as11-40-5874/metadata.json",
+   "file": "images-assets.nasa.gov/image_as11_40_5874_metadata_json_200_4362326209.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET osdr.nasa.gov/osdr/data/osd/files/87",
+   "file": "osdr.nasa.gov/osdr_data_osd_files_87_200_6c9e78f972.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET osdr.nasa.gov/osdr/data/osd/meta/87",
+   "file": "osdr.nasa.gov/osdr_data_osd_meta_87_200_f9f6573a86.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 47561 B (was 79917 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET osdr.nasa.gov/osdr/data/search?from=0&size=3&term=mouse+liver&type=cgene",
+   "file": "osdr.nasa.gov/osdr_data_search_200_0fa56b36d3.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET science.nasa.gov/wp-json/wp/v2/apod-basic/240101",
+   "file": "science.nasa.gov/wp_json_wp_v2_apod_basic_240101_200_bef368e666.json",
+   "status": 200,
+   "contentType": "application/json; charset=UTF-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET sscweb.gsfc.nasa.gov/WS/sscr/2/groundStations",
+   "file": "sscweb.gsfc.nasa.gov/WS_sscr_2_groundStations_200_faf3fb7a58.json",
+   "status": 200,
+   "contentType": "application/xml",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET sscweb.gsfc.nasa.gov/WS/sscr/2/locations/iss/20261101T000000Z,20261101T010000Z/geo/",
+   "file": "sscweb.gsfc.nasa.gov/WS_sscr_2_locations_iss_20261101T000000Z_20261101T010000Z_ge_200_bbbff0e913.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET sscweb.gsfc.nasa.gov/WS/sscr/2/observatories",
+   "file": "sscweb.gsfc.nasa.gov/WS_sscr_2_observatories_200_9d6dfd4382.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 32459 B (was 142555 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/cad.api?body=Earth&date-max=2026-12-27&date-min=2026-11-27&diameter=true&dist-max=0.05&fullname=true&limit=5&sort=date",
+   "file": "ssd-api.jpl.nasa.gov/cad_api_200_980300dea0.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/fireball.api?date-max=2026-11-01&date-min=2026-01-01&limit=5&sort=-date",
+   "file": "ssd-api.jpl.nasa.gov/fireball_api_200_fda328a2e0.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/fireball.api?limit=1",
+   "file": "ssd-api.jpl.nasa.gov/fireball_api_200_8c82111b12.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/nhats.api?dur=360&dv=6",
+   "file": "ssd-api.jpl.nasa.gov/nhats_api_200_a65513d0b5.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 38698 B (was 305606 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sbdb.api?ca-body=Earth&ca-data=1&phys-par=1&sstr=2024+YR4",
+   "file": "ssd-api.jpl.nasa.gov/sbdb_api_200_5fe2cefc86.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sbdb.api?phys-par=1&sstr=433",
+   "file": "ssd-api.jpl.nasa.gov/sbdb_api_200_8e047ad54c.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sbdb.api?phys-par=1&sstr=apollo",
+   "file": "ssd-api.jpl.nasa.gov/sbdb_api_200_0df651662c.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/scout.api",
+   "file": "ssd-api.jpl.nasa.gov/scout_api_200_4762bc2ca8.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sentry.api",
+   "file": "ssd-api.jpl.nasa.gov/sentry_api_200_62bbdba6d2.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: largest lists halved until 47945 B (was 763390 B)",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sentry.api?des=101955",
+   "file": "ssd-api.jpl.nasa.gov/sentry_api_200_e5c6c2881b.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET ssd-api.jpl.nasa.gov/sentry.api?des=99942",
+   "file": "ssd-api.jpl.nasa.gov/sentry_api_200_9835eb1e83.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET technology.nasa.gov/api/query/patent/engine",
+   "file": "technology.nasa.gov/api_query_patent_engine_200_ffa29f814d.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET technology.nasa.gov/api/query/software/orbit",
+   "file": "technology.nasa.gov/api_query_software_orbit_200_512db5f557.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET techport.nasa.gov/api/projects/10567",
+   "file": "techport.nasa.gov/api_projects_10567_200_2a313f7296.json",
+   "status": 200,
+   "contentType": "application/json;charset=UTF-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET techport.nasa.gov/api/projects?updatedSince=2026-11-20",
+   "file": "techport.nasa.gov/api_projects_200_52c406674d.json",
+   "status": 200,
+   "contentType": "application/json;charset=UTF-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET tle.ivanstanojevic.me/api/tle/25544",
+   "file": "tle.ivanstanojevic.me/api_tle_25544_200_22b76b846e.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET tle.ivanstanojevic.me/api/tle/999999999",
+   "file": "tle.ivanstanojevic.me/api_tle_999999999_404_fcb0f565b4.json",
+   "status": 404,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET tle.ivanstanojevic.me/api/tle/?page=1&page-size=3&search=ISS",
+   "file": "tle.ivanstanojevic.me/api_tle_200_56c44d4794.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET trek.nasa.gov/moon/TrekServices/ws/index/eq/searchItems?facetKeys=itemType%7CserviceTypes&facetValues=product%7CMosaic&key=wac&rows=3&start=0",
+   "file": "trek.nasa.gov/moon_TrekServices_ws_index_eq_searchItems_200_abbd588408.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET trek.nasa.gov/moon/TrekServices/ws/index/getLayerServices?uuid=9a05d86b-ffa4-4d5d-be54-9a8e90b27bce",
+   "file": "trek.nasa.gov/moon_TrekServices_ws_index_getLayerServices_200_d0f43c53be.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET trek.nasa.gov/tiles/Moon/EQ/LRO_WAC_Mosaic_Global_303ppd/1.0.0/WMTSCapabilities.xml",
+   "file": "trek.nasa.gov/tiles_Moon_EQ_LRO_WAC_Mosaic_Global_303ppd_1_0_0_WMTSCapabil_200_cf8e04ca4c.json",
+   "status": 200,
+   "contentType": "application/xml",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET trek.nasa.gov/tiles/Moon/EQ/LRO_WAC_Mosaic_Global_303ppd_v02/1.0.0/WMTSCapabilities.xml",
+   "file": "trek.nasa.gov/tiles_Moon_EQ_LRO_WAC_Mosaic_Global_303ppd_v02_1_0_0_WMTSCap_200_1638aa05f6.json",
+   "status": 200,
+   "contentType": "application/xml",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET api.nasa.gov/neo/rest/v1/feed?end_date=2026-11-28&start_date=2026-11-27",
+   "file": "api.nasa.gov/synthetic_feed_200_8e380bc420.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "derived from a DEMO_KEY response recorded 2026-11-27 (RESEARCH.md); arrays trimmed, links and api_key removed",
+   "origin": "synthetic",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET api.nasa.gov/neo/rest/v1/neo/3542519",
+   "file": "api.nasa.gov/synthetic_neo_200_95f8c2a90c.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "derived from a DEMO_KEY response recorded 2026-11-27 (RESEARCH.md); arrays trimmed, links and api_key removed",
+   "origin": "synthetic",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET api.nasa.gov/neo/rest/v1/neo/browse?page=0&size=3",
+   "file": "api.nasa.gov/synthetic_browse_200_ba9f7a7312.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "derived from a DEMO_KEY response recorded 2026-11-27 (RESEARCH.md); arrays trimmed, links and api_key removed",
+   "origin": "synthetic",
+   "recordedOn": "2026-11-27"
+  },
+  {
+   "key": "GET api.nasa.gov/insight_weather/?feedtype=json&ver=1.0",
+   "file": "api.nasa.gov/synthetic_insight_200_1533d5e6c0.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "derived from a DEMO_KEY response recorded 2026-11-27 (RESEARCH.md); arrays trimmed, links and api_key removed",
+   "origin": "synthetic",
+   "recordedOn": "2026-11-27"
+  }
+ ]
+}

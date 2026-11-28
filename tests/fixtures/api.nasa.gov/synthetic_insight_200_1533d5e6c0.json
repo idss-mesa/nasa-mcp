@@ -1,0 +1,247 @@
+{
+ "status": 200,
+ "json": {
+  "675": {
+   "AT": {
+    "av": -62.314,
+    "ct": 177556,
+    "mn": -96.872,
+    "mx": -15.908
+   },
+   "First_UTC": "2020-10-19T18:32:20Z",
+   "HWS": {
+    "av": 7.233,
+    "ct": 88628,
+    "mn": 1.051,
+    "mx": 22.455
+   },
+   "Last_UTC": "2020-10-20T19:11:55Z",
+   "Month_ordinal": 10,
+   "Northern_season": "early winter",
+   "PRE": {
+    "av": 750.563,
+    "ct": 887776,
+    "mn": 722.0901,
+    "mx": 768.791
+   },
+   "Season": "fall",
+   "Southern_season": "early summer",
+   "WD": {
+    "0": {
+     "compass_degrees": 0.0,
+     "compass_point": "N",
+     "compass_right": 0.0,
+     "compass_up": 1.0,
+     "ct": 254
+    },
+    "1": {
+     "compass_degrees": 22.5,
+     "compass_point": "NNE",
+     "compass_right": 0.382683432365,
+     "compass_up": 0.923879532511,
+     "ct": 1
+    },
+    "10": {
+     "compass_degrees": 225.0,
+     "compass_point": "SW",
+     "compass_right": -0.707106781187,
+     "compass_up": -0.707106781187,
+     "ct": 8618
+    },
+    "11": {
+     "compass_degrees": 247.5,
+     "compass_point": "WSW",
+     "compass_right": -0.923879532511,
+     "compass_up": -0.382683432365,
+     "ct": 1912
+    },
+    "12": {
+     "compass_degrees": 270.0,
+     "compass_point": "W",
+     "compass_right": -1.0,
+     "compass_up": -0.0,
+     "ct": 19517
+    },
+    "13": {
+     "compass_degrees": 292.5,
+     "compass_point": "WNW",
+     "compass_right": -0.923879532511,
+     "compass_up": 0.382683432365,
+     "ct": 30283
+    },
+    "14": {
+     "compass_degrees": 315.0,
+     "compass_point": "NW",
+     "compass_right": -0.707106781187,
+     "compass_up": 0.707106781187,
+     "ct": 25962
+    },
+    "15": {
+     "compass_degrees": 337.5,
+     "compass_point": "NNW",
+     "compass_right": -0.382683432365,
+     "compass_up": 0.923879532511,
+     "ct": 2014
+    },
+    "9": {
+     "compass_degrees": 202.5,
+     "compass_point": "SSW",
+     "compass_right": -0.382683432365,
+     "compass_up": -0.923879532511,
+     "ct": 67
+    },
+    "most_common": {
+     "compass_degrees": 292.5,
+     "compass_point": "WNW",
+     "compass_right": -0.923879532511,
+     "compass_up": 0.382683432365,
+     "ct": 30283
+    }
+   }
+  },
+  "sol_keys": [
+   "675",
+   "676",
+   "677",
+   "678",
+   "679",
+   "680",
+   "681"
+  ],
+  "validity_checks": {
+   "674": {
+    "AT": {
+     "sol_hours_with_data": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "valid": true
+    },
+    "HWS": {
+     "sol_hours_with_data": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "valid": true
+    },
+    "PRE": {
+     "sol_hours_with_data": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "valid": true
+    },
+    "WD": {
+     "sol_hours_with_data": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "valid": true
+    }
+   },
+   "sol_hours_required": 18,
+   "sols_checked": [
+    "674",
+    "675",
+    "676",
+    "677",
+    "678",
+    "679",
+    "680",
+    "681",
+    "682"
+   ]
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

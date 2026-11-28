@@ -1,0 +1,169 @@
+{
+ "status": 200,
+ "json": {
+  "title": "EONET Events",
+  "description": "Natural events from EONET.",
+  "link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+  "events": [
+   {
+    "id": "EONET_26637",
+    "title": "Wildfire in Central African Republic 1034007",
+    "description": null,
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26637",
+    "closed": "2026-11-21T00:00:00Z",
+    "categories": [
+     {
+      "id": "wildfires",
+      "title": "Wildfires"
+     }
+    ],
+    "sources": [
+     {
+      "id": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034007"
+     }
+    ],
+    "geometry": [
+     {
+      "magnitudeValue": 5661.0,
+      "magnitudeUnit": "hectare",
+      "date": "2026-11-20T19:00:00Z",
+      "type": "Point",
+      "coordinates": [
+       21.229807336376,
+       9.3532186966476
+      ]
+     }
+    ]
+   },
+   {
+    "id": "EONET_26638",
+    "title": "Wildfire in Bolivia 1034029",
+    "description": null,
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26638",
+    "closed": "2026-11-22T00:00:00Z",
+    "categories": [
+     {
+      "id": "wildfires",
+      "title": "Wildfires"
+     }
+    ],
+    "sources": [
+     {
+      "id": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034029"
+     }
+    ],
+    "geometry": [
+     {
+      "magnitudeValue": 5229.0,
+      "magnitudeUnit": "hectare",
+      "date": "2026-11-20T19:00:00Z",
+      "type": "Point",
+      "coordinates": [
+       -65.238597229921,
+       -12.911032396312
+      ]
+     }
+    ]
+   },
+   {
+    "id": "EONET_26668",
+    "title": "Wildfire in Australia 1034047",
+    "description": null,
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26668",
+    "closed": "2026-11-23T00:00:00Z",
+    "categories": [
+     {
+      "id": "wildfires",
+      "title": "Wildfires"
+     }
+    ],
+    "sources": [
+     {
+      "id": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034047"
+     }
+    ],
+    "geometry": [
+     {
+      "magnitudeValue": 5500.0,
+      "magnitudeUnit": "hectare",
+      "date": "2026-11-20T19:00:00Z",
+      "type": "Point",
+      "coordinates": [
+       144.72686268759,
+       -17.742550396962
+      ]
+     }
+    ]
+   },
+   {
+    "id": "EONET_26669",
+    "title": "Wildfire in Australia 1034038",
+    "description": null,
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26669",
+    "closed": "2026-11-23T00:00:00Z",
+    "categories": [
+     {
+      "id": "wildfires",
+      "title": "Wildfires"
+     }
+    ],
+    "sources": [
+     {
+      "id": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034038"
+     }
+    ],
+    "geometry": [
+     {
+      "magnitudeValue": 7275.0,
+      "magnitudeUnit": "hectare",
+      "date": "2026-11-20T19:00:00Z",
+      "type": "Point",
+      "coordinates": [
+       145.34073996659,
+       -20.367338570213
+      ]
+     }
+    ]
+   },
+   {
+    "id": "EONET_26670",
+    "title": "Wildfire in Togo, Burkina Faso, Benin 1034039",
+    "description": null,
+    "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26670",
+    "closed": "2026-11-23T00:00:00Z",
+    "categories": [
+     {
+      "id": "wildfires",
+      "title": "Wildfires"
+     }
+    ],
+    "sources": [
+     {
+      "id": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034039"
+     }
+    ],
+    "geometry": [
+     {
+      "magnitudeValue": 6101.0,
+      "magnitudeUnit": "hectare",
+      "date": "2026-11-20T19:00:00Z",
+      "type": "Point",
+      "coordinates": [
+       0.79042795998064,
+       11.035624262401
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "headers": {
+  "x-ratelimit-limit": "60",
+  "content-type": "application/rss+xml; charset=utf-8"
+ }
+}

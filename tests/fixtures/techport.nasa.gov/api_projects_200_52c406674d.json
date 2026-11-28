@@ -1,0 +1,245 @@
+{
+ "status": 200,
+ "json": {
+  "projects": [
+   {
+    "projectId": 105785,
+    "lastUpdated": "2026-11-23",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183990,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186292,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186223,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186230,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183931,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186228,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186240,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183988,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 184002,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186213,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186015,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186224,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183997,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186259,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 185983,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186305,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186762,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186761,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186306,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186308,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186307,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186309,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186257,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186244,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186264,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186267,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 185984,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186227,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 185909,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 184953,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183985,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 185982,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186284,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186763,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 183996,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186256,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 186245,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   },
+   {
+    "projectId": 185910,
+    "lastUpdated": "2026-11-20",
+    "favorited": false,
+    "detailedFunding": false
+   }
+  ],
+  "totalCount": 39
+ },
+ "headers": {
+  "content-type": "application/json;charset=UTF-8"
+ }
+}

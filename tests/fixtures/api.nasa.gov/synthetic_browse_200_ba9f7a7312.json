@@ -1,0 +1,93 @@
+{
+ "status": 200,
+ "json": {
+  "near_earth_objects": [
+   {
+    "absolute_magnitude_h": 15.27,
+    "close_approach_data": [
+     {
+      "close_approach_date": "1901-08-23",
+      "close_approach_date_full": "1901-Aug-23 17:36",
+      "epoch_date_close_approach": -2157171840000,
+      "miss_distance": {
+       "astronomical": "0.0338992166",
+       "kilometers": "5071250.598028642",
+       "lunar": "13.1867952574",
+       "miles": "3151129.0018215796"
+      },
+      "orbiting_body": "Earth",
+      "relative_velocity": {
+       "kilometers_per_hour": "42346.1226401773",
+       "kilometers_per_second": "11.7628118445",
+       "miles_per_hour": "26312.233814948"
+      }
+     }
+    ],
+    "designation": "1620",
+    "estimated_diameter": {
+     "feet": {
+      "estimated_diameter_max": 17219.6781552924,
+      "estimated_diameter_min": 7700.8741811804
+     },
+     "kilometers": {
+      "estimated_diameter_max": 5.2485577338,
+      "estimated_diameter_min": 2.3472263753
+     },
+     "meters": {
+      "estimated_diameter_max": 5248.5577337793,
+      "estimated_diameter_min": 2347.2263753125
+     },
+     "miles": {
+      "estimated_diameter_max": 3.2613015676,
+      "estimated_diameter_min": 1.4584984001
+     }
+    },
+    "id": "2001620",
+    "is_potentially_hazardous_asteroid": true,
+    "is_sentry_object": false,
+    "name": "1620 Geographos (1951 RA)",
+    "name_limited": "Geographos",
+    "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2001620",
+    "neo_reference_id": "2001620",
+    "orbital_data": {
+     "aphelion_distance": "1.66379288549985",
+     "ascending_node_longitude": "337.134866299143",
+     "data_arc_in_days": 27466,
+     "eccentricity": ".3355177775785481",
+     "epoch_osculation": "2461200.5",
+     "equinox": "J2000",
+     "first_observation_date": "1951-09-14",
+     "inclination": "13.33675506034199",
+     "jupiter_tisserand_invariant": "5.074",
+     "last_observation_date": "2026-11-25",
+     "mean_anomaly": "354.6795027240913",
+     "mean_motion": ".7088097612644381",
+     "minimum_orbit_intersection": ".0295314",
+     "observations_used": 10564,
+     "orbit_class": {
+      "orbit_class_type": "APO",
+      "orbit_class_description": "Near-Earth asteroid orbits which cross the Earth\u2019s orbit similar to that of 1862 Apollo",
+      "orbit_class_range": "a (semi-major axis) > 1.0 AU; q (perihelion) < 1.017 AU"
+     },
+     "orbit_determination_date": "2026-11-26 05:19:21",
+     "orbit_id": "990",
+     "orbit_uncertainty": "0",
+     "orbital_period": "507.8936827249668",
+     "perihelion_argument": "277.0290683667865",
+     "perihelion_distance": ".8278143599184832",
+     "perihelion_time": "2461208.006241542748",
+     "semi_major_axis": "1.245803622709167"
+    }
+   }
+  ],
+  "page": {
+   "size": 2,
+   "number": 0,
+   "total_elements": 63158,
+   "total_pages": 31579
+  }
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

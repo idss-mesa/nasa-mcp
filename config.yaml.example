@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: 2026 Tyson Lee Swetnam
+# SPDX-License-Identifier: MIT
+#
+# nasa-mcp configuration (pass with --config). Every key is optional; defaults are shown.
+# Environment variables override this file: NASA_MCP_<SECTION>__<FIELD>, e.g.
+# NASA_MCP_SERVER__PORT=9000. The api.nasa.gov key is accepted ONLY from the environment
+# (NASA_MCP_NASA__API_KEY); putting api_key here is an error.
+
+server:
+  transport: stdio          # stdio or http
+  host: 127.0.0.1
+  port: 8080
+  # public_base_url: https://nasa-mcp.example.org
+  allowed_hosts: []
+  allowed_origins: []
+  dns_rebinding_protection: true
+  json_response: true
+  log_level: INFO
+
+nasa:
+  demo_key_fallback: true        # use DEMO_KEY when no key is set
+  allow_key_in_http_mode: false  # let anonymous HTTP callers spend the operator's key
+
+services:
+  disabled: []              # e.g. [tle, insight]
+
+cache:
+  max_entries: 2048
+  ttl_s:
+    default: 3600
+    static: 86400
+    archive: 604800
+  stale_if_error_s: 86400
+  # disk_dir: ~/.cache/nasa-mcp
+
+rate:
+  default: {rps: 2.0, concurrency: 2}
+  overrides: {}             # e.g. {ssd: {rps: 1.0, concurrency: 1}}
+
+limits:
+  tool_timeout_s: 90
+  adql_max_rows: 500
