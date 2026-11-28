@@ -22,7 +22,7 @@ async def test_every_static_resource_reads(server: NasaServer) -> None:
         if res.mime_type == "application/json":
             json.loads(content.text)
     services = json.loads((await read_resource("nasa://reference/services", server)).text)
-    assert len(services) == 16 and {s["id"] for s in services} >= {"apod", "donki", "tle"}
+    assert len(services) == 17 and {s["id"] for s in services} >= {"apod", "donki", "tle"}
     assert [s["id"] for s in services if s["usesApiKey"]] == ["neows", "insight"]
     assert len(list_resource_templates()) == 2
 

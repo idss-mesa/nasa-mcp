@@ -32,6 +32,7 @@ If you want NASA data rather than documentation, connect to the nasa-mcp server 
 - [GIBS Earth imagery](https://idss-mesa.github.io/nasa-mcp/providers/gibs/): How nasa-mcp lists GIBS imagery layers from the WMTS capabilities and builds WMS snapshot and Worldview URLs offline; citation.
 - [NASA Image and Video Library](https://idss-mesa.github.io/nasa-mcp/providers/images/): How nasa-mcp searches images.nasa.gov and resolves asset file URLs: paging window, https rewriting, media credit and citation.
 - [InSight Mars weather](https://idss-mesa.github.io/nasa-mcp/providers/insight/): How nasa-mcp serves the frozen InSight Mars weather feed from api.nasa.gov: sols 675-681 (October 2020), units, quota and citation.
+- [Mars rover weather, positions, imagery and map](https://idss-mesa.github.io/nasa-mcp/providers/mars/): How nasa-mcp serves Curiosity REMS and Perseverance MEDA weather, MMGIS rover positions and HiRISE/CTX imagery, and builds a GeoLibre web map of Mars from them.
 - [Asteroids NeoWs](https://idss-mesa.github.io/nasa-mcp/providers/neows/): How nasa-mcp uses NASA NeoWs (Near Earth Object Web Service) on api.nasa.gov: feed, lookup and browse, quota, quirks and citation.
 - [NASA OSDR](https://idss-mesa.github.io/nasa-mcp/providers/osdr/): How nasa-mcp searches NASA's Open Science Data Repository (GeneLab, space biology): studies, ISA metadata, data files and citation.
 - [Satellite Situation Center](https://idss-mesa.github.io/nasa-mcp/providers/sscweb/): How nasa-mcp uses the SSCWeb REST API: observatories, spacecraft positions in GEO/GSE/GSM coordinates, typed JSON and citation.
@@ -61,7 +62,7 @@ If you want NASA data rather than documentation, connect to the nasa-mcp server 
 ## About
 
 - [For AI agents](https://idss-mesa.github.io/nasa-mcp/about/ai-agents/): How AI agents should use nasa-mcp: which tool to call first, how to read units, notes and pages, the key quota, and citing.
-- [Citing NASA data](https://idss-mesa.github.io/nasa-mcp/about/citing/): NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 16 services.
+- [Citing NASA data](https://idss-mesa.github.io/nasa-mcp/about/citing/): NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 17 services.
 - [Licence and data terms](https://idss-mesa.github.io/nasa-mcp/about/license/): nasa-mcp code is MIT and the documentation CC BY 4.0; data returned by the server stay under NASA's and each source's terms.
 
 ## Meta

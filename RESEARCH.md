@@ -545,3 +545,43 @@ depending on api.nasa.gov.
 **Other quirks to encode:** TLE needs the `/api/tle/` trailing slash (else a 301 with an HTML body) and
 `page-size <= 100`. NeoWs feed span ≤ 7 days (split longer ranges or reject them). EPIC enhanced lags natural by
 about 2 days. Numbers arrive as strings in NeoWs and JPL. Convert them, and say what the units are.
+
+## 19. Mars rover feeds and USGS Astrogeology STAC (probed 2026-11-28)
+
+**Weather.** `GET https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json&ver=1.0` [seen]:
+200, `application/json`, 1,730,689 B, CORS `Access-Control-Allow-Origin: *`. Top level `descriptions`
+(EN/ES texts, including Centro de Astrobiologia's disclaimer that the file "is intended for outreach purposes
+only") and `soles`: 4,745 records, newest first (first sol 4995, 2026-08-25; last 2012-08-07). Every value is a
+string; missing values are `"--"` (28 sols have no `min_temp`). Fields: `sol`, `terrestrial_date`, `ls`, `season`
+("Month 12"), `min_temp`, `max_temp`, `pressure`, `pressure_string`, `abs_humidity`, `wind_speed`,
+`wind_direction` (all `"--"` in the sample), `atmo_opacity`, `sunrise`, `sunset`, `local_uv_irradiance_index`,
+`min_gts_temp`, `max_gts_temp`. Pressure is in pascals per `pressure_desc_en`; temperatures carry no unit label
+and are degC [inferred from the values, e.g. -71/-5, and NASA's weather pages]. `category=mars2020` [seen]: 1,368
+B, key `sols`, seven records oldest first (sols 1127-1133, 2024-04-21 to 2024-04-27), numbers as numbers,
+`"--"` for gaps; the feed has not updated since.
+
+**Positions.** `GET https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints_current.json` [seen]: 544 B,
+one GeoJSON point (sol 5082, lon 137.3885, lat -4.8264, `elev_geoid` -3468.79, `dist_km` 38.35, `RMC` "127_0");
+no CORS header. `M20/Layers/json/M20_waypoints_current.json` [seen]: 939 B, one point (sol 2022, lon 77.2332, lat
+18.4356). `MSL/Layers/json/MSL_traverse.json` [seen]: 1,358,781 B, 1,318 MultiLineString features (26,586
+vertices). `M20/Layers/json/m20_traverse.json` returned 403 [seen].
+
+**Imagery.** `GET https://stac.astrogeology.usgs.gov/api/collections` [seen]: 18 collections, 5 for Mars.
+`/collections/{id}/items?bbox=W,S,E,N&limit=N` returns items newest first with a `next` link on an
+execute-api host (not followed). `mro_hirise_uncontrolled_observations` (CC0-1.0, doi:10.5066/P944DLP8): RED and
+COLOR observations as COGs (asset `image`), 0.25-0.5 m GSD; the collection says they "are not photogrammetrically
+controlled". 38 items cover Curiosity's position and 18 Perseverance's. `mro_ctx_controlled_usgs_dtms`
+(CC0-1.0, doi:10.5066/P9JKVWR3): CTX DTMs controlled to MOLA with `orthoimage`, `dem`, `hillshade` COG assets;
+item `gsd` is the DEM's (20 m) and `datetime` a product date (2023-04-18T12:00:00Z). `mro_hirise_socet_dtms`:
+2 controlled HiRISE DTMs cover Curiosity's position, none Perseverance's. COGs are on
+`astrogeo-ard.s3-us-west-2.amazonaws.com`, which answers range requests with `Access-Control-Allow-Origin: *`.
+Their CRS is an IAU Mars equirectangular WKT with no EPSG code.
+
+**GeoLibre** (geolibre 3.11.0 on PyPI; hosted viewer web.geolibre.app) [seen]: a project with
+`basemapStyleUrl: "geolibre://basemap/mars-basemap-v0-2"` (or `mars-viking-mdim21`,
+`mars-shaded-colour-mola-elevation`, `mars-hillshade`) and `preferences.map.ellipsoidId: "mars"` opens on a Mars
+globe; minimal `geojson` layers (id, name, type, visible, opacity, metadata, source, geojson, style, popup) load
+with defaults filled in; a `cog` layer pointing at a HiRISE COG draws in place. A COG DTM as
+`preferences.map.terrainSource` is refused: "COG terrain requires a GeoTIFF with a supported EPSG projection".
+geolibre-mcp's `create_project` / `set_basemap` accept only http(s) style URLs or Earth basemap names, so they
+cannot select a Mars basemap.

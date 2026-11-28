@@ -37,6 +37,9 @@ Generated from the tool registry by `scripts/gen_tools_reference.py`; do not edi
 | [`nasa_images_search`](#nasa_images_search) | Search the NASA Image and Video Library | `images` | no |
 | [`nasa_insight_weather`](#nasa_insight_weather) | InSight Mars weather (archived) | `insight` | yes |
 | [`nasa_list_services`](#nasa_list_services) | List NASA services and tools | `core` | no |
+| [`nasa_mars_map`](#nasa_mars_map) | Mars web map (GeoLibre project) | `mars` | no |
+| [`nasa_mars_rover_positions`](#nasa_mars_rover_positions) | Mars rover positions (MMGIS) | `mars` | no |
+| [`nasa_mars_weather`](#nasa_mars_weather) | Mars rover weather (Curiosity REMS, Perseverance MEDA) | `mars` | no |
 | [`nasa_neo_browse`](#nasa_neo_browse) | Browse the NeoWs asteroid catalog | `neows` | yes |
 | [`nasa_neo_feed`](#nasa_neo_feed) | Near-Earth objects passing Earth (NeoWs feed) | `neows` | yes |
 | [`nasa_neo_lookup`](#nasa_neo_lookup) | One near-Earth object (NeoWs lookup) | `neows` | yes |
@@ -319,6 +322,56 @@ Result fields: `resolved`, `notes`, `nextSteps`, `source`, `sols`, `frozen`.
 | `service` | string \| null | no | `null` |  | Only this service id (e.g. donki). Default: every service. |
 
 Result fields: `resolved`, `notes`, `nextSteps`, `source`, `services`.
+
+## nasa_mars_map
+
+**Mars web map (GeoLibre project).** Build a GeoLibre web map of Mars (https://geolibre.app): a Mars basemap and globe, the rovers' current positions with their latest weather in click popups, Curiosity's drive path and optionally a HiRISE or CTX orthoimage under each rover (USGS Astrogeology). Returns the project document; it writes no file. Weather and position dates differ and both are shown. Next: save `project` as <name>.geolibre.json and open it in GeoLibre, or pass it to geolibre-mcp export_html for a standalone page.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/mmgis-maps/{MSL|M20}/Layers/json/{MSL|M20}_waypoints_current.json`, `https://mars.nasa.gov/rss/api/?feed=weather&category={msl|mars2020}&feedtype=json`, `https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_traverse.json`, `https://stac.astrogeology.usgs.gov/api/collections/{mro_hirise_uncontrolled_observations|mro_ctx_controlled_usgs_dtms}/items`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rovers` | array of `curiosity` \| `perseverance` | no |  | items >= 1; items <= 2 | Rovers to put on the map. |
+| `basemap` | `mars-basemap-v0-2` \| `mars-viking-mdim21` \| `mars-shaded-colour-mola-elevation` \| `mars-hillshade` | no | `"mars-basemap-v0-2"` |  | GeoLibre Mars basemap: mars-basemap-v0-2 (OpenPlanetaryMap, labelled), mars-viking-mdim21, mars-shaded-colour-mola-elevation or mars-hillshade. |
+| `include_weather` | boolean | no | `true` |  | Attach the latest weather to each rover. |
+| `include_traverse` | boolean | no | `true` |  | Add Curiosity's drive path (simplified; none exists for Perseverance). |
+| `imagery` | `none` \| `hirise` \| `ctx` | no | `"none"` |  | High-resolution orthoimage under each rover from USGS Astrogeology: hirise (newest HiRISE observation, ~0.25-0.5 m/px), ctx (orthoimage of a USGS CTX DTM product) or none. With imagery the map opens zoomed in on the first rover. |
+| `title` | string | no | `"Mars rovers and weather"` | len >= 1; len <= 80; pattern `^[^<>]+$` | Project name shown in GeoLibre. |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `project`, `suggestedFilename`, `layers`, `rovers`, `imagery`.
+
+## nasa_mars_rover_positions
+
+**Mars rover positions (MMGIS).** Latest localized position of Curiosity and/or Perseverance from NASA/JPL's MMGIS rover maps: sol, longitude/latitude (degrees east/north), elevation (m, geoid) and distance driven (km), plus the same points as GeoJSON. Next: nasa_mars_weather for the weather there, or nasa_mars_map for a web map.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/mmgis-maps/{MSL|M20}/Layers/json/{MSL|M20}_waypoints_current.json`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rovers` | array of `curiosity` \| `perseverance` | no |  | items >= 1; items <= 2 | Rovers to locate: curiosity, perseverance. |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `rovers`, `geojson`.
+
+## nasa_mars_weather
+
+**Mars rover weather (Curiosity REMS, Perseverance MEDA).** Per-sol Mars surface weather from a rover, newest first: air temperature (degC), pressure (Pa), ground temperature, sky opacity, UV index, sunrise and sunset, with the Earth date and solar longitude. curiosity = REMS at Gale crater; perseverance = MEDA at Jezero crater. The public feeds lag the missions by months or more, so check latestEarthDate and daysSinceLatest. For InSight use nasa_insight_weather. Next: nasa_mars_rover_positions or nasa_mars_map.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/rss/api/?feed=weather&category={msl|mars2020}&feedtype=json`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rover` | `curiosity` \| `perseverance` | no | `"curiosity"` |  | curiosity (REMS) or perseverance (MEDA). |
+| `limit` | integer | no | `7` | >= 1; <= 60 | Most sols to return, newest first. |
+| `offset` | integer | no | `0` | >= 0 | Sols to skip from the newest. |
+| `skip_empty` | boolean | no | `true` |  | Drop sols with no temperature and no pressure (sensor gaps). |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `rover`, `instrument`, `site`, `latestSol`, `latestEarthDate`, `daysSinceLatest`, `sols`, `page`.
 
 ## nasa_neo_browse
 

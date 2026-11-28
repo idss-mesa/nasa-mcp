@@ -20,6 +20,7 @@ PROVIDER_IDS: tuple[str, ...] = (
     "donki",
     "epic",
     "insight",
+    "mars",
     "techtransfer",
     "trek",
     "gibs",

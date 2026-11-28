@@ -35,7 +35,7 @@ Ask your agent to make these calls, or send them from any MCP client.
    `apiKey.mode` (`personal`, `demo` or `none`; the value is never shown). With
    `{"check_upstream": true}` it pings every service once (that spends two api.nasa.gov requests).
 
-2. **See what is there.** `nasa_list_services({})` lists the 16 services with hosts, key use, docs
+2. **See what is there.** `nasa_list_services({})` lists the 17 services with hosts, key use, docs
    URL, citation, caveats and tool names. No network call.
 
 3. **Today's picture.** `nasa_apod_get({})` returns the latest Astronomy Picture of the Day:

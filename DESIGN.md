@@ -39,7 +39,7 @@ api.nasa.gov key only where there is no alternative.
 
 In scope (v0.1):
 
-- 37 tools over 16 services (§4, §5), plus `nasa_ping` and `nasa_list_services`
+- 40 tools over 17 services (§4, §5), plus `nasa_ping` and `nasa_list_services`
 - a service catalogue with hosts, key use, docs, citation and caveats (`nasa_list_services`, `nasa://reference/services`)
 - image, video and map tools that return **URLs**, never bytes
 - per-service citation text in every result (`source.citation`)
@@ -85,7 +85,7 @@ src/nasa_mcp/
   models/common.py models/core.py           ToolResultBase, Page, Source, Resolved, BBox
   providers/
     base.py        Service descriptor, PROVIDER_IDS, API_GATEWAY_HOST, DEMO_KEY
-    catalog.py     the 16 services: hosts (= HTTP allow-list), key hosts, docs, citation, caveats, ping
+    catalog.py     the 17 services: hosts (= HTTP allow-list), key hosts, docs, citation, caveats, ping
     deps.py        per-process dependencies handed to tools (client, caches, key mode, clock)
   upstream/
     client.py      one httpx.AsyncClient, host allow-list, manual redirects, key placement, retries
@@ -115,7 +115,7 @@ As WD §2 [decision D1]:
 
 | MCP feature | Use |
 |---|---|
-| Tools | 37 tools (§4), sorted by name; all available on both transports |
+| Tools | 40 tools (§4), sorted by name; all available on both transports |
 | Structured output | every tool declares a 2020-12 `outputSchema`; the result is the same compact JSON as `TextContent` and `structuredContent` |
 | Annotations | all four hints plus `title` on every tool; all tools are read-only, non-destructive, idempotent and open-world |
 | Resources | 4 static guides, 1 JSON reference, 2 templates (§10) |
@@ -488,7 +488,7 @@ page per service, in `docs/providers/`), mcp, deploy, develop, about (ai-agents,
 2. Follow `nextSteps`; read `notes` (they carry the frozen-archive and third-party caveats).
 3. Show URLs to the user rather than fetching images; credit with `source.citation`.
 4. On `rate_limited` from NeoWs or InSight with DEMO_KEY, tell the user that the operator can set
-   `NASA_MCP_NASA__API_KEY`; the other 14 services are unaffected.
+   `NASA_MCP_NASA__API_KEY`; the other 15 services are unaffected.
 
 ## 18. Implementation order (as built)
 
@@ -530,6 +530,7 @@ page per service, in `docs/providers/`), mcp, deploy, develop, about (ai-agents,
 | D25 | Recorded fixtures under `tests/fixtures` (NeoWs/InSight recorded with a personal key, `api_key` values masked); `record_fixtures.py check` enforces no secrets; live markers `network` and `apikey` | R §1; WD D19 |
 | D26 | GET only; per-service host allow-list; manual redirects | WD §7 |
 | D27 | Local politeness 2 req/s c2; JPL SSD, Exoplanet Archive, SSCWeb 1 req/s c1 | R §12, §13, §15 (no published limits; TAP ~2.3 s per query) |
+| D28 | `mars` service: rover weather (REMS, MEDA), MMGIS positions and USGS STAC HiRISE/CTX lookup; `nasa_mars_map` **returns** a GeoLibre project document (Mars basemap, Mars ellipsoid, popups) and writes no file, so the server stays read-only and needs no geolibre dependency; clients save it or pass it to geolibre-mcp `export_html`. The USGS STAC host is in the `mars` allow-list; COGs are returned as URLs, never read | R §19 |
 
 ## 20. Open questions and things not run
 

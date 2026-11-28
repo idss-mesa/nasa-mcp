@@ -83,6 +83,26 @@ _SERVICES: tuple[Service, ...] = (
         ),
     ),
     Service(
+        id="mars",
+        name="Mars rover weather, positions and imagery (mars.nasa.gov, USGS STAC)",
+        summary="Per-sol weather from Curiosity (REMS) and Perseverance (MEDA), the rovers' "
+        "current positions and Curiosity's traverse, HiRISE/CTX orthoimage lookup, and a "
+        "GeoLibre web map built from them.",
+        operator="NASA/JPL",
+        hosts=frozenset({"mars.nasa.gov", "stac.astrogeology.usgs.gov"}),
+        docs_url="https://science.nasa.gov/mission/msl-curiosity/science-instruments/",
+        citation="NASA/JPL-Caltech; REMS weather courtesy of Centro de Astrobiologia "
+        "(CSIC-INTA); MEDA weather from the Mars 2020 MEDA team; rover positions from NASA/JPL "
+        "MMGIS (https://mars.nasa.gov/maps/). Imagery: HiRISE NASA/JPL/University of Arizona, "
+        "CTX NASA/JPL/MSSS, as USGS Astrogeology analysis-ready data "
+        "(https://doi.org/10.5066/P944DLP8, https://doi.org/10.5066/P9JKVWR3; CC0-1.0).",
+        ping_url="https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints_current.json",
+        result_notes=(
+            "Weather feeds are outreach products: Centro de Astrobiologia says the REMS feed is "
+            "'intended for outreach purposes only'; for science use the PDS archives.",
+        ),
+    ),
+    Service(
         id="techtransfer",
         name="NASA TechTransfer",
         summary="NASA patents available for licensing, free software and Spinoff stories.",

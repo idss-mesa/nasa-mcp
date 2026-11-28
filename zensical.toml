@@ -5,7 +5,7 @@
 site_name = "nasa-mcp"
 # Provisional: the repository location is an open owner decision (DESIGN.md O2).
 site_url = "https://idss-mesa.github.io/nasa-mcp/"
-site_description = "nasa-mcp is a Model Context Protocol (MCP 2026-07-28) server that gives AI agents read-only access to 16 NASA open data services (APOD, NeoWs, DONKI, EPIC, GIBS, EONET, JPL SSD, the Exoplanet Archive and more) through 37 tools, with citations."
+site_description = "nasa-mcp is a Model Context Protocol (MCP 2026-07-28) server that gives AI agents read-only access to 17 NASA open data services (APOD, NeoWs, DONKI, EPIC, GIBS, EONET, JPL SSD, the Exoplanet Archive and more) through 40 tools, with citations."
 site_author = "nasa-mcp contributors"
 copyright = "Copyright &copy; 2026 Tyson Lee Swetnam. Code MIT; documentation CC BY 4.0."
 
@@ -17,7 +17,7 @@ nav = [
   { "Home" = "index.md" },
   { "Getting started" = [ { "Contents" = "getting-started/index.md" }, "getting-started/install.md", "getting-started/quickstart.md", "getting-started/clients.md", "getting-started/configuration.md", "getting-started/api-key.md" ] },
   { "Tools" = [ { "Contents" = "tools/index.md" }, "tools/reference.md", "tools/conventions.md", "tools/resources-and-prompts.md" ] },
-  { "Services" = [ { "Contents" = "providers/index.md" }, "providers/apod.md", "providers/neows.md", "providers/donki.md", "providers/epic.md", "providers/insight.md", "providers/techtransfer.md", "providers/trek.md", "providers/gibs.md", "providers/eonet.md", "providers/images.md", "providers/ssd.md", "providers/exoplanet.md", "providers/osdr.md", "providers/sscweb.md", "providers/techport.md", "providers/tle.md" ] },
+  { "Services" = [ { "Contents" = "providers/index.md" }, "providers/apod.md", "providers/neows.md", "providers/donki.md", "providers/epic.md", "providers/insight.md", "providers/mars.md", "providers/techtransfer.md", "providers/trek.md", "providers/gibs.md", "providers/eonet.md", "providers/images.md", "providers/ssd.md", "providers/exoplanet.md", "providers/osdr.md", "providers/sscweb.md", "providers/techport.md", "providers/tle.md" ] },
   { "MCP protocol" = [ { "Contents" = "mcp/index.md" }, "mcp/spec-2026-07-28.md", "mcp/transports.md" ] },
   { "Deploy" = [ { "Contents" = "deploy/index.md" }, "deploy/hosted-http.md", "deploy/security.md" ] },
   { "Develop" = [ { "Contents" = "develop/index.md" }, "develop/architecture.md", "develop/adding-services.md", "develop/testing.md", "develop/contributing.md" ] },

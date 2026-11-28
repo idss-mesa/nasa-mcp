@@ -89,7 +89,7 @@ The environment lives in `.venv/` inside the checkout. Nothing is installed glob
 uv run nasa-mcp --check
 ```
 
-You should see `"ok": true`, `"version": "0.1.0"` and 37 tool names. This needs no network and no
+You should see `"ok": true`, `"version": "0.1.0"` and 40 tool names. This needs no network and no
 key.
 
 ## 5. Add your NASA API key (recommended)

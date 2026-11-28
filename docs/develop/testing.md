@@ -40,13 +40,15 @@ uv run python scripts/record_fixtures.py check
   `httpx.MockTransport` that fails the test on any unrouted request. `record_fixtures.py record`
   runs the calls in `tests/helpers.RECORDED_CALLS` through the real server with a recording
   transport, so keys are exactly what the server sends. Large bodies are reduced: the largest JSON
-  list is halved until the file fits 48 KB, and the GIBS capabilities document is cut to a few
-  layers; each reduction is the manifest `transform`.
+  list is halved until the file fits 48 KB, the GIBS capabilities document is cut to a few
+  layers, and the mars feeds are trimmed to their newest sols, the traverse segments nearest the
+  rover and the first STAC items (`shrink_mars`); each reduction is the manifest `transform`.
+  `record nasa_mars_` re-records only the calls whose tool name starts with that prefix.
 * **`check`** (CI) enforces <= 64 KB per file, <= 2 MB total, allow-listed hosts, GET only, no
   credential headers, no `api_key`-like parameters in keys or file names, and **no registered
   secret in any file**. api.nasa.gov requests carry the key from `NASA_MCP_NASA__API_KEY` (or
   DEMO_KEY); fixture keys drop it.
-* **Recorded fixtures:** 55, from the 16 hosts, recorded on 2026-11-27/28, including the NeoWs
+* **Recorded fixtures:** 63, from the 17 services' hosts, recorded on 2026-11-27/28, including the NeoWs
   and InSight responses recorded with a personal key. NeoWs echoes the key inside its `links`
   URLs, so `record` masks every `api_key=` value (and any registered secret) before writing, and
   refuses to write a file that still contains the key. Keyed calls are skipped (keeping existing

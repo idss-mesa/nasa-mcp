@@ -13,7 +13,10 @@ Large bodies are reduced before the server sees them (each reduction is recorded
 manifest ``transform``):
 
 * JSON: the largest list anywhere in the document is halved until the file fits 48 KB;
-* GIBS WMTS capabilities: reduced to the layers in ``GIBS_KEEP``.
+* GIBS WMTS capabilities: reduced to the layers in ``GIBS_KEEP``;
+* mars service: the REMS weather feed keeps its newest 60 sols, the Curiosity traverse its last
+  features (nearest the rover) and USGS STAC searches their first (newest) items, until each
+  file fits 48 KB. The generic halving is quadratic on the traverse's 26k vertex lists.
 
 Existing ``origin: "synthetic"`` entries are kept as they are.
 
@@ -21,7 +24,10 @@ Existing ``origin: "synthetic"`` entries are kept as they are.
 credential headers, no ``api_key``-like parameters in keys or names, no registered secret in
 any file, every manifest entry has a file.
 
-Usage: uv run python scripts/record_fixtures.py record|check
+Usage: uv run python scripts/record_fixtures.py record [TOOL_PREFIX] | check
+
+With ``TOOL_PREFIX`` (for example ``nasa_mars_``) only the matching calls are recorded; the other
+fixtures are kept as they are.
 """
 
 from __future__ import annotations
@@ -119,14 +125,45 @@ def shrink_gibs(text: str) -> tuple[str, str]:
     return out, f"subset: kept {len(kept)} of {len(layers)} layers ({', '.join(GIBS_KEEP)})"
 
 
+def _json_size(data: Any) -> int:
+    return len(json.dumps(data, indent=1))
+
+
+def shrink_mars(key: str, data: Any) -> tuple[Any, str] | None:
+    """Targeted reductions for the mars service; ``None`` when the generic rule applies."""
+    if not isinstance(data, dict):
+        return None
+    if "mars.nasa.gov/rss/api/" in key and isinstance(data.get("soles"), list):
+        n = len(data["soles"])
+        data["soles"] = data["soles"][:60]
+        return data, f"truncated: kept the newest 60 of {n} soles"
+    if "MSL_traverse.json" in key and isinstance(data.get("features"), list):
+        n = len(data["features"])
+        keep = n
+        while _json_size(data) > TARGET_FILE and keep > 1:
+            keep = keep // 2 if keep > 80 else keep - 5
+            data["features"] = data["features"][-max(1, keep) :]
+        return data, f"truncated: kept the last {len(data['features'])} of {n} traverse features"
+    if "stac.astrogeology.usgs.gov" in key and isinstance(data.get("features"), list):
+        n = len(data["features"])
+        data["links"] = []
+        while _json_size(data) > TARGET_FILE and len(data["features"]) > 1:
+            data["features"] = data["features"][:-1]
+        return (
+            data,
+            f"truncated: kept the first {len(data['features'])} of {n} items; links dropped",
+        )
+    return None
+
+
 # ---------------------------------------------------------------------------- record
 
 
-def record() -> int:
-    return asyncio.run(_record())
+def record(prefix: str = "") -> int:
+    return asyncio.run(_record(prefix))
 
 
-async def _record() -> int:
+async def _record(prefix: str = "") -> int:
     import httpx
 
     from nasa_mcp.config import load_config
@@ -163,7 +200,7 @@ async def _record() -> int:
                 except ValueError:
                     data = None
                 if data is not None:
-                    data, transform = shrink_json(data)
+                    data, transform = shrink_mars(key, data) or shrink_json(data)
                     # NeoWs echoes the key inside links.* URLs: mask it before storing
                     scrubbed = json.loads(redact_text(json.dumps(data)))
                     if scrubbed != data:
@@ -209,6 +246,8 @@ async def _record() -> int:
     failures = 0
     try:
         for name, args in RECORDED_CALLS:
+            if not name.startswith(prefix):
+                continue
             if get_tool(name).uses_api_key and server.deps.key_mode != "personal":
                 print(f"skip {name} (needs NASA_MCP_NASA__API_KEY; synthetic fixture kept)")
                 continue
@@ -299,4 +338,4 @@ def check() -> int:
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
-    sys.exit(record() if cmd == "record" else check())
+    sys.exit(record(sys.argv[2] if len(sys.argv) > 2 else "") if cmd == "record" else check())

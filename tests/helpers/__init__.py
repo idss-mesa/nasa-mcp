@@ -60,6 +60,9 @@ EVERY_TOOL_CALL: dict[str, dict[str, Any]] = {
     "nasa_epic_images": {"date": "2024-06-01", "limit": 3},
     "nasa_epic_available_dates": {"year": 2016},
     "nasa_insight_weather": {},
+    "nasa_mars_weather": {"rover": "curiosity", "limit": 3},
+    "nasa_mars_rover_positions": {},
+    "nasa_mars_map": {},
     "nasa_techtransfer_search": {"query": "engine", "category": "patent", "limit": 3},
     "nasa_trek_list_layers": {"body": "moon", "search": "wac", "limit": 3},
     "nasa_trek_tile_url": {"body": "moon", "uuid": "9a05d86b-ffa4-4d5d-be54-9a8e90b27bce"},
@@ -114,4 +117,7 @@ RECORDED_CALLS: list[tuple[str, dict[str, Any]]] = [
     ("nasa_donki_events", {"event_type": "SEP", "start_date": "2026-11-26", "end_date": "2026-11-27"}),
     ("nasa_exoplanet_query", {"adql": "select nope from pscomppars"}),
     ("nasa_tle_get", {"satellite_id": 999999999}),
+    ("nasa_mars_weather", {"rover": "perseverance"}),
+    ("nasa_mars_map", {"imagery": "hirise"}),
+    ("nasa_mars_map", {"imagery": "ctx", "rovers": ["perseverance"]}),
 ]  # fmt: skip

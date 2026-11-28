@@ -1,0 +1,44 @@
+{
+ "status": 200,
+ "json": {
+  "type": "FeatureCollection",
+  "name": "SELECT",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "RMC": "127_0",
+     "site": 127,
+     "drive": 0,
+     "sol": 5082,
+     "easting": 8143664.501,
+     "northing": -286086.338,
+     "elev_geoid": -3468.79,
+     "lon": 137.3885459,
+     "lat": -4.82644956,
+     "roll": 7.67,
+     "pitch": 7.9,
+     "yaw": -149.06,
+     "yaw_rad": -2.60162,
+     "tilt": 10.99,
+     "dist_m": 32.86,
+     "dist_total_m": 38670.89,
+     "dist_km": 38.35,
+     "dist_mi": 23.83,
+     "drive_type": "final"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      137.3885459,
+      -4.82644956,
+      -3468.79
+     ]
+    }
+   }
+  ]
+ },
+ "headers": {
+  "content-type": "application/json"
+ }
+}

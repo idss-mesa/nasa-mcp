@@ -6,7 +6,7 @@ rules. This file adds what is specific to working with Claude.
 ## What this is
 
 nasa-mcp: an MCP 2026-07-28 server (Python, `mcp` 2.x low-level `Server`) that gives AI agents
-read-only access to 16 NASA open data services (37 tools). `src/nasa_mcp/server.py` is the only
+read-only access to 17 NASA open data services (40 tools). `src/nasa_mcp/server.py` is the only
 module that imports the SDK server API; tools are registered with `registry.register_tool` and are
 `async (args, ctx) -> OutputModel`. The service catalogue (`providers/catalog.py`) is the HTTP
 allow-list and holds each service's citation and caveats.

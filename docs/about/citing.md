@@ -1,6 +1,6 @@
 ---
 title: "Citing NASA data"
-description: "NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 16 services."
+description: "NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 17 services."
 type: Reference
 tags:
   - citation
@@ -60,6 +60,7 @@ imply NASA endorsement. See the
 | DONKI | NASA Community Coordinated Modeling Center (CCMC), DONKI (https://ccmc.gsfc.nasa.gov/DONKI/). |
 | EPIC | NASA EPIC Team, DSCOVR Earth Polychromatic Imaging Camera (https://epic.gsfc.nasa.gov/). |
 | InSight | NASA/JPL-Caltech/Cornell/CAB, InSight Mars Weather Service. |
+| Mars rovers | NASA/JPL-Caltech; REMS weather courtesy of Centro de Astrobiologia (CSIC-INTA); MEDA weather from the Mars 2020 MEDA team; rover positions from NASA/JPL MMGIS (https://mars.nasa.gov/maps/). Imagery: HiRISE NASA/JPL/University of Arizona, CTX NASA/JPL/MSSS, as USGS Astrogeology analysis-ready data (https://doi.org/10.5066/P944DLP8, https://doi.org/10.5066/P9JKVWR3; CC0-1.0). |
 | TechTransfer | NASA Technology Transfer Program (https://technology.nasa.gov/). |
 | Trek | NASA Solar System Treks Project, JPL/Caltech (https://trek.nasa.gov/). |
 | GIBS | We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS). |
