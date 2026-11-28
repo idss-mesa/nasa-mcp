@@ -43,7 +43,7 @@ For anything public:
   IP before a block of about a day, shared by every caller behind your egress IP). Setting
   `NASA_MCP_NASA__API_KEY` **and** `NASA_MCP_NASA__ALLOW_KEY_IN_HTTP_MODE=true` lends your personal
   quota (1,000 requests/hour) to every caller. Pass the key from a secret store, never from a
-  committed compose file. The other 14 services are keyless either way;
+  committed compose file. The other 15 services are keyless either way;
 * to hide services, set `NASA_MCP_SERVICES__DISABLED` (for example `insight,neows`);
 * the in-memory cache is per process; set `NASA_MCP_CACHE__DISK_DIR` to a volume for a shared
   gzip-JSON disk cache;

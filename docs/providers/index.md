@@ -10,6 +10,7 @@ SPDX-License-Identifier: CC-BY-4.0
 * [DONKI](donki.md) - Space-weather events and notifications from CCMC's DONKI-API; keyless.
 * [EPIC](epic.md) - DSCOVR full-disc Earth images from epic.gsfc.nasa.gov; keyless archive URLs.
 * [InSight](insight.md) - Mars weather from the InSight lander; frozen archive; spends api.nasa.gov quota.
+* [Mars rovers](mars.md) - Curiosity and Perseverance weather, positions, HiRISE/CTX imagery and a GeoLibre map; keyless.
 * [TechTransfer](techtransfer.md) - NASA patents, software and spinoffs via technology.nasa.gov; keyless.
 * [Solar System Treks](trek.md) - Moon, Mars and Vesta WMTS layers via trek.nasa.gov; tile URLs only.
 * [GIBS](gibs.md) - Earth imagery layers and offline WMS snapshot URLs; keyless.

@@ -211,7 +211,7 @@ def test_cli_offline_check(capsys: pytest.CaptureFixture[str]) -> None:
         main(["--check", "--log-level", "WARNING"])
     assert info.value.code == 0
     report = json.loads(capsys.readouterr().out)
-    assert report["ok"] and len(report["tools"]) == 37
+    assert report["ok"] and len(report["tools"]) == 40
 
 
 def test_example_files_are_valid() -> None:

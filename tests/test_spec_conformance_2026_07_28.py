@@ -177,4 +177,4 @@ async def test_http_tool_list_is_the_same(http_server: NasaServer, server: NasaS
         http_names = [t.name for t in (await client.list_tools()).tools]
     async with Client(server.build_mcp_server()) as client:
         stdio_names = [t.name for t in (await client.list_tools()).tools]
-    assert http_names == stdio_names and len(http_names) == 37
+    assert http_names == stdio_names and len(http_names) == 40

@@ -431,7 +431,7 @@ The environment lives in `.venv/` inside the checkout. Nothing is installed glob
 uv run nasa-mcp --check
 ```
 
-You should see `"ok": true`, `"version": "0.1.0"` and 37 tool names. This needs no network and no
+You should see `"ok": true`, `"version": "0.1.0"` and 40 tool names. This needs no network and no
 key.
 
 ## 5. Add your NASA API key (recommended)
@@ -541,7 +541,7 @@ Ask your agent to make these calls, or send them from any MCP client.
    `apiKey.mode` (`personal`, `demo` or `none`; the value is never shown). With
    `{"check_upstream": true}` it pings every service once (that spends two api.nasa.gov requests).
 
-2. **See what is there.** `nasa_list_services({})` lists the 16 services with hosts, key use, docs
+2. **See what is there.** `nasa_list_services({})` lists the 17 services with hosts, key use, docs
    URL, citation, caveats and tool names. No network call.
 
 3. **Today's picture.** `nasa_apod_get({})` returns the latest Astronomy Picture of the Day:
@@ -712,6 +712,9 @@ Generated from the tool registry by `scripts/gen_tools_reference.py`; do not edi
 | [`nasa_images_search`](#nasa_images_search) | Search the NASA Image and Video Library | `images` | no |
 | [`nasa_insight_weather`](#nasa_insight_weather) | InSight Mars weather (archived) | `insight` | yes |
 | [`nasa_list_services`](#nasa_list_services) | List NASA services and tools | `core` | no |
+| [`nasa_mars_map`](#nasa_mars_map) | Mars web map (GeoLibre project) | `mars` | no |
+| [`nasa_mars_rover_positions`](#nasa_mars_rover_positions) | Mars rover positions (MMGIS) | `mars` | no |
+| [`nasa_mars_weather`](#nasa_mars_weather) | Mars rover weather (Curiosity REMS, Perseverance MEDA) | `mars` | no |
 | [`nasa_neo_browse`](#nasa_neo_browse) | Browse the NeoWs asteroid catalog | `neows` | yes |
 | [`nasa_neo_feed`](#nasa_neo_feed) | Near-Earth objects passing Earth (NeoWs feed) | `neows` | yes |
 | [`nasa_neo_lookup`](#nasa_neo_lookup) | One near-Earth object (NeoWs lookup) | `neows` | yes |
@@ -994,6 +997,56 @@ Result fields: `resolved`, `notes`, `nextSteps`, `source`, `sols`, `frozen`.
 | `service` | string \| null | no | `null` |  | Only this service id (e.g. donki). Default: every service. |
 
 Result fields: `resolved`, `notes`, `nextSteps`, `source`, `services`.
+
+## nasa_mars_map
+
+**Mars web map (GeoLibre project).** Build a GeoLibre web map of Mars (https://geolibre.app): a Mars basemap and globe, the rovers' current positions with their latest weather in click popups, Curiosity's drive path and optionally a HiRISE or CTX orthoimage under each rover (USGS Astrogeology). Returns the project document; it writes no file. Weather and position dates differ and both are shown. Next: save `project` as <name>.geolibre.json and open it in GeoLibre, or pass it to geolibre-mcp export_html for a standalone page.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/mmgis-maps/{MSL|M20}/Layers/json/{MSL|M20}_waypoints_current.json`, `https://mars.nasa.gov/rss/api/?feed=weather&category={msl|mars2020}&feedtype=json`, `https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_traverse.json`, `https://stac.astrogeology.usgs.gov/api/collections/{mro_hirise_uncontrolled_observations|mro_ctx_controlled_usgs_dtms}/items`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rovers` | array of `curiosity` \| `perseverance` | no |  | items >= 1; items <= 2 | Rovers to put on the map. |
+| `basemap` | `mars-basemap-v0-2` \| `mars-viking-mdim21` \| `mars-shaded-colour-mola-elevation` \| `mars-hillshade` | no | `"mars-basemap-v0-2"` |  | GeoLibre Mars basemap: mars-basemap-v0-2 (OpenPlanetaryMap, labelled), mars-viking-mdim21, mars-shaded-colour-mola-elevation or mars-hillshade. |
+| `include_weather` | boolean | no | `true` |  | Attach the latest weather to each rover. |
+| `include_traverse` | boolean | no | `true` |  | Add Curiosity's drive path (simplified; none exists for Perseverance). |
+| `imagery` | `none` \| `hirise` \| `ctx` | no | `"none"` |  | High-resolution orthoimage under each rover from USGS Astrogeology: hirise (newest HiRISE observation, ~0.25-0.5 m/px), ctx (orthoimage of a USGS CTX DTM product) or none. With imagery the map opens zoomed in on the first rover. |
+| `title` | string | no | `"Mars rovers and weather"` | len >= 1; len <= 80; pattern `^[^<>]+$` | Project name shown in GeoLibre. |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `project`, `suggestedFilename`, `layers`, `rovers`, `imagery`.
+
+## nasa_mars_rover_positions
+
+**Mars rover positions (MMGIS).** Latest localized position of Curiosity and/or Perseverance from NASA/JPL's MMGIS rover maps: sol, longitude/latitude (degrees east/north), elevation (m, geoid) and distance driven (km), plus the same points as GeoJSON. Next: nasa_mars_weather for the weather there, or nasa_mars_map for a web map.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/mmgis-maps/{MSL|M20}/Layers/json/{MSL|M20}_waypoints_current.json`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rovers` | array of `curiosity` \| `perseverance` | no |  | items >= 1; items <= 2 | Rovers to locate: curiosity, perseverance. |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `rovers`, `geojson`.
+
+## nasa_mars_weather
+
+**Mars rover weather (Curiosity REMS, Perseverance MEDA).** Per-sol Mars surface weather from a rover, newest first: air temperature (degC), pressure (Pa), ground temperature, sky opacity, UV index, sunrise and sunset, with the Earth date and solar longitude. curiosity = REMS at Gale crater; perseverance = MEDA at Jezero crater. The public feeds lag the missions by months or more, so check latestEarthDate and daysSinceLatest. For InSight use nasa_insight_weather. Next: nasa_mars_rover_positions or nasa_mars_map.
+
+- Service: `mars`; transports: http, stdio; key: none.
+- Annotations: readOnly=true, destructive=false, idempotent=true, openWorld=true.
+- Upstream: `https://mars.nasa.gov/rss/api/?feed=weather&category={msl|mars2020}&feedtype=json`.
+
+| Argument | Type | Required | Default | Bounds | Description |
+| --- | --- | --- | --- | --- | --- |
+| `rover` | `curiosity` \| `perseverance` | no | `"curiosity"` |  | curiosity (REMS) or perseverance (MEDA). |
+| `limit` | integer | no | `7` | >= 1; <= 60 | Most sols to return, newest first. |
+| `offset` | integer | no | `0` | >= 0 | Sols to skip from the newest. |
+| `skip_empty` | boolean | no | `true` |  | Drop sols with no temperature and no pressure (sensor gaps). |
+
+Result fields: `resolved`, `notes`, `nextSteps`, `source`, `rover`, `instrument`, `site`, `latestSol`, `latestEarthDate`, `daysSinceLatest`, `sols`, `page`.
 
 ## nasa_neo_browse
 
@@ -2075,6 +2128,142 @@ Inputs and result fields: [Tool reference](../tools/reference.md).
 
 > NASA/JPL-Caltech/Cornell/CAB, InSight Mars Weather Service.
 
+---8<--- https://idss-mesa.github.io/nasa-mcp/providers/mars/
+
+---
+title: "Mars rover weather, positions, imagery and map"
+description: "How nasa-mcp serves Curiosity REMS and Perseverance MEDA weather, MMGIS rover positions and HiRISE/CTX imagery, and builds a GeoLibre web map of Mars from them."
+type: Reference
+tags:
+  - mars
+  - weather
+  - rovers
+  - imagery
+  - geolibre
+  - web-map
+  - service
+generated:
+  by: "claude/opus-5.5"
+  at: "2026-11-28T00:00:00Z"
+sources:
+  - id: research
+    resource: "RESEARCH.md"
+    title: "nasa-mcp research notes (upstream services, 2026-11-27/28)"
+    author: "team:nasa-mcp"
+  - id: catalog
+    resource: "src/nasa_mcp/providers/catalog.py"
+    title: "nasa-mcp service catalogue"
+    author: "team:nasa-mcp"
+  - id: usgs-stac
+    resource: "https://stac.astrogeology.usgs.gov/docs/"
+    title: "USGS Astrogeology analysis-ready data (STAC) documentation"
+    author: "org:usgs-astrogeology"
+  - id: geolibre-project-format
+    resource: "https://github.com/opengeos/GeoLibre/blob/main/docs/project-format.md"
+    title: "GeoLibre project format"
+    author: "org:opengeos"
+status: stable
+stale_after: "2027-05-28T00:00:00Z"
+---
+
+<!--
+SPDX-FileCopyrightText: 2026 Tyson Lee Swetnam
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
+# Mars rover weather, positions, imagery and map (`mars`)
+
+Surface weather from the two working rovers, where they are now, high-resolution orbital
+imagery under them, and a [GeoLibre](https://geolibre.app) web map that puts it all on a Mars
+globe. All keyless. For the InSight lander's frozen archive, see [InSight](insight.md).
+
+## Endpoints
+
+| Feed | URL | Notes (probed 2026-11-28) |
+| --- | --- | --- |
+| Curiosity REMS weather | `https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json&ver=1.0` | 4,745 sols, newest first, about 1.7 MB; every value a string; gaps are `"--"`. Newest sol 4995 (2026-08-25). |
+| Perseverance MEDA weather | same, `category=mars2020` | seven sols, oldest first; numbers are numbers; ends at sol 1133 (2024-04-27). |
+| Rover positions | `https://mars.nasa.gov/mmgis-maps/{MSL,M20}/Layers/json/{MSL,M20}_waypoints_current.json` | one GeoJSON point per rover: sol, lon/lat, geoid elevation, distance driven. |
+| Curiosity traverse | `https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_traverse.json` | 1.4 MB MultiLineString; the Perseverance traverse file answered 403. |
+| HiRISE / CTX imagery | `https://stac.astrogeology.usgs.gov/api/collections/{id}/items?bbox=...` | USGS Astrogeology STAC, newest first; assets are Cloud Optimized GeoTIFFs on S3 (CC0-1.0). |
+
+## Key use
+
+None. The api.nasa.gov key is never sent to these hosts.
+
+## Tools
+
+| Tool | What it returns |
+| --- | --- |
+| `nasa_mars_weather` | per sol, newest first: air temperature min/max (degC), pressure (Pa), REMS ground temperature, sky opacity, UV index, sunrise/sunset, Earth date and solar longitude; `latestEarthDate` and `daysSinceLatest` show how far the feed lags |
+| `nasa_mars_rover_positions` | each rover's latest localized waypoint (sol, lon/lat, geoid elevation, km driven) and the same points as GeoJSON |
+| `nasa_mars_map` | a GeoLibre project document: Mars basemap and ellipsoid, rover points with their latest weather in popups, Curiosity's traverse (thinned to 400 vertices) and, with `imagery`, a HiRISE or CTX orthoimage under each rover |
+
+Inputs and result fields: [Tool reference](../tools/reference.md).
+
+## The map
+
+`nasa_mars_map` **returns** the project; it writes no file, which keeps nasa-mcp read-only.
+Save `project` unchanged as `mars-rovers.geolibre.json`, then either:
+
+* open it in GeoLibre (web app: **Project → Open**, or GeoLibre Desktop), or
+* hand it to the GeoLibre MCP server (`pip install "geolibre[mcp]"`, `geolibre-mcp`) and call
+  `export_html` for a standalone page that embeds the hosted GeoLibre viewer.
+
+The project sets `basemapStyleUrl` to `geolibre://basemap/<id>` (one of GeoLibre's Mars
+basemaps: `mars-basemap-v0-2` from OpenPlanetaryMap, the default; `mars-viking-mdim21`;
+`mars-shaded-colour-mola-elevation`; `mars-hillshade`) and `preferences.map.ellipsoidId` to
+`mars`, so distances and the scale bar use the Mars radius. In GeoLibre, switch on the
+**Identify** tool in the Layers panel and click a rover to see its popup.
+
+With `imagery="hirise"` the map opens zoomed in (zoom 15) on the first rover that has
+coverage; `imagery="ctx"` opens at zoom 12. GeoLibre draws the COGs in their IAU Mars
+projections without any server.
+
+Tested on 2026-11-28 with geolibre 3.11.0: geolibre-mcp `describe_project` and `export_html`
+accept these projects unchanged, and the exported pages (hosted viewer) drew the Mars globe,
+the popups, HiRISE under both rovers and CTX under Perseverance with no diagnostics. Not tested:
+geolibre-mcp's in-chat `show_map` preview in an MCP Apps host; GeoLibre's docs say that preview
+places only EPSG:4326 and EPSG:3857 COGs, so expect the imagery to be listed there rather than
+drawn. The `cog` layer copies the shape GeoLibre 3.11's own `cog_layer` writes, including its
+internal metadata, and may need updating with later GeoLibre versions.
+
+### Limits
+
+* **3D terrain is not available yet.** GeoLibre's `terrainSource` accepts a COG DEM only when
+  the GeoTIFF has an EPSG code; the USGS Mars DTMs use an IAU Mars CRS, so GeoLibre refuses
+  them ("COG terrain requires a GeoTIFF with a supported EPSG projection"). Tilting the map
+  still works, but the surface stays flat.
+* The rover positions and the weather are from different sols, often months apart. Popups show
+  both the position sol and the weather date, and the result notes the gap.
+
+## Quirks handled
+
+* REMS calls its list `soles`, MEDA `sols`; both are sorted newest first by sol number.
+* `"--"` becomes `null`; `skip_empty` (default true) drops sols with no temperature and no
+  pressure.
+* REMS gives temperatures without a unit label; the values (for example -71 to -5) and NASA's
+  weather pages are degC. Pressure is in pascals per the feed's own description.
+* HiRISE observations are not photogrammetrically controlled (USGS says they "will not
+  co-register with controlled data products"); the map result says so. CTX orthoimages come
+  from DTMs controlled to MOLA. For CTX items, `gsdM` is the DEM's resolution and
+  `itemDatetime` is the product date.
+* STAC `bbox` only pre-filters; the footprint polygon decides whether an image covers a rover.
+* The server returns COG URLs and never downloads imagery.
+
+## Citation
+
+`source.citation`:
+
+> NASA/JPL-Caltech; REMS weather courtesy of Centro de Astrobiologia (CSIC-INTA); MEDA weather
+> from the Mars 2020 MEDA team; rover positions from NASA/JPL MMGIS
+> (https://mars.nasa.gov/maps/). Imagery: HiRISE NASA/JPL/University of Arizona, CTX
+> NASA/JPL/MSSS, as USGS Astrogeology analysis-ready data (https://doi.org/10.5066/P944DLP8,
+> https://doi.org/10.5066/P9JKVWR3; CC0-1.0).
+
+Centro de Astrobiologia states the REMS feed is "intended for outreach purposes only"; every
+result carries that note. For science use the PDS archives.
+
 ---8<--- https://idss-mesa.github.io/nasa-mcp/providers/neows/
 
 ---
@@ -2769,7 +2958,7 @@ SPDX-License-Identifier: CC-BY-4.0
   `mcp.types.LATEST_PROTOCOL_VERSION` (2026-07-28). `server.py` is the only module that imports
   the SDK server API. The architecture is adapted from idss-mesa/neon-mcp by way of
   weather-station-mcp.
-* **Tools:** 37, sorted by name, names matching `^nasa_[a-z_]+$` (enforced at import),
+* **Tools:** 40, sorted by name, names matching `^nasa_[a-z_]+$` (enforced at import),
   descriptions of at most 600 characters ending with a `Next:` sentence. Every tool declares a
   JSON Schema 2020-12 `inputSchema` (`additionalProperties: false`) and `outputSchema`, `title`
   and all four annotations (every tool is read-only, non-destructive, idempotent and open-world).
@@ -2891,7 +3080,7 @@ For anything public:
   IP before a block of about a day, shared by every caller behind your egress IP). Setting
   `NASA_MCP_NASA__API_KEY` **and** `NASA_MCP_NASA__ALLOW_KEY_IN_HTTP_MODE=true` lends your personal
   quota (1,000 requests/hour) to every caller. Pass the key from a secret store, never from a
-  committed compose file. The other 14 services are keyless either way;
+  committed compose file. The other 15 services are keyless either way;
 * to hide services, set `NASA_MCP_SERVICES__DISABLED` (for example `insight,neows`);
 * the in-memory cache is per process; set `NASA_MCP_CACHE__DISK_DIR` to a volume for a shared
   gzip-JSON disk cache;
@@ -3058,7 +3247,7 @@ src/nasa_mcp/
                        plus core.py (nasa_ping, nasa_list_services) and _common.py
   providers/
     base.py            Service descriptor, service ids, API_GATEWAY_HOST, DEMO_KEY
-    catalog.py         the 16 services: hosts (the HTTP allow-list), key hosts, docs,
+    catalog.py         the 17 services: hosts (the HTTP allow-list), key hosts, docs,
                        citation, caveats, politeness policy, ping URL
     deps.py            per-process dependencies handed to tools
   upstream/            client.py (allow-list, redirects, key placement, retries),
@@ -3181,13 +3370,15 @@ uv run python scripts/record_fixtures.py check
   `httpx.MockTransport` that fails the test on any unrouted request. `record_fixtures.py record`
   runs the calls in `tests/helpers.RECORDED_CALLS` through the real server with a recording
   transport, so keys are exactly what the server sends. Large bodies are reduced: the largest JSON
-  list is halved until the file fits 48 KB, and the GIBS capabilities document is cut to a few
-  layers; each reduction is the manifest `transform`.
+  list is halved until the file fits 48 KB, the GIBS capabilities document is cut to a few
+  layers, and the mars feeds are trimmed to their newest sols, the traverse segments nearest the
+  rover and the first STAC items (`shrink_mars`); each reduction is the manifest `transform`.
+  `record nasa_mars_` re-records only the calls whose tool name starts with that prefix.
 * **`check`** (CI) enforces <= 64 KB per file, <= 2 MB total, allow-listed hosts, GET only, no
   credential headers, no `api_key`-like parameters in keys or file names, and **no registered
   secret in any file**. api.nasa.gov requests carry the key from `NASA_MCP_NASA__API_KEY` (or
   DEMO_KEY); fixture keys drop it.
-* **Recorded fixtures:** 55, from the 16 hosts, recorded on 2026-11-27/28, including the NeoWs
+* **Recorded fixtures:** 63, from the 17 services' hosts, recorded on 2026-11-27/28, including the NeoWs
   and InSight responses recorded with a personal key. NeoWs echoes the key inside its `links`
   URLs, so `record` masks every `api_key=` value (and any registered secret) before writing, and
   refuses to write a file that still contains the key. Keyed calls are skipped (keeping existing
@@ -3260,7 +3451,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ---
 title: "Citing NASA data"
-description: "NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 16 services."
+description: "NASA media usage guidelines and the credit line nasa-mcp puts in source.citation for each of the 17 services."
 type: Reference
 tags:
   - citation
@@ -3320,6 +3511,7 @@ imply NASA endorsement. See the
 | DONKI | NASA Community Coordinated Modeling Center (CCMC), DONKI (https://ccmc.gsfc.nasa.gov/DONKI/). |
 | EPIC | NASA EPIC Team, DSCOVR Earth Polychromatic Imaging Camera (https://epic.gsfc.nasa.gov/). |
 | InSight | NASA/JPL-Caltech/Cornell/CAB, InSight Mars Weather Service. |
+| Mars rovers | NASA/JPL-Caltech; REMS weather courtesy of Centro de Astrobiologia (CSIC-INTA); MEDA weather from the Mars 2020 MEDA team; rover positions from NASA/JPL MMGIS (https://mars.nasa.gov/maps/). Imagery: HiRISE NASA/JPL/University of Arizona, CTX NASA/JPL/MSSS, as USGS Astrogeology analysis-ready data (https://doi.org/10.5066/P944DLP8, https://doi.org/10.5066/P9JKVWR3; CC0-1.0). |
 | TechTransfer | NASA Technology Transfer Program (https://technology.nasa.gov/). |
 | Trek | NASA Solar System Treks Project, JPL/Caltech (https://trek.nasa.gov/). |
 | GIBS | We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS). |
@@ -3408,6 +3600,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 2026-11-28
 
+* **Creation**: [Mars rovers](providers/mars.md): Curiosity REMS and Perseverance MEDA weather, MMGIS rover positions, HiRISE/CTX orthoimages from the USGS Astrogeology STAC, and `nasa_mars_map`, which returns a GeoLibre web-map project of Mars. Counts updated to 40 tools over 17 services across the docs.
 * **Update**: [Install](getting-started/install.md) rewritten as a reproducible new-machine walkthrough (uv, pinned release tag, `uv sync --frozen` with a uv-managed Python, offline and live checks, updating). [The api.nasa.gov key](getting-started/api-key.md) now explains how to get your own key, store it per machine (private file or macOS Keychain) and troubleshoot it. [Clients](getting-started/clients.md) adds a launcher that reads the key file at start-up so client configs hold no secret.
 
 ## 2026-11-27

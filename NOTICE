@@ -71,16 +71,24 @@ this server stay under each source's terms:
   - TLE API (https://tle.ivanstanojevic.me/): a third-party service by Ivan Stanojević,
     listed on api.nasa.gov but not operated by NASA; its data are mirrored from
     CelesTrak (https://celestrak.org/). Credit the TLE API and CelesTrak, not NASA.
+  - Mars rover weather (mars.nasa.gov): Centro de Astrobiologia (CAB) states the REMS
+    file "is intended for outreach purposes only. Any other use is discouraged"; for
+    science use the REMS and MEDA archives in the PDS.
+  - USGS Astrogeology analysis-ready data (stac.astrogeology.usgs.gov): HiRISE
+    observations (doi:10.5066/P944DLP8) and CTX DTMs (doi:10.5066/P9JKVWR3) are released
+    as CC0-1.0; credit HiRISE (NASA/JPL/University of Arizona), CTX (NASA/JPL/MSSS) and
+    USGS Astrogeology. nasa-mcp returns their URLs only.
 
 Every tool result carries the credit line for its service in source.citation.
 
 Test fixtures (tests/fixtures/):
 
-  - 51 recorded fixtures: small extracts of responses from the 16 service hosts,
+  - 63 recorded fixtures: small extracts of responses from the 17 services' hosts,
     fetched on 2026-11-27 without credentials (except api.nasa.gov, see below), with
     the User-Agent "nasa-mcp/<version> (+https://github.com/idss-mesa/nasa-mcp)".
     Large bodies were reduced (largest JSON list halved until the file fits 48 KB;
-    GIBS capabilities reduced to a few layers); tests/fixtures/manifest.json gives
+    GIBS capabilities reduced to a few layers; mars feeds trimmed to their newest
+    sols, nearest traverse segments and first STAC items); tests/fixtures/manifest.json gives
     each original request, transform and date.
   - api.nasa.gov/synthetic_*.json (NeoWs feed, lookup, browse; InSight): SYNTHETIC
     fixtures built by scripts/make_synthetic_fixtures.py from DEMO_KEY responses saved

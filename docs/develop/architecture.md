@@ -40,7 +40,7 @@ src/nasa_mcp/
                        plus core.py (nasa_ping, nasa_list_services) and _common.py
   providers/
     base.py            Service descriptor, service ids, API_GATEWAY_HOST, DEMO_KEY
-    catalog.py         the 16 services: hosts (the HTTP allow-list), key hosts, docs,
+    catalog.py         the 17 services: hosts (the HTTP allow-list), key hosts, docs,
                        citation, caveats, politeness policy, ping URL
     deps.py            per-process dependencies handed to tools
   upstream/            client.py (allow-list, redirects, key placement, retries),

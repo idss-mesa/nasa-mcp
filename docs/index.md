@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: nasa-mcp
-description: "nasa-mcp is a Model Context Protocol (MCP 2026-07-28) server that gives AI agents read-only access to 16 NASA open data services through 37 tools, with citations."
+description: "nasa-mcp is a Model Context Protocol (MCP 2026-07-28) server that gives AI agents read-only access to 17 NASA open data services through 40 tools, with citations."
 ---
 
 <!--
@@ -20,7 +20,7 @@ how to credit it.
 
 Several api.nasa.gov gateway routes are broken, slow or retiring (November 2026), so nasa-mcp calls
 each service on the host that actually works. **Only NeoWs and InSight use the api.nasa.gov key**;
-the other 14 services need no key at all.
+the other 15 services need no key at all.
 
 | Service | Tools | Key |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ bundle: every page carries YAML frontmatter with `type`, provenance and lifecycl
 whole corpus is available to agents at [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt).
 
 * [Getting started](getting-started/index.md) - Install, connect an MCP client, configure, and set the api.nasa.gov key.
-* [Tools](tools/index.md) - The 37 `nasa_` tools, their conventions, resources and prompts.
+* [Tools](tools/index.md) - The 40 `nasa_` tools, their conventions, resources and prompts.
 * [Services](providers/index.md) - One page per NASA service: endpoint, key use, tools, quirks and citation.
 * [MCP protocol](mcp/index.md) - MCP 2026-07-28 conformance and the two transports.
 * [Deploy](deploy/index.md) - Hosted HTTP deployment and security.

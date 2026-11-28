@@ -6,6 +6,14 @@ All notable changes to nasa-mcp are recorded here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `mars` service (keyless): `nasa_mars_weather` (Curiosity REMS and Perseverance MEDA per-sol weather, newest
+  first, with the feed's lag), `nasa_mars_rover_positions` (MMGIS current waypoints) and `nasa_mars_map`, which
+  returns a GeoLibre project of Mars: a Mars basemap and ellipsoid, rover points with their latest weather in
+  popups, Curiosity's traverse and optionally a HiRISE or CTX orthoimage (USGS Astrogeology STAC COGs) under each
+  rover. 40 tools over 17 services.
+
 ## [0.1.0] - 2026-11-28
 
 ### Added

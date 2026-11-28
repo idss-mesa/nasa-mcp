@@ -13,6 +13,7 @@ JSON with units, and carries `source.citation`. Start with `nasa_list_services`.
 | DONKI | `nasa_donki_events`, `nasa_donki_notifications` | no | CCMC DONKI-API directly (the api.nasa.gov proxy is broken) |
 | EPIC | `nasa_epic_images`, `nasa_epic_available_dates` | no | epic.gsfc.nasa.gov; archive image URLs |
 | InSight | `nasa_insight_weather` | **yes** | frozen archive, sols 675-681 (October 2020) |
+| Mars rovers | `nasa_mars_weather`, `nasa_mars_rover_positions`, `nasa_mars_map` | no | Curiosity REMS / Perseverance MEDA weather, MMGIS positions, HiRISE/CTX COG URLs; the map returns a GeoLibre project |
 | TechTransfer | `nasa_techtransfer_search` | no | technology.nasa.gov API |
 | Trek | `nasa_trek_list_layers`, `nasa_trek_tile_url` | no | Moon, Mars, Vesta WMTS layers |
 | GIBS | `nasa_gibs_list_layers`, `nasa_gibs_snapshot_url` | no | Earth imagery layers; WMS snapshot URLs built offline |

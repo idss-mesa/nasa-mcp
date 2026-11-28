@@ -3,11 +3,11 @@
 An [MCP](https://modelcontextprotocol.io/) server (spec 2026-07-28, stateless core) that gives AI agents
 read-only access to the NASA open data services listed on [api.nasa.gov](https://api.nasa.gov/): the Astronomy
 Picture of the Day, near-Earth asteroids, space weather, Earth and planetary imagery, natural events, exoplanets,
-space biology, spacecraft positions and NASA technology. 37 tools over 16 services; every result carries units,
+space biology, spacecraft positions and NASA technology. 40 tools over 17 services; every result carries units,
 redacted source URLs and the citation for its service.
 
 Several api.nasa.gov gateway routes are broken, slow or retiring (November 2026), so nasa-mcp calls each service on
-the host that works. Only NeoWs and InSight use the api.nasa.gov key; the other 14 services need no key.
+the host that works. Only NeoWs and InSight use the api.nasa.gov key; the other 15 services need no key.
 
 | Service | Tools | Key | Host and notes |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ the host that works. Only NeoWs and InSight use the api.nasa.gov key; the other 
 | DONKI space weather | `nasa_donki_events`, `nasa_donki_notifications` | no | ccmc.gsfc.nasa.gov (the gateway route returns 404) |
 | EPIC Earth images | `nasa_epic_images`, `nasa_epic_available_dates` | no | epic.gsfc.nasa.gov; archive image URLs |
 | InSight Mars weather | `nasa_insight_weather` | **yes** | api.nasa.gov; **frozen archive**, sols 675-681 (October 2020) |
+| Mars rovers | `nasa_mars_weather`, `nasa_mars_rover_positions`, `nasa_mars_map` | no | mars.nasa.gov (Curiosity REMS, Perseverance MEDA, MMGIS positions) and stac.astrogeology.usgs.gov (HiRISE/CTX COGs); the map is a GeoLibre project |
 | TechTransfer | `nasa_techtransfer_search` | no | technology.nasa.gov (the gateway redirects to its docs) |
 | Solar System Treks | `nasa_trek_list_layers`, `nasa_trek_tile_url` | no | trek.nasa.gov; Moon, Mars, Vesta WMTS URLs |
 | GIBS Earth imagery | `nasa_gibs_list_layers`, `nasa_gibs_snapshot_url` | no | gibs.earthdata.nasa.gov; WMS snapshot URLs built offline |
@@ -55,7 +56,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh     # Linux / WSL (or: pip insta
 git clone https://github.com/idss-mesa/nasa-mcp.git ~/nasa-mcp && cd ~/nasa-mcp
 git checkout v0.1.0                                 # omit to track main
 uv sync --frozen --python 3.12 --managed-python
-uv run nasa-mcp --check                             # offline self-test: "ok": true, 37 tools
+uv run nasa-mcp --check                             # offline self-test: "ok": true, 40 tools
 ```
 
 **3. Get your own NASA API key** (free, about a minute; recommended):
@@ -73,7 +74,7 @@ chmod 600 ~/.config/nasa-mcp/env
 ```
 
 Only NeoWs and InSight use the key. Without one, the server falls back to `DEMO_KEY`: documented at
-30 requests/hour, observed at **10 per hour followed by a block of about 22 hours**. The other 14
+30 requests/hour, observed at **10 per hour followed by a block of about 22 hours**. The other 15
 services need no key. **Never commit the key or paste it into chats or issues**; if it leaks,
 generate a new one.
 
@@ -152,5 +153,6 @@ api.nasa.gov ones, has been verified live and has recorded test fixtures.
 Code: MIT (see `LICENSE`; `NOTICE` credits code adapted from idss-mesa/neon-mcp via weather-station-mcp). Docs:
 CC BY 4.0. Data returned by the server are **not** covered by the MIT licence: NASA material is generally not
 copyrighted, but credit NASA and do not imply endorsement; APOD images are often copyrighted by their authors; the
-Exoplanet Archive and GIBS ask for acknowledgements; TLE data come from a third-party service mirroring CelesTrak.
-Every result's `source.citation` gives the credit line.
+Exoplanet Archive and GIBS ask for acknowledgements; TLE data come from a third-party service mirroring CelesTrak;
+the REMS Mars weather file is "intended for outreach purposes only" (Centro de Astrobiologia); the HiRISE and CTX
+products found through USGS Astrogeology are CC0-1.0. Every result's `source.citation` gives the credit line.

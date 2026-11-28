@@ -7,6 +7,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 2026-11-28
 
+* **Creation**: [Mars rovers](providers/mars.md): Curiosity REMS and Perseverance MEDA weather, MMGIS rover positions, HiRISE/CTX orthoimages from the USGS Astrogeology STAC, and `nasa_mars_map`, which returns a GeoLibre web-map project of Mars. Counts updated to 40 tools over 17 services across the docs.
 * **Update**: [Install](getting-started/install.md) rewritten as a reproducible new-machine walkthrough (uv, pinned release tag, `uv sync --frozen` with a uv-managed Python, offline and live checks, updating). [The api.nasa.gov key](getting-started/api-key.md) now explains how to get your own key, store it per machine (private file or macOS Keychain) and troubleshoot it. [Clients](getting-started/clients.md) adds a launcher that reads the key file at start-up so client configs hold no secret.
 
 ## 2026-11-27

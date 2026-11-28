@@ -81,7 +81,7 @@ def test_stdout_is_protocol_only() -> None:
     assert all(m.get("jsonrpc") == "2.0" for m in out)
     by_id = {m.get("id"): m for m in out}
     assert by_id[1]["result"]["serverInfo"]["name"] == "nasa-mcp"
-    assert len(by_id[2]["result"]["tools"]) == 37
+    assert len(by_id[2]["result"]["tools"]) == 40
     tle = by_id[3]["result"]["structuredContent"]["tle"]
     assert tle["satelliteId"] == 25544 and tle["line1"].startswith("1 25544")
     assert "tool.call" in stderr  # logs go to stderr
@@ -96,4 +96,4 @@ def test_console_script_check_offline() -> None:
     )
     assert proc.returncode == 0, proc.stderr
     report = json.loads(proc.stdout)
-    assert report["ok"] is True and len(report["tools"]) == 37
+    assert report["ok"] is True and len(report["tools"]) == 40

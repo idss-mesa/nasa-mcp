@@ -1,0 +1,2243 @@
+{
+ "status": 200,
+ "json": {
+  "type": "FeatureCollection",
+  "numberMatched": 35,
+  "numberReturned": 20,
+  "features": [
+   {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "ESP_087149_1750_RED",
+    "properties": {
+     "start_datetime": "2025-02-28T00:02:41.664000Z",
+     "end_datetime": "2025-02-28T00:02:44.910000Z",
+     "title": "MRO HiRISE RDR (Uncontrolled); ESP_087149_1750_RED",
+     "description": "This product is derived from HiRISE team generated Reduced Data Record (RDR) images that are archived with the Planetary Data System (PDS). Due to uncertainty in the sensor position and pointing, the uncertainty in the ground location of this uncontrolled observation is around 100 meters.",
+     "missions": [
+      "Mars Reconnaissance Orbiter (MRO)"
+     ],
+     "instruments": [
+      "High Resolution Imaging Science Experiment"
+     ],
+     "gsd": 0.25,
+     "license": "CC0-1.0",
+     "proj:epsg": null,
+     "proj:wkt2": "PROJCS[\"Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0\",GEOGCS[\"Mars (2015) - Sphere / Ocentric\",DATUM[\"Mars (2015) - Sphere\",SPHEROID[\"Mars (2015) - Sphere\",3396190,0]],PRIMEM[\"Reference Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",0],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+     "proj:projjson": {
+      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+      "type": "ProjectedCRS",
+      "name": "Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0",
+      "base_crs": {
+       "name": "Mars (2015) - Sphere / Ocentric",
+       "datum": {
+        "type": "GeodeticReferenceFrame",
+        "name": "Mars (2015) - Sphere",
+        "ellipsoid": {
+         "name": "Mars (2015) - Sphere",
+         "radius": 3396190
+        },
+        "prime_meridian": {
+         "name": "Reference Meridian",
+         "longitude": 0
+        }
+       },
+       "coordinate_system": {
+        "subtype": "ellipsoidal",
+        "axis": [
+         {
+          "name": "Latitude",
+          "abbreviation": "lat",
+          "direction": "north",
+          "unit": "degree"
+         },
+         {
+          "name": "Longitude",
+          "abbreviation": "lon",
+          "direction": "east",
+          "unit": "degree"
+         }
+        ]
+       }
+      },
+      "conversion": {
+       "name": "Equidistant Cylindrical",
+       "method": {
+        "name": "Equidistant Cylindrical",
+        "id": {
+         "authority": "EPSG",
+         "code": 1028
+        }
+       },
+       "parameters": [
+        {
+         "name": "Latitude of 1st standard parallel",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8823
+         }
+        },
+        {
+         "name": "Latitude of natural origin",
+         "value": 0,
+         "unit": {
+          "type": "Unit",
+          "name": "",
+          "conversion_factor": 1
+         },
+         "id": {
+          "authority": "EPSG",
+          "code": 8801
+         }
+        },
+        {
+         "name": "Longitude of natural origin",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8802
+         }
+        },
+        {
+         "name": "False easting",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8806
+         }
+        },
+        {
+         "name": "False northing",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8807
+         }
+        }
+       ]
+      },
+      "coordinate_system": {
+       "subtype": "Cartesian",
+       "axis": [
+        {
+         "name": "Easting",
+         "abbreviation": "",
+         "direction": "east",
+         "unit": "metre"
+        },
+        {
+         "name": "Northing",
+         "abbreviation": "",
+         "direction": "north",
+         "unit": "metre"
+        }
+       ]
+      }
+     },
+     "proj:bbox": [
+      137.3715412211679,
+      -4.93009685768701,
+      137.47431694596355,
+      -4.749442203215097
+     ],
+     "proj:centroid": {
+      "lat": -4.839807102082107,
+      "lon": 137.42299665125506
+     },
+     "proj:shape": [
+      42835,
+      24370
+     ],
+     "proj:transform": [
+      8142656.30419512,
+      0.25,
+      0,
+      -281521.5,
+      0,
+      -0.25
+     ],
+     "cube:dimensions": {
+      "x": {
+       "type": "spatial",
+       "axis": "x",
+       "extent": [
+        137.3715412211679,
+        137.47431694596355
+       ]
+      },
+      "y": {
+       "type": "spatial",
+       "axis": "y",
+       "extent": [
+        -4.93009685768701,
+        -4.749442203215097
+       ]
+      }
+     },
+     "view:off_nadir": 1.950023,
+     "view:azimuth": 270,
+     "view:sun_azimuth": 209.016707,
+     "view:sun_elevation": 15.08966,
+     "ssys:targets": [
+      "Mars"
+     ],
+     "datetime": "2025-02-28T00:02:41.664000Z",
+     "created": "2025-07-15T23:59:41.252Z",
+     "updated": "2025-08-15T22:54:03.437Z"
+    },
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         137.4441438691748,
+         -4.750610492601522
+        ],
+        [
+         137.44408482205782,
+         -4.750572533740592
+        ],
+        [
+         137.435143401483,
+         -4.751719734870943
+        ],
+        [
+         137.43510544262207,
+         -4.751690211312442
+        ],
+        [
+         137.42609232197663,
+         -4.752833194791579
+        ],
+        [
+         137.42606701606934,
+         -4.752812106535506
+        ],
+        [
+         137.41680505400223,
+         -4.753959307665858
+        ],
+        [
+         137.41876204416576,
+         -4.769708017300909
+        ],
+        [
+         137.4208329109121,
+         -4.785823662591623
+        ],
+        [
+         137.42282364228535,
+         -4.801635636994892
+        ],
+        [
+         137.42349003117727,
+         -4.80728728962236
+        ],
+        [
+         137.42551872141144,
+         -4.823301711283926
+        ],
+        [
+         137.42623993976915,
+         -4.829223293589124
+        ],
+        [
+         137.42952549006523,
+         -4.855334772258272
+        ],
+        [
+         137.43031419084235,
+         -4.861387101751121
+        ],
+        [
+         137.43357443523118,
+         -4.887528103978771
+        ],
+        [
+         137.43428300063525,
+         -4.892833909206648
+        ],
+        [
+         137.43820963391596,
+         -4.924137316520881
+        ],
+        [
+         137.44739989591244,
+         -4.923019638949031
+        ],
+        [
+         137.45603342794857,
+         -4.921923049633253
+        ],
+        [
+         137.4562147869508,
+         -4.921906179028395
+        ],
+        [
+         137.456219004602,
+         -4.921939920238111
+        ],
+        [
+         137.45629070467263,
+         -4.921935702586897
+        ],
+        [
+         137.46479348952116,
+         -4.920843330922334
+        ],
+        [
+         137.4651393369207,
+         -4.920801154410189
+        ],
+        [
+         137.46519838403773,
+         -4.920830677968691
+        ],
+        [
+         137.47431694596355,
+         -4.919641300326193
+        ],
+        [
+         137.47077411894332,
+         -4.891062495696546
+        ],
+        [
+         137.4700022887711,
+         -4.885208395810779
+        ],
+        [
+         137.4667546973359,
+         -4.858923993441836
+        ],
+        [
+         137.46601660837334,
+         -4.853234381953437
+        ],
+        [
+         137.46276479928693,
+         -4.827165079796434
+        ],
+        [
+         137.46208153979018,
+         -4.821488121261678
+        ],
+        [
+         137.46005706720723,
+         -4.805393564227036
+        ],
+        [
+         137.45942020187383,
+         -4.799923270601793
+        ],
+        [
+         137.45741681754694,
+         -4.783891978335369
+        ],
+        [
+         137.4551814624032,
+         -4.766376072841431
+        ],
+        [
+         137.45311903095933,
+         -4.749691044636755
+        ],
+        [
+         137.45308528974962,
+         -4.749442203215097
+        ],
+        [
+         137.4441438691748,
+         -4.750610492601522
+        ]
+       ],
+       [
+        [
+         137.4476782608926,
+         -4.843702490208602
+        ],
+        [
+         137.44766560793894,
+         -4.843753102023176
+        ],
+        [
+         137.44761499612437,
+         -4.843778407930464
+        ],
+        [
+         137.4476782608926,
+         -4.843702490208602
+        ]
+       ],
+       [
+        [
+         137.44562848240233,
+         -4.845263021157978
+        ],
+        [
+         137.44567487656568,
+         -4.845288327065265
+        ],
+        [
+         137.44566644126326,
+         -4.845309415321338
+        ],
+        [
+         137.44559895884382,
+         -4.845284109414051
+        ],
+        [
+         137.44562848240233,
+         -4.845263021157978
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         137.40799859826632,
+         -4.755637932849241
+        ],
+        [
+         137.39873241854798,
+         -4.756751392769876
+        ],
+        [
+         137.39870289498947,
+         -4.756776698677164
+        ],
+        [
+         137.38057543006943,
+         -4.758889741935642
+        ],
+        [
+         137.3805585594646,
+         -4.758931918447788
+        ],
+        [
+         137.3715412211679,
+         -4.759944154739275
+        ],
+        [
+         137.37373439979945,
+         -4.7774853661405
+        ],
+        [
+         137.3758263548019,
+         -4.793681146804291
+        ],
+        [
+         137.37781708617513,
+         -4.809396115229625
+        ],
+        [
+         137.37849612802066,
+         -4.815111032625311
+        ],
+        [
+         137.3805121653012,
+         -4.830906136423722
+        ],
+        [
+         137.38122494835645,
+         -4.836713842146128
+        ],
+        [
+         137.38457798107203,
+         -4.86313742700515
+        ],
+        [
+         137.3853287229882,
+         -4.868835473795979
+        ],
+        [
+         137.3886353615404,
+         -4.895119876164923
+        ],
+        [
+         137.38937766815414,
+         -4.900644999255955
+        ],
+        [
+         137.39309763652537,
+         -4.93009685768701
+        ],
+        [
+         137.40227524556818,
+         -4.929067750790665
+        ],
+        [
+         137.40238068684855,
+         -4.929021356627305
+        ],
+        [
+         137.41130523681846,
+         -4.927996467382175
+        ],
+        [
+         137.4294537899946,
+         -4.925815941704263
+        ],
+        [
+         137.4254259330847,
+         -4.893787098381131
+        ],
+        [
+         137.42467097351732,
+         -4.888122792800019
+        ],
+        [
+         137.4220265062058,
+         -4.866920660144583
+        ],
+        [
+         137.42066420486353,
+         -4.856325920293687
+        ],
+        [
+         137.41464139892918,
+         -4.808472449613643
+        ],
+        [
+         137.41393283352514,
+         -4.802491820191441
+        ],
+        [
+         137.41195053745432,
+         -4.786768416463677
+        ],
+        [
+         137.40987123540555,
+         -4.770602159358389
+        ],
+        [
+         137.40799859826632,
+         -4.755637932849241
+        ]
+       ],
+       [
+        [
+         137.4015877684202,
+         -4.757641317176142
+        ],
+        [
+         137.40160042137384,
+         -4.757704581944359
+        ],
+        [
+         137.40157511546658,
+         -4.757759411410149
+        ],
+        [
+         137.4015540272105,
+         -4.757734105502861
+        ],
+        [
+         137.4015877684202,
+         -4.757641317176142
+        ]
+       ],
+       [
+        [
+         137.39080323426467,
+         -4.769729105556982
+        ],
+        [
+         137.3908201048695,
+         -4.76974597616184
+        ],
+        [
+         137.3907863636598,
+         -4.769762846766698
+        ],
+        [
+         137.39080323426467,
+         -4.769729105556982
+        ]
+       ],
+       [
+        [
+         137.41081177162638,
+         -4.862247502598885
+        ],
+        [
+         137.41082864223122,
+         -4.862268590854958
+        ],
+        [
+         137.4107864657191,
+         -4.862298114413459
+        ],
+        [
+         137.41081177162638,
+         -4.862247502598885
+        ]
+       ],
+       [
+        [
+         137.4019336158198,
+         -4.86739303708061
+        ],
+        [
+         137.40195470407588,
+         -4.867401472383039
+        ],
+        [
+         137.40192518051737,
+         -4.86743099594154
+        ],
+        [
+         137.4019336158198,
+         -4.86739303708061
+        ]
+       ],
+       [
+        [
+         137.4045738654801,
+         -4.88288025234036
+        ],
+        [
+         137.4046076066898,
+         -4.882897122945218
+        ],
+        [
+         137.40455699487524,
+         -4.882926646503719
+        ],
+        [
+         137.4045738654801,
+         -4.88288025234036
+        ]
+       ],
+       [
+        [
+         137.40702432083575,
+         -4.884238336031438
+        ],
+        [
+         137.40702853848694,
+         -4.884276294892369
+        ],
+        [
+         137.40704962674303,
+         -4.884242553682653
+        ],
+        [
+         137.40705384439426,
+         -4.884293165497227
+        ],
+        [
+         137.40702432083575,
+         -4.884284730194798
+        ],
+        [
+         137.40697792667237,
+         -4.884343777311801
+        ],
+        [
+         137.40702432083575,
+         -4.884238336031438
+        ]
+       ],
+       [
+        [
+         137.40464556555074,
+         -4.885216831113209
+        ],
+        [
+         137.40467508910925,
+         -4.885229484066852
+        ],
+        [
+         137.40463713024832,
+         -4.885242137020496
+        ],
+        [
+         137.40464556555074,
+         -4.885216831113209
+        ]
+       ]
+      ]
+     ]
+    },
+    "links": [
+     {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations/items/ESP_087149_1750_RED"
+     },
+     {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod"
+     }
+    ],
+    "assets": {
+     "thumbnail": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_087149_1750_RED/ESP_087149_1750_RED.jpg",
+      "type": "image/jpeg",
+      "title": "ESP_087149_1750_RED Thumbnail",
+      "roles": [
+       "thumbnail"
+      ]
+     },
+     "image": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_087149_1750_RED/ESP_087149_1750_RED.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "ESP_087149_1750_RED",
+      "raster:bands": [
+       {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 0.25,
+        "statistics": {
+         "minimum": 3,
+         "maximum": 1021,
+         "mean": 473.74266235494,
+         "stddev": 135.75028166659,
+         "valid_percent": 67.57
+        },
+        "unit": "DN",
+        "scale": 0.000130775364700969,
+        "offset": 0.051577331562451
+       }
+      ],
+      "roles": [
+       "data"
+      ]
+     },
+     "provenance": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_087149_1750_RED/provenance.txt",
+      "type": "text/plain",
+      "title": "Provenance",
+      "roles": [
+       "metadata"
+      ]
+     },
+     "pds_label": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_087149_1750_RED/ESP_087149_1750_RED.LBL",
+      "type": "text/plain",
+      "title": "PDS 3 Label",
+      "key": "pds_label",
+      "roles": [
+       "metadata"
+      ]
+     }
+    },
+    "bbox": [
+     137.3715412211679,
+     -4.93009685768701,
+     137.47431694596355,
+     -4.749442203215097
+    ],
+    "stac_extensions": [
+     "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/datacube/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/ssys/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+    ],
+    "collection": "mro_hirise_uncontrolled_observations"
+   },
+   {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "ESP_085725_1750_RED",
+    "properties": {
+     "start_datetime": "2024-11-09T00:47:03.418000Z",
+     "end_datetime": "2024-11-09T00:47:07.667000Z",
+     "title": "MRO HiRISE RDR (Uncontrolled); ESP_085725_1750_RED",
+     "description": "This product is derived from HiRISE team generated Reduced Data Record (RDR) images that are archived with the Planetary Data System (PDS). Due to uncertainty in the sensor position and pointing, the uncertainty in the ground location of this uncontrolled observation is around 100 meters.",
+     "missions": [
+      "Mars Reconnaissance Orbiter (MRO)"
+     ],
+     "instruments": [
+      "High Resolution Imaging Science Experiment"
+     ],
+     "gsd": 0.5,
+     "license": "CC0-1.0",
+     "proj:epsg": null,
+     "proj:wkt2": "PROJCS[\"Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0\",GEOGCS[\"Mars (2015) - Sphere / Ocentric\",DATUM[\"Mars (2015) - Sphere\",SPHEROID[\"Mars (2015) - Sphere\",3396190,0]],PRIMEM[\"Reference Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",0],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+     "proj:projjson": {
+      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+      "type": "ProjectedCRS",
+      "name": "Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0",
+      "base_crs": {
+       "name": "Mars (2015) - Sphere / Ocentric",
+       "datum": {
+        "type": "GeodeticReferenceFrame",
+        "name": "Mars (2015) - Sphere",
+        "ellipsoid": {
+         "name": "Mars (2015) - Sphere",
+         "radius": 3396190
+        },
+        "prime_meridian": {
+         "name": "Reference Meridian",
+         "longitude": 0
+        }
+       },
+       "coordinate_system": {
+        "subtype": "ellipsoidal",
+        "axis": [
+         {
+          "name": "Latitude",
+          "abbreviation": "lat",
+          "direction": "north",
+          "unit": "degree"
+         },
+         {
+          "name": "Longitude",
+          "abbreviation": "lon",
+          "direction": "east",
+          "unit": "degree"
+         }
+        ]
+       }
+      },
+      "conversion": {
+       "name": "Equidistant Cylindrical",
+       "method": {
+        "name": "Equidistant Cylindrical",
+        "id": {
+         "authority": "EPSG",
+         "code": 1028
+        }
+       },
+       "parameters": [
+        {
+         "name": "Latitude of 1st standard parallel",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8823
+         }
+        },
+        {
+         "name": "Latitude of natural origin",
+         "value": 0,
+         "unit": {
+          "type": "Unit",
+          "name": "",
+          "conversion_factor": 1
+         },
+         "id": {
+          "authority": "EPSG",
+          "code": 8801
+         }
+        },
+        {
+         "name": "Longitude of natural origin",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8802
+         }
+        },
+        {
+         "name": "False easting",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8806
+         }
+        },
+        {
+         "name": "False northing",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8807
+         }
+        }
+       ]
+      },
+      "coordinate_system": {
+       "subtype": "Cartesian",
+       "axis": [
+        {
+         "name": "Easting",
+         "abbreviation": "",
+         "direction": "east",
+         "unit": "metre"
+        },
+        {
+         "name": "Northing",
+         "abbreviation": "",
+         "direction": "north",
+         "unit": "metre"
+        }
+       ]
+      }
+     },
+     "proj:bbox": [
+      137.3671211226951,
+      -4.954407399287554,
+      137.47862738550478,
+      -4.720369933393351
+     ],
+     "proj:centroid": {
+      "lat": -4.837415203271767,
+      "lon": 137.42264778332063
+     },
+     "proj:shape": [
+      27746,
+      13219
+     ],
+     "proj:transform": [
+      8142394.55419512,
+      0.5,
+      0,
+      -279798,
+      0,
+      -0.5
+     ],
+     "cube:dimensions": {
+      "x": {
+       "type": "spatial",
+       "axis": "x",
+       "extent": [
+        137.3671211226951,
+        137.47862738550478
+       ]
+      },
+      "y": {
+       "type": "spatial",
+       "axis": "y",
+       "extent": [
+        -4.954407399287554,
+        -4.720369933393351
+       ]
+      }
+     },
+     "view:off_nadir": 4.548587,
+     "view:azimuth": 270,
+     "view:sun_azimuth": 185.192967,
+     "view:sun_elevation": 14.46507,
+     "ssys:targets": [
+      "Mars"
+     ],
+     "datetime": "2024-11-09T00:47:03.418000Z",
+     "created": "2025-07-15T22:25:44.899Z",
+     "updated": "2025-08-15T21:32:36.510Z"
+    },
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         137.44933158016866,
+         -4.720369933393351
+        ],
+        [
+         137.43623155549636,
+         -4.722056993879162
+        ],
+        [
+         137.44028050066228,
+         -4.753385707100683
+        ],
+        [
+         137.44869893248648,
+         -4.816515510479749
+        ],
+        [
+         137.44941593319297,
+         -4.823010693350123
+        ],
+        [
+         137.4538950787828,
+         -4.855933678730735
+        ],
+        [
+         137.4561051280192,
+         -4.873394754758884
+        ],
+        [
+         137.45619791634593,
+         -4.873470672480746
+        ],
+        [
+         137.45613886922894,
+         -4.873647813831757
+        ],
+        [
+         137.4570077053791,
+         -4.879670619766103
+        ],
+        [
+         137.45956360201512,
+         -4.900016569224991
+        ],
+        [
+         137.45969856685397,
+         -4.900244322390575
+        ],
+        [
+         137.45962264913214,
+         -4.900438334346443
+        ],
+        [
+         137.45992632001955,
+         -4.902825524933867
+        ],
+        [
+         137.46044087346775,
+         -4.906545493305081
+        ],
+        [
+         137.46053366179447,
+         -4.906604540422085
+        ],
+        [
+         137.4604577440726,
+         -4.906655152236659
+        ],
+        [
+         137.46065175602845,
+         -4.907481811874707
+        ],
+        [
+         137.46070236784303,
+         -4.908460306956477
+        ],
+        [
+         137.46082889737949,
+         -4.908595271795342
+        ],
+        [
+         137.46072767375034,
+         -4.908662754214775
+        ],
+        [
+         137.46095542691592,
+         -4.90978464943784
+        ],
+        [
+         137.4610903917548,
+         -4.911471709923651
+        ],
+        [
+         137.4612084859888,
+         -4.911539192343083
+        ],
+        [
+         137.4611241329645,
+         -4.911733204298952
+        ],
+        [
+         137.4613350155252,
+         -4.91272856998558
+        ],
+        [
+         137.4618242630661,
+         -4.917224586180268
+        ],
+        [
+         137.46191705139282,
+         -4.917266762692413
+        ],
+        [
+         137.4618495689734,
+         -4.917427033438566
+        ],
+        [
+         137.46195079260255,
+         -4.917502951160427
+        ],
+        [
+         137.46186643957824,
+         -4.917561998277431
+        ],
+        [
+         137.4621110633487,
+         -4.919485247231255
+        ],
+        [
+         137.46224602818756,
+         -4.919645517977408
+        ],
+        [
+         137.46213636925597,
+         -4.919687694489553
+        ],
+        [
+         137.46223759288512,
+         -4.919831094630847
+        ],
+        [
+         137.46221228697786,
+         -4.920278165659587
+        ],
+        [
+         137.46227976939727,
+         -4.92079271910776
+        ],
+        [
+         137.46235568711916,
+         -4.920758977898043
+        ],
+        [
+         137.4623388165143,
+         -4.921265096043786
+        ],
+        [
+         137.46244847544585,
+         -4.921484413906942
+        ],
+        [
+         137.462372557724,
+         -4.921526590419087
+        ],
+        [
+         137.46253282847016,
+         -4.922133932193979
+        ],
+        [
+         137.46246534605072,
+         -4.922252026427986
+        ],
+        [
+         137.4655948432519,
+         -4.946149238209506
+        ],
+        [
+         137.47862738550478,
+         -4.944479048328553
+        ],
+        [
+         137.46714693889885,
+         -4.855722796170009
+        ],
+        [
+         137.44933158016866,
+         -4.720369933393351
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         137.4356326490239,
+         -4.722099170391307
+        ],
+        [
+         137.41785103150343,
+         -4.724334525535007
+        ],
+        [
+         137.42189154136693,
+         -4.755663238756528
+        ],
+        [
+         137.43041963212272,
+         -4.819855890241656
+        ],
+        [
+         137.43106915040977,
+         -4.825591895893415
+        ],
+        [
+         137.43340572918262,
+         -4.842926442385128
+        ],
+        [
+         137.43350695281177,
+         -4.843061407223994
+        ],
+        [
+         137.43343947039233,
+         -4.843171066155572
+        ],
+        [
+         137.43541333116073,
+         -4.857367680143676
+        ],
+        [
+         137.4364846145692,
+         -4.866098218157751
+        ],
+        [
+         137.4365942735008,
+         -4.866089782855321
+        ],
+        [
+         137.4365099204765,
+         -4.866292230113618
+        ],
+        [
+         137.43690637969067,
+         -4.869328938988079
+        ],
+        [
+         137.4370076033198,
+         -4.869430162617228
+        ],
+        [
+         137.4369401209004,
+         -4.869590433363379
+        ],
+        [
+         137.43805358082102,
+         -4.87746057052969
+        ],
+        [
+         137.44048294792057,
+         -4.896676189463084
+        ],
+        [
+         137.44057573624733,
+         -4.896752107184945
+        ],
+        [
+         137.4405082538279,
+         -4.896870201418952
+        ],
+        [
+         137.4415289254218,
+         -4.904706597375546
+        ],
+        [
+         137.44163014905095,
+         -4.90484999751684
+        ],
+        [
+         137.44157953723638,
+         -4.905094621287284
+        ],
+        [
+         137.44230497324529,
+         -4.909759343530553
+        ],
+        [
+         137.44241463217685,
+         -4.911151168431346
+        ],
+        [
+         137.44250742050357,
+         -4.911235521455636
+        ],
+        [
+         137.4426002088303,
+         -4.912585169844286
+        ],
+        [
+         137.4427183030643,
+         -4.912686393473435
+        ],
+        [
+         137.44262551473759,
+         -4.912787617102584
+        ],
+        [
+         137.4428363972983,
+         -4.913774547486784
+        ],
+        [
+         137.44281952669346,
+         -4.914246924422811
+        ],
+        [
+         137.44292918562502,
+         -4.914280665632527
+        ],
+        [
+         137.44282796199587,
+         -4.914289100934956
+        ],
+        [
+         137.44291231502015,
+         -4.915006101641426
+        ],
+        [
+         137.4430388445566,
+         -4.915073584060858
+        ],
+        [
+         137.44293762092747,
+         -4.915200113597295
+        ],
+        [
+         137.44726493107356,
+         -4.948401463958064
+        ],
+        [
+         137.46500437208186,
+         -4.94620828532651
+        ],
+        [
+         137.4532286898909,
+         -4.85553721951657
+        ],
+        [
+         137.4356326490239,
+         -4.722099170391307
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         137.417429266382,
+         -4.724334525535007
+        ],
+        [
+         137.41280672065085,
+         -4.724933432007471
+        ],
+        [
+         137.42599109834748,
+         -4.825946178595435
+        ],
+        [
+         137.4303015378887,
+         -4.857924410103993
+        ],
+        [
+         137.44226279673313,
+         -4.949017241035386
+        ],
+        [
+         137.4468937777667,
+         -4.948409899260493
+        ],
+        [
+         137.4420519141724,
+         -4.910864368148759
+        ],
+        [
+         137.4336672235579,
+         -4.847220011321519
+        ],
+        [
+         137.43066425589316,
+         -4.825338836820543
+        ],
+        [
+         137.43002317290856,
+         -4.819628137076071
+        ],
+        [
+         137.417429266382,
+         -4.724334525535007
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         137.40383999416878,
+         -4.725979409508674
+        ],
+        [
+         137.3671211226951,
+         -4.73031515495721
+        ],
+        [
+         137.38058386537185,
+         -4.833757268644743
+        ],
+        [
+         137.38493648142526,
+         -4.865895770899453
+        ],
+        [
+         137.39657719877735,
+         -4.954407399287554
+        ],
+        [
+         137.4332791996462,
+         -4.950088524443876
+        ],
+        [
+         137.40383999416878,
+         -4.725979409508674
+        ]
+       ]
+      ]
+     ]
+    },
+    "links": [
+     {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations/items/ESP_085725_1750_RED"
+     },
+     {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod"
+     }
+    ],
+    "assets": {
+     "thumbnail": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085725_1750_RED/ESP_085725_1750_RED.jpg",
+      "type": "image/jpeg",
+      "title": "ESP_085725_1750_RED Thumbnail",
+      "roles": [
+       "thumbnail"
+      ]
+     },
+     "image": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085725_1750_RED/ESP_085725_1750_RED.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "ESP_085725_1750_RED",
+      "raster:bands": [
+       {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 0.5,
+        "statistics": {
+         "minimum": 3,
+         "maximum": 1021,
+         "mean": 493.45576250315,
+         "stddev": 141.95268858159,
+         "valid_percent": 63.16
+        },
+        "unit": "DN",
+        "scale": 0.000101134577603143,
+        "offset": 0.10118659626719
+       }
+      ],
+      "roles": [
+       "data"
+      ]
+     },
+     "provenance": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085725_1750_RED/provenance.txt",
+      "type": "text/plain",
+      "title": "Provenance",
+      "roles": [
+       "metadata"
+      ]
+     },
+     "pds_label": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085725_1750_RED/ESP_085725_1750_RED.LBL",
+      "type": "text/plain",
+      "title": "PDS 3 Label",
+      "key": "pds_label",
+      "roles": [
+       "metadata"
+      ]
+     }
+    },
+    "bbox": [
+     137.3671211226951,
+     -4.954407399287554,
+     137.47862738550478,
+     -4.720369933393351
+    ],
+    "stac_extensions": [
+     "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/datacube/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/ssys/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+    ],
+    "collection": "mro_hirise_uncontrolled_observations"
+   },
+   {
+    "type": "Feature",
+    "stac_version": "1.0.0",
+    "id": "ESP_085237_1750_RED",
+    "properties": {
+     "start_datetime": "2024-10-02T00:24:08.095000Z",
+     "end_datetime": "2024-10-02T00:24:08.987000Z",
+     "title": "MRO HiRISE RDR (Uncontrolled); ESP_085237_1750_RED",
+     "description": "This product is derived from HiRISE team generated Reduced Data Record (RDR) images that are archived with the Planetary Data System (PDS). Due to uncertainty in the sensor position and pointing, the uncertainty in the ground location of this uncontrolled observation is around 100 meters.",
+     "missions": [
+      "Mars Reconnaissance Orbiter (MRO)"
+     ],
+     "instruments": [
+      "High Resolution Imaging Science Experiment"
+     ],
+     "gsd": 0.5000000000000754,
+     "license": "CC0-1.0",
+     "proj:epsg": null,
+     "proj:wkt2": "PROJCS[\"Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0\",GEOGCS[\"Mars (2015) - Sphere / Ocentric\",DATUM[\"Mars (2015) - Sphere\",SPHEROID[\"Mars (2015) - Sphere\",3396190,0]],PRIMEM[\"Reference Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",0],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+     "proj:projjson": {
+      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+      "type": "ProjectedCRS",
+      "name": "Mars (2015) - Sphere / Ocentric / Equirectangular, clon = 0",
+      "base_crs": {
+       "name": "Mars (2015) - Sphere / Ocentric",
+       "datum": {
+        "type": "GeodeticReferenceFrame",
+        "name": "Mars (2015) - Sphere",
+        "ellipsoid": {
+         "name": "Mars (2015) - Sphere",
+         "radius": 3396190
+        },
+        "prime_meridian": {
+         "name": "Reference Meridian",
+         "longitude": 0
+        }
+       },
+       "coordinate_system": {
+        "subtype": "ellipsoidal",
+        "axis": [
+         {
+          "name": "Latitude",
+          "abbreviation": "lat",
+          "direction": "north",
+          "unit": "degree"
+         },
+         {
+          "name": "Longitude",
+          "abbreviation": "lon",
+          "direction": "east",
+          "unit": "degree"
+         }
+        ]
+       }
+      },
+      "conversion": {
+       "name": "Equidistant Cylindrical",
+       "method": {
+        "name": "Equidistant Cylindrical",
+        "id": {
+         "authority": "EPSG",
+         "code": 1028
+        }
+       },
+       "parameters": [
+        {
+         "name": "Latitude of 1st standard parallel",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8823
+         }
+        },
+        {
+         "name": "Latitude of natural origin",
+         "value": 0,
+         "unit": {
+          "type": "Unit",
+          "name": "",
+          "conversion_factor": 1
+         },
+         "id": {
+          "authority": "EPSG",
+          "code": 8801
+         }
+        },
+        {
+         "name": "Longitude of natural origin",
+         "value": 0,
+         "unit": "degree",
+         "id": {
+          "authority": "EPSG",
+          "code": 8802
+         }
+        },
+        {
+         "name": "False easting",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8806
+         }
+        },
+        {
+         "name": "False northing",
+         "value": 0,
+         "unit": "metre",
+         "id": {
+          "authority": "EPSG",
+          "code": 8807
+         }
+        }
+       ]
+      },
+      "coordinate_system": {
+       "subtype": "Cartesian",
+       "axis": [
+        {
+         "name": "Easting",
+         "abbreviation": "",
+         "direction": "east",
+         "unit": "metre"
+        },
+        {
+         "name": "Northing",
+         "abbreviation": "",
+         "direction": "north",
+         "unit": "metre"
+        }
+       ]
+      }
+     },
+     "proj:bbox": [
+      137.3886395791916,
+      -4.866199441786907,
+      137.44835308508692,
+      -4.814659743945357
+     ],
+     "proj:centroid": {
+      "lat": -4.8405723747566824,
+      "lon": 137.41764360214432
+     },
+     "proj:shape": [
+      6110,
+      7081
+     ],
+     "proj:transform": [
+      8143669.554195119,
+      0.5000000000000754,
+      0,
+      -285387.5,
+      0,
+      -0.5000000000000754
+     ],
+     "cube:dimensions": {
+      "x": {
+       "type": "spatial",
+       "axis": "x",
+       "extent": [
+        137.3886395791916,
+        137.44835308508692
+       ]
+      },
+      "y": {
+       "type": "spatial",
+       "axis": "y",
+       "extent": [
+        -4.866199441786907,
+        -4.814659743945357
+       ]
+      }
+     },
+     "view:off_nadir": 0.674276,
+     "view:azimuth": 270,
+     "view:sun_azimuth": 171.414297,
+     "view:sun_elevation": 14.36516,
+     "ssys:targets": [
+      "Mars"
+     ],
+     "datetime": "2024-10-02T00:24:08.095000Z",
+     "created": "2025-07-15T21:52:28.827Z",
+     "updated": "2025-08-15T21:03:45.803Z"
+    },
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         137.43405524746962,
+         -4.81579850977328
+        ],
+        [
+         137.43402994156236,
+         -4.81579850977328
+        ],
+        [
+         137.43402150625994,
+         -4.815781639168421
+        ],
+        [
+         137.42479328540253,
+         -4.816928840298773
+        ],
+        [
+         137.42663218133205,
+         -4.832416055558526
+        ],
+        [
+         137.42793965320857,
+         -4.843238548575007
+        ],
+        [
+         137.42863134800774,
+         -4.849210742694781
+        ],
+        [
+         137.4301581377474,
+         -4.861897437548087
+        ],
+        [
+         137.43913329953193,
+         -4.860783977627451
+        ],
+        [
+         137.43919234664892,
+         -4.86079241292988
+        ],
+        [
+         137.44835308508692,
+         -4.85962834119467
+        ],
+        [
+         137.44332564483918,
+         -4.817173464069215
+        ],
+        [
+         137.4430304092542,
+         -4.814718791062361
+        ],
+        [
+         137.44302197395174,
+         -4.814659743945357
+        ],
+        [
+         137.43405524746962,
+         -4.81579850977328
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         137.40675017350677,
+         -4.819096713023042
+        ],
+        [
+         137.4066995616922,
+         -4.819105148325471
+        ],
+        [
+         137.4066995616922,
+         -4.819122018930329
+        ],
+        [
+         137.3977918823271,
+         -4.820159561129103
+        ],
+        [
+         137.39767378809313,
+         -4.820176431733961
+        ],
+        [
+         137.39767378809313,
+         -4.820193302338819
+        ],
+        [
+         137.39763161158098,
+         -4.820201737641248
+        ],
+        [
+         137.3886395791916,
+         -4.821239279840023
+        ],
+        [
+         137.39049534572598,
+         -4.836692753890058
+        ],
+        [
+         137.3918365588122,
+         -4.847683952955122
+        ],
+        [
+         137.3924776417968,
+         -4.85317533483644
+        ],
+        [
+         137.39405504335105,
+         -4.866199441786907
+        ],
+        [
+         137.40322421709143,
+         -4.865145028983274
+        ],
+        [
+         137.40329169951085,
+         -4.865136593680845
+        ],
+        [
+         137.40329169951085,
+         -4.865111287773558
+        ],
+        [
+         137.40340135844244,
+         -4.865094417168701
+        ],
+        [
+         137.41230903780752,
+         -4.864056874969926
+        ],
+        [
+         137.41247774385613,
+         -4.86402313376021
+        ],
+        [
+         137.4213348114066,
+         -4.862960285654147
+        ],
+        [
+         137.4198164569694,
+         -4.850341073220275
+        ],
+        [
+         137.41913319747263,
+         -4.844453232124793
+        ],
+        [
+         137.4173533486601,
+         -4.829716758781227
+        ],
+        [
+         137.41596995906173,
+         -4.818050735521839
+        ],
+        [
+         137.4159615237593,
+         -4.817991688404835
+        ],
+        [
+         137.40675017350677,
+         -4.819096713023042
+        ]
+       ],
+       [
+        [
+         137.39190404123164,
+         -4.834069374834621
+        ],
+        [
+         137.39192091183648,
+         -4.834069374834621
+        ],
+        [
+         137.39192091183648,
+         -4.834086245439479
+        ],
+        [
+         137.39197152365105,
+         -4.834128421951625
+        ],
+        [
+         137.39193778244135,
+         -4.834128421951625
+        ],
+        [
+         137.39190404123164,
+         -4.834069374834621
+        ]
+       ],
+       [
+        [
+         137.39197152365105,
+         -4.834069374834621
+        ],
+        [
+         137.3920137001632,
+         -4.834103116044338
+        ],
+        [
+         137.39200526486079,
+         -4.834119986649196
+        ],
+        [
+         137.39196308834863,
+         -4.834111551346767
+        ],
+        [
+         137.39197152365105,
+         -4.834069374834621
+        ]
+       ],
+       [
+        [
+         137.3920137001632,
+         -4.834111551346767
+        ],
+        [
+         137.39203057076807,
+         -4.834111551346767
+        ],
+        [
+         137.39204744137294,
+         -4.834145292556483
+        ],
+        [
+         137.39203900607052,
+         -4.834187469068628
+        ],
+        [
+         137.39203057076807,
+         -4.834153727858912
+        ],
+        [
+         137.3920137001632,
+         -4.834162163161341
+        ],
+        [
+         137.3920137001632,
+         -4.834111551346767
+        ]
+       ],
+       [
+        [
+         137.39203900607052,
+         -4.834187469068628
+        ],
+        [
+         137.39206431197778,
+         -4.834195904371057
+        ],
+        [
+         137.39203900607052,
+         -4.834204339673486
+        ],
+        [
+         137.39203900607052,
+         -4.834187469068628
+        ]
+       ],
+       [
+        [
+         137.3920137001632,
+         -4.83425495148806
+        ],
+        [
+         137.39203057076807,
+         -4.834280257395347
+        ],
+        [
+         137.3920727472802,
+         -4.834280257395347
+        ],
+        [
+         137.3920896178851,
+         -4.834347739814779
+        ],
+        [
+         137.39204744137294,
+         -4.834347739814779
+        ],
+        [
+         137.39205587667536,
+         -4.834305563302635
+        ],
+        [
+         137.3920137001632,
+         -4.834288692697776
+        ],
+        [
+         137.3920137001632,
+         -4.83425495148806
+        ]
+       ],
+       [
+        [
+         137.3920896178851,
+         -4.834356175117208
+        ],
+        [
+         137.3921233590948,
+         -4.834364610419637
+        ],
+        [
+         137.39217397090937,
+         -4.834448963443929
+        ],
+        [
+         137.39221614742152,
+         -4.834474269351216
+        ],
+        [
+         137.3922414533288,
+         -4.834533316468219
+        ],
+        [
+         137.39221614742152,
+         -4.834533316468219
+        ],
+        [
+         137.39220771211907,
+         -4.834491139956073
+        ],
+        [
+         137.39216553560692,
+         -4.834465834048787
+        ],
+        [
+         137.39216553560692,
+         -4.834448963443929
+        ],
+        [
+         137.39214022969966,
+         -4.834448963443929
+        ],
+        [
+         137.39214022969966,
+         -4.834415222234212
+        ],
+        [
+         137.39208118258264,
+         -4.834389916326925
+        ],
+        [
+         137.3920896178851,
+         -4.834356175117208
+        ]
+       ],
+       [
+        [
+         137.3922414533288,
+         -4.834533316468219
+        ],
+        [
+         137.39225832393367,
+         -4.834541751770648
+        ],
+        [
+         137.39225832393367,
+         -4.834567057677935
+        ],
+        [
+         137.3922414533288,
+         -4.834533316468219
+        ]
+       ],
+       [
+        [
+         137.4008032852943,
+         -4.835807047135007
+        ],
+        [
+         137.40082015589914,
+         -4.835823917739865
+        ],
+        [
+         137.40078641468943,
+         -4.835832353042294
+        ],
+        [
+         137.4008032852943,
+         -4.835807047135007
+        ]
+       ],
+       [
+        [
+         137.3930849835717,
+         -4.837165130826086
+        ],
+        [
+         137.3931187247814,
+         -4.837173566128515
+        ],
+        [
+         137.39313559538627,
+         -4.83720730733823
+        ],
+        [
+         137.3930849835717,
+         -4.837165130826086
+        ]
+       ],
+       [
+        [
+         137.3929753246401,
+         -4.838076143488425
+        ],
+        [
+         137.39311028947898,
+         -4.83811832000057
+        ],
+        [
+         137.39311028947898,
+         -4.838143625907857
+        ],
+        [
+         137.39313559538627,
+         -4.838143625907857
+        ],
+        [
+         137.39314403068872,
+         -4.838168931815144
+        ],
+        [
+         137.3930596776644,
+         -4.838168931815144
+        ],
+        [
+         137.3930596776644,
+         -4.838152061210286
+        ],
+        [
+         137.39303437175715,
+         -4.838143625907857
+        ],
+        [
+         137.3929753246401,
+         -4.838076143488425
+        ]
+       ],
+       [
+        [
+         137.3954046917397,
+         -4.841635841113487
+        ],
+        [
+         137.39542156234455,
+         -4.841652711718345
+        ],
+        [
+         137.3954046917397,
+         -4.841652711718345
+        ],
+        [
+         137.3954046917397,
+         -4.841635841113487
+        ]
+       ],
+       [
+        [
+         137.39816303563398,
+         -4.843474737043022
+        ],
+        [
+         137.39817990623885,
+         -4.843474737043022
+        ],
+        [
+         137.39817990623885,
+         -4.843491607647879
+        ],
+        [
+         137.39816303563398,
+         -4.843491607647879
+        ],
+        [
+         137.39816303563398,
+         -4.843474737043022
+        ]
+       ]
+      ]
+     ]
+    },
+    "links": [
+     {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations/items/ESP_085237_1750_RED"
+     },
+     {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod/collections/mro_hirise_uncontrolled_observations"
+     },
+     {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://g6goyz4w56.execute-api.us-west-2.amazonaws.com/prod"
+     }
+    ],
+    "assets": {
+     "thumbnail": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085237_1750_RED/ESP_085237_1750_RED.jpg",
+      "type": "image/jpeg",
+      "title": "ESP_085237_1750_RED Thumbnail",
+      "roles": [
+       "thumbnail"
+      ]
+     },
+     "image": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085237_1750_RED/ESP_085237_1750_RED.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "ESP_085237_1750_RED",
+      "raster:bands": [
+       {
+        "nodata": 0,
+        "data_type": "uint16",
+        "spatial_resolution": 0.5000000000000754,
+        "statistics": {
+         "minimum": 3,
+         "maximum": 1011,
+         "mean": 504.61627940012,
+         "stddev": 193.39333717526,
+         "valid_percent": 67.44
+        },
+        "unit": "DN",
+        "scale": 8.80231775476522e-05,
+        "offset": 0.11514520106062
+       }
+      ],
+      "roles": [
+       "data"
+      ]
+     },
+     "provenance": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085237_1750_RED/provenance.txt",
+      "type": "text/plain",
+      "title": "Provenance",
+      "roles": [
+       "metadata"
+      ]
+     },
+     "pds_label": {
+      "href": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_085237_1750_RED/ESP_085237_1750_RED.LBL",
+      "type": "text/plain",
+      "title": "PDS 3 Label",
+      "key": "pds_label",
+      "roles": [
+       "metadata"
+      ]
+     }
+    },
+    "bbox": [
+     137.3886395791916,
+     -4.866199441786907,
+     137.44835308508692,
+     -4.814659743945357
+    ],
+    "stac_extensions": [
+     "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/datacube/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/ssys/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.1.0/schema.json",
+     "https://stac-extensions.github.io/projection/v1.0.0/schema.json",
+     "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+    ],
+    "collection": "mro_hirise_uncontrolled_observations"
+   }
+  ],
+  "links": []
+ },
+ "headers": {
+  "content-type": "application/geo+json; charset=utf-8"
+ }
+}

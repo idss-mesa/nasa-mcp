@@ -23,21 +23,21 @@ from tests.helpers import EVERY_TOOL_CALL, call_err, call_ok
 async def test_ping_offline_and_upstream(server: NasaServer, router: FixtureRouter) -> None:
     out = await call_ok(server, "nasa_ping", {})
     assert out["server"]["name"] == "nasa-mcp" and out["apiKey"]["mode"] == "demo"
-    assert len(out["services"]) == 16 and not router.calls
+    assert len(out["services"]) == 17 and not router.calls
     live = await call_ok(server, "nasa_ping", {"check_upstream": True})
     checks = {c["service"]: c for c in live["upstream"]}
-    assert len(checks) == 16 and all(c["ok"] for c in checks.values()), checks
+    assert len(checks) == 17 and all(c["ok"] for c in checks.values()), checks
 
 
 async def test_list_services(server: NasaServer, router: FixtureRouter) -> None:
     out = await call_ok(server, "nasa_list_services", {})
     by_id = {s["id"]: s for s in out["services"]}
-    assert len(by_id) == 16 and by_id["neows"]["usesApiKey"] and not by_id["donki"]["usesApiKey"]
+    assert len(by_id) == 17 and by_id["neows"]["usesApiKey"] and not by_id["donki"]["usesApiKey"]
     assert "nasa_ssd_sentry" in by_id["ssd"]["tools"]
-    assert sum(len(s["tools"]) for s in out["services"]) == 35  # + ping, list_services
+    assert sum(len(s["tools"]) for s in out["services"]) == 38  # + ping, list_services
     one = await call_ok(server, "nasa_list_services", {"service": "tle"})
     assert [s["id"] for s in one["services"]] == ["tle"] and one["services"][0]["caveats"]
-    await call_err(server, "nasa_list_services", {"service": "mars"}, "invalid_argument")
+    await call_err(server, "nasa_list_services", {"service": "venus"}, "invalid_argument")
     assert not router.calls
 
 

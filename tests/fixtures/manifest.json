@@ -237,6 +237,51 @@
    "recordedOn": "2026-11-28"
   },
   {
+   "key": "GET mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_waypoints_current.json",
+   "file": "mars.nasa.gov/mmgis_maps_M20_Layers_json_M20_waypoints_current_json_200_c04df4c228.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_traverse.json",
+   "file": "mars.nasa.gov/mmgis_maps_MSL_Layers_json_MSL_traverse_json_200_ef541336ea.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "truncated: kept the last 41 of 1318 traverse features",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints_current.json",
+   "file": "mars.nasa.gov/mmgis_maps_MSL_Layers_json_MSL_waypoints_current_json_200_3078932908.json",
+   "status": 200,
+   "contentType": "application/json",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET mars.nasa.gov/rss/api/?category=mars2020&feed=weather&feedtype=json&ver=1.0",
+   "file": "mars.nasa.gov/rss_api_200_3f8cbef14d.json",
+   "status": 200,
+   "contentType": "application/json;charset=utf-8",
+   "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET mars.nasa.gov/rss/api/?category=msl&feed=weather&feedtype=json&ver=1.0",
+   "file": "mars.nasa.gov/rss_api_200_73781073e0.json",
+   "status": 200,
+   "contentType": "application/json;charset=utf-8",
+   "transform": "truncated: kept the newest 60 of 4745 soles",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
    "key": "GET osdr.nasa.gov/osdr/data/osd/files/87",
    "file": "osdr.nasa.gov/osdr_data_osd_files_87_200_6c9e78f972.json",
    "status": 200,
@@ -395,6 +440,33 @@
    "status": 200,
    "contentType": "application/json",
    "transform": "none",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET stac.astrogeology.usgs.gov/api/collections/mro_ctx_controlled_usgs_dtms/items?bbox=77.2312%2C18.4336%2C77.2352%2C18.4376&limit=20",
+   "file": "stac.astrogeology.usgs.gov/api_collections_mro_ctx_controlled_usgs_dtms_items_200_94d8816aa6.json",
+   "status": 200,
+   "contentType": "application/geo+json; charset=utf-8",
+   "transform": "truncated: kept the first 3 of 20 items; links dropped",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET stac.astrogeology.usgs.gov/api/collections/mro_hirise_uncontrolled_observations/items?bbox=137.3865%2C-4.8284%2C137.3905%2C-4.8244&limit=20",
+   "file": "stac.astrogeology.usgs.gov/api_collections_mro_hirise_uncontrolled_observations_items_200_e9e77c7dbb.json",
+   "status": 200,
+   "contentType": "application/geo+json; charset=utf-8",
+   "transform": "truncated: kept the first 3 of 20 items; links dropped",
+   "origin": "recorded",
+   "recordedOn": "2026-11-28"
+  },
+  {
+   "key": "GET stac.astrogeology.usgs.gov/api/collections/mro_hirise_uncontrolled_observations/items?bbox=77.2312%2C18.4336%2C77.2352%2C18.4376&limit=20",
+   "file": "stac.astrogeology.usgs.gov/api_collections_mro_hirise_uncontrolled_observations_items_200_f65a68c0dd.json",
+   "status": 200,
+   "contentType": "application/geo+json; charset=utf-8",
+   "transform": "truncated: kept the first 3 of 17 items; links dropped",
    "origin": "recorded",
    "recordedOn": "2026-11-28"
   },
