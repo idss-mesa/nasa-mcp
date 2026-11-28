@@ -202,7 +202,7 @@ file is missing the launcher fails at once. Remove the `. ...env` part to run wi
 
 GUI apps such as Claude Desktop often start with a minimal `PATH` that does not include `uv`. Use
 the absolute path that `command -v uv` prints (for example `/opt/homebrew/bin/uv` or
-`/home/you/.local/bin/uv`) in place of `uv` in the launcher.
+`~/.local/bin/uv` expanded to its full path) in place of `uv` in the launcher.
 
 ## Claude Code (stdio)
 
