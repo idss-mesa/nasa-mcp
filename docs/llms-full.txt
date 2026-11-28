@@ -2955,7 +2955,7 @@ uv run zensical build --clean --strict
 
 ---
 title: "Testing"
-description: "How nasa-mcp is tested: hermetic recorded fixtures, synthetic api.nasa.gov fixtures, MCP protocol tests and opt-in live tests."
+description: "How nasa-mcp is tested: hermetic recorded fixtures with key scrubbing, MCP protocol tests and opt-in live tests."
 type: Reference
 tags:
   - testing
@@ -3001,12 +3001,12 @@ uv run python scripts/record_fixtures.py check
   credential headers, no `api_key`-like parameters in keys or file names, and **no registered
   secret in any file**. api.nasa.gov requests carry the key from `NASA_MCP_NASA__API_KEY` (or
   DEMO_KEY); fixture keys drop it.
-* **Recorded fixtures:** 51, from the 16 hosts, recorded on 2026-11-27.
-* **Synthetic api.nasa.gov fixtures:** the NeoWs feed, lookup and browse and the InSight
-  fixtures are `origin: "synthetic"`. DEMO_KEY allows about ten requests before a day-long block,
-  so `scripts/make_synthetic_fixtures.py` built them from DEMO_KEY responses saved during research
-  (arrays trimmed, `links` and every `api_key` removed). `record` keeps synthetic entries; to
-  replace them, delete them and record with a personal key set (DESIGN.md O4).
+* **Recorded fixtures:** 55, from the 16 hosts, recorded on 2026-11-27/28, including the NeoWs
+  and InSight responses recorded with a personal key. NeoWs echoes the key inside its `links`
+  URLs, so `record` masks every `api_key=` value (and any registered secret) before writing, and
+  refuses to write a file that still contains the key. Keyed calls are skipped (keeping existing
+  fixtures) when only DEMO_KEY is available. `scripts/make_synthetic_fixtures.py` can rebuild
+  `origin: "synthetic"` stand-ins from saved samples if a personal key is ever unavailable.
 * **Tool tests** (`tests/tools/`): every tool through the router, including the quirk paths
   (DONKI empty body, EPIC `[]` for a missing day, SBDB 200-not-found and 300-ambiguous, Sentry
   removed objects, SSCWeb typed JSON, TAP 400 VOTable, EONET Content-Type).
@@ -3208,8 +3208,8 @@ SPDX-License-Identifier: CC-BY-4.0
       accession and DOI ([Citing](citing.md)).
     * **TLE API** is a third-party service mirroring CelesTrak, not NASA data.
 * **Test fixtures** are small extracts of upstream responses with source request, transform and
-  fetch date in `tests/fixtures/manifest.json`; the NeoWs and InSight fixtures are synthetic. No
-  key value is stored in any fixture.
+  fetch date in `tests/fixtures/manifest.json`. No key value is stored in any fixture
+  (`api_key` values are masked when recording).
 
 ---8<--- https://idss-mesa.github.io/nasa-mcp/log/
 
@@ -3225,4 +3225,4 @@ SPDX-License-Identifier: CC-BY-4.0
 * **Creation**: Established the nasa-mcp documentation bundle (OKF v0.2): root [index](index.md), this log, the Zensical configuration, the vendored OKF validator, the `llms.txt` generator and the post-build agent surface.
 * **Creation**: [Getting started](getting-started/index.md) (with the [api.nasa.gov key](getting-started/api-key.md) guide and the generated settings table in [Configuration](getting-started/configuration.md)), [Tools](tools/index.md) (with the generated [Tool reference](tools/reference.md) and [Conventions](tools/conventions.md)), [Services](providers/index.md) (one page per service), [MCP protocol](mcp/index.md), [Deploy](deploy/index.md), [Develop](develop/index.md) and [About](about/index.md) sections.
 * **Note**: Service facts were observed live on 2026-11-27 (RESEARCH.md): the api.nasa.gov DONKI route answered 404, TechTransfer redirected to its docs, the legacy APOD returned wrong content ahead of its 2026-12-01 retirement, and DEMO_KEY allowed 10 requests before a block of about 22 hours. Service pages carry `stale_after` dates.
-* **Note**: The NeoWs and InSight test fixtures are synthetic (built from DEMO_KEY samples); see [Testing](develop/testing.md).
+* **Note**: NeoWs and InSight fixtures recorded with a personal key on 2026-11-28 (key values masked); see [Testing](develop/testing.md).

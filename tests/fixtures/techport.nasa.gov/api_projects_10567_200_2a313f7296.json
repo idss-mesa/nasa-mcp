@@ -72,7 +72,7 @@
    "benefits": "This work will have a significant impact on JPL/NASA, both technically and programmatically. Technically, JPL/NASA has an existing need for reliable gradient materials, specifically for transition joints. The reliability of the fluid transfer tubes produced by inertial welding (the current state of the art in and outside of JPL) for MSL is a source of controversy. Gradient material manufacturing via LENS, where the structure is built one layer at a time. Currently, additive manufacturing is the state-of-the-art technology for producing near-net shape metal hardware without the need for excessive machining. However, the main objective of the workshop is to exploit a gradient alloy fabricated through LENS. These materials cannot be created through any current metallurgical technique and therefore represent a major deviation from state-of-the-art manufacturing.",
    "releaseStatus": "Released",
    "status": "Completed",
-   "viewCount": 868,
+   "viewCount": 873,
    "destinationType": [],
    "trlBegin": 2,
    "trlCurrent": 3,

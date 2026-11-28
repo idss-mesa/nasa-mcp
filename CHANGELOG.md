@@ -29,7 +29,7 @@ All notable changes to nasa-mcp are recorded here. The format follows
 - In-memory TTL cache (default 1 h, static 1 day, archive 7 days; Scout uncached) with single-flight,
   stale-if-error and an optional disk layer; per-service politeness limits.
 - stdio and stateless Streamable HTTP transports (`/mcp`, `/healthz`, `/readyz`).
-- Hermetic tests on recorded fixtures (NeoWs and InSight fixtures synthetic), MCP protocol tests (in-process, stdio
+- Hermetic tests on recorded fixtures (api.nasa.gov key values masked), MCP protocol tests (in-process, stdio
   subprocess, HTTP), `network`/`apikey`-marked live tests; OKF v0.2 documentation with `llms.txt` and
   `llms-full.txt`; Dockerfile (digest-pinned bases, non-root), docker-compose and CI workflows.
 

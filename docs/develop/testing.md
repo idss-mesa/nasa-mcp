@@ -1,6 +1,6 @@
 ---
 title: "Testing"
-description: "How nasa-mcp is tested: hermetic recorded fixtures, synthetic api.nasa.gov fixtures, MCP protocol tests and opt-in live tests."
+description: "How nasa-mcp is tested: hermetic recorded fixtures with key scrubbing, MCP protocol tests and opt-in live tests."
 type: Reference
 tags:
   - testing
@@ -46,12 +46,12 @@ uv run python scripts/record_fixtures.py check
   credential headers, no `api_key`-like parameters in keys or file names, and **no registered
   secret in any file**. api.nasa.gov requests carry the key from `NASA_MCP_NASA__API_KEY` (or
   DEMO_KEY); fixture keys drop it.
-* **Recorded fixtures:** 51, from the 16 hosts, recorded on 2026-11-27.
-* **Synthetic api.nasa.gov fixtures:** the NeoWs feed, lookup and browse and the InSight
-  fixtures are `origin: "synthetic"`. DEMO_KEY allows about ten requests before a day-long block,
-  so `scripts/make_synthetic_fixtures.py` built them from DEMO_KEY responses saved during research
-  (arrays trimmed, `links` and every `api_key` removed). `record` keeps synthetic entries; to
-  replace them, delete them and record with a personal key set (DESIGN.md O4).
+* **Recorded fixtures:** 55, from the 16 hosts, recorded on 2026-11-27/28, including the NeoWs
+  and InSight responses recorded with a personal key. NeoWs echoes the key inside its `links`
+  URLs, so `record` masks every `api_key=` value (and any registered secret) before writing, and
+  refuses to write a file that still contains the key. Keyed calls are skipped (keeping existing
+  fixtures) when only DEMO_KEY is available. `scripts/make_synthetic_fixtures.py` can rebuild
+  `origin: "synthetic"` stand-ins from saved samples if a personal key is ever unavailable.
 * **Tool tests** (`tests/tools/`): every tool through the router, including the quirk paths
   (DONKI empty body, EPIC `[]` for a missing day, SBDB 200-not-found and 300-ambiguous, Sentry
   removed objects, SSCWeb typed JSON, TAP 400 VOTable, EONET Content-Type).

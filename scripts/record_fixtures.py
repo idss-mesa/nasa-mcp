@@ -133,6 +133,7 @@ async def _record() -> int:
     from nasa_mcp.logging import registered_secrets
     from nasa_mcp.registry import get_tool
     from nasa_mcp.server import create_server
+    from nasa_mcp.upstream.redact import redact_text
     from tests.fixture_router import request_key
     from tests.helpers import RECORDED_CALLS, TODAY
 
@@ -163,6 +164,13 @@ async def _record() -> int:
                     data = None
                 if data is not None:
                     data, transform = shrink_json(data)
+                    # NeoWs echoes the key inside links.* URLs: mask it before storing
+                    scrubbed = json.loads(redact_text(json.dumps(data)))
+                    if scrubbed != data:
+                        transform = (transform + "; " if transform != "none" else "") + (
+                            "api_key values masked"
+                        )
+                        data = scrubbed
                     body = json.dumps(data).encode()
                     stored["json"] = data
                 else:

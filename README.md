@@ -102,8 +102,8 @@ Docs: `uv sync --extra docs`, then `scripts/gen_tools_reference.py`, `scripts/ge
 
 ## Status
 
-Version 0.1.0. The repository `idss-mesa/nasa-mcp` is not created yet (DESIGN.md O2). The NeoWs and InSight test
-fixtures are synthetic (built from DEMO_KEY samples) until someone records them with a personal key.
+Version 0.1.0, published at <https://github.com/idss-mesa/nasa-mcp>. Every tool, including the
+api.nasa.gov ones, has been verified live and has recorded test fixtures.
 
 ## Licence
 

@@ -1,298 +1,298 @@
 {
  "status": 200,
  "json": {
-  "orbit": {
-   "last_obs": "2026-02-26",
-   "epoch": "2461200.5",
-   "elements": [
-    {
-     "value": "0.661",
-     "label": "e",
-     "sigma": "3.5e-08",
-     "name": "e",
-     "title": "eccentricity",
-     "units": null
-    },
-    {
-     "units": "au",
-     "title": "semi-major axis",
-     "name": "a",
-     "sigma": "2.7e-07",
-     "label": "a",
-     "value": "2.52"
-    },
-    {
-     "units": "au",
-     "name": "q",
-     "title": "perihelion distance",
-     "sigma": "2.7e-08",
-     "value": "0.852",
-     "label": "q"
-    },
-    {
-     "label": "i",
-     "value": "3.41",
-     "sigma": "9.9e-07",
-     "name": "i",
-     "title": "inclination; angle with respect to x-y ecliptic plane",
-     "units": "deg"
-    },
-    {
-     "name": "om",
-     "title": "longitude of the ascending node",
-     "units": "deg",
-     "label": "node",
-     "value": "271",
-     "sigma": "8.1e-06"
-    },
-    {
-     "label": "peri",
-     "value": "134",
-     "sigma": "8.1e-06",
-     "name": "w",
-     "title": "argument of perihelion",
-     "units": "deg"
-    },
-    {
-     "label": "M",
-     "value": "139",
-     "sigma": "2.2e-05",
-     "title": "mean anomaly",
-     "name": "ma",
-     "units": "deg"
-    },
-    {
-     "units": "TDB",
-     "name": "tp",
-     "title": "time of perihelion passage",
-     "sigma": "3.2e-06",
-     "label": "tp",
-     "value": "2460636.817"
-    },
-    {
-     "units": "d",
-     "name": "per",
-     "title": "sidereal orbital period",
-     "sigma": "0.00023",
-     "value": "1460",
-     "label": "period"
-    },
-    {
-     "sigma": "3.9e-08",
-     "label": "n",
-     "value": "0.247",
-     "units": "deg/d",
-     "name": "n",
-     "title": "mean motion"
-    },
-    {
-     "units": "au",
-     "title": "aphelion distance",
-     "name": "ad",
-     "sigma": "4.4e-07",
-     "label": "Q",
-     "value": "4.18"
-    }
-   ],
-   "first_obs": "2024-12-25",
-   "source": "JPL",
-   "n_del_obs_used": null,
-   "equinox": "J2000",
-   "soln_date": "2026-07-28 09:44:17",
-   "producer": "Otto Matic",
-   "two_body": null,
-   "rms": "0.45",
-   "orbit_id": "80",
-   "n_dop_obs_used": null,
-   "t_jup": "3.109",
-   "not_valid_before": null,
-   "pe_used": "DE441",
-   "not_valid_after": null,
-   "moid_jup": "1.27",
-   "n_obs_used": 485,
-   "condition_code": "1",
-   "moid": "0.00275",
-   "data_arc": "428",
-   "cov_epoch": "2460739.5",
-   "model_pars": [],
-   "sb_used": "SB441-N16",
-   "comment": null
-  },
-  "phys_par": [
-   {
-    "units": null,
-    "ref": "E2026E32",
-    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
-    "name": "H",
-    "title": "absolute magnitude",
-    "notes": "autocmod 3.0f",
-    "sigma": ".27787",
-    "value": "23.93"
-   }
-  ],
-  "object": {
-   "orbit_class": {
-    "name": "Apollo",
-    "code": "APO"
-   },
-   "pha": false,
-   "kind": "au",
-   "orbit_id": "80",
-   "neo": true,
-   "des": "2024 YR4",
-   "spkid": "54509621",
-   "fullname": "(2024 YR4)",
-   "prefix": null
-  },
-  "signature": {
-   "source": "NASA/JPL Small-Body Database (SBDB) API",
-   "version": "1.3"
-  },
   "ca_data": [
    {
-    "cd": "1948-Sep-02 09:15",
-    "sigma_t": "5.41",
-    "dist_min": "0.04366",
-    "v_inf": "16.25",
     "body": "Earth",
-    "v_rel": "16.26",
-    "dist": "0.04368",
+    "orbit_ref": "80",
     "dist_max": "0.04371",
-    "orbit_ref": "80"
+    "dist_min": "0.04366",
+    "sigma_t": "5.41",
+    "v_inf": "16.25",
+    "v_rel": "16.26",
+    "cd": "1948-Sep-02 09:15",
+    "dist": "0.04368"
    },
    {
-    "dist_max": "0.04154",
-    "dist": "0.04151",
-    "orbit_ref": "80",
     "v_rel": "16.23",
+    "cd": "1952-Sep-02 06:54",
+    "dist": "0.04151",
     "body": "Earth",
+    "orbit_ref": "80",
+    "dist_max": "0.04154",
     "v_inf": "16.23",
     "sigma_t": "7.47",
-    "dist_min": "0.04147",
-    "cd": "1952-Sep-02 06:54"
+    "dist_min": "0.04147"
    },
    {
-    "v_inf": "17.20",
-    "cd": "1956-Aug-30 18:54",
-    "dist_min": "0.06587",
-    "sigma_t": "12.1",
-    "orbit_ref": "80",
     "dist_max": "0.06606",
+    "v_inf": "17.20",
+    "sigma_t": "12.1",
+    "dist_min": "0.06587",
+    "body": "Earth",
+    "orbit_ref": "80",
     "dist": "0.06597",
-    "body": "Earth",
-    "v_rel": "17.20"
+    "v_rel": "17.20",
+    "cd": "1956-Aug-30 18:54"
    },
    {
-    "dist_min": "0.05884",
-    "sigma_t": "21.7",
-    "cd": "1960-Sep-09 00:17",
-    "v_inf": "14.46",
-    "v_rel": "14.47",
-    "body": "Earth",
     "dist_max": "0.05903",
+    "dist_min": "0.05884",
+    "v_inf": "14.46",
+    "sigma_t": "21.7",
+    "body": "Earth",
+    "orbit_ref": "80",
     "dist": "0.05893",
-    "orbit_ref": "80"
+    "v_rel": "14.47",
+    "cd": "1960-Sep-09 00:17"
    },
    {
+    "dist_max": "0.06926",
+    "sigma_t": "18",
+    "v_inf": "17.47",
+    "dist_min": "0.06899",
+    "body": "Earth",
     "orbit_ref": "80",
     "dist": "0.06912",
-    "dist_max": "0.06926",
     "v_rel": "17.48",
-    "body": "Earth",
-    "v_inf": "17.47",
-    "cd": "1964-Aug-30 03:11",
-    "dist_min": "0.06899",
-    "sigma_t": "18"
+    "cd": "1964-Aug-30 03:11"
    },
    {
-    "sigma_t": "13.7",
-    "dist_min": "0.16311",
-    "cd": "1972-Aug-24 04:39",
-    "v_inf": "20.34",
-    "body": "Earth",
     "v_rel": "20.35",
+    "cd": "1972-Aug-24 04:39",
+    "dist": "0.16325",
+    "body": "Earth",
     "orbit_ref": "80",
     "dist_max": "0.16340",
-    "dist": "0.16325"
+    "dist_min": "0.16311",
+    "v_inf": "20.34",
+    "sigma_t": "13.7"
    },
    {
-    "orbit_ref": "80",
-    "dist": "0.19529",
-    "dist_max": "0.19532",
+    "cd": "2012-Aug-29 00:33",
     "v_rel": "20.07",
+    "dist": "0.19529",
+    "orbit_ref": "80",
     "body": "Earth",
     "v_inf": "20.07",
-    "dist_min": "0.19525",
     "sigma_t": "3.3",
-    "cd": "2012-Aug-29 00:33"
+    "dist_min": "0.19525",
+    "dist_max": "0.19532"
    },
    {
-    "dist": "0.07595",
     "dist_max": "0.07596",
-    "orbit_ref": "80",
-    "body": "Earth",
-    "v_rel": "15.85",
+    "sigma_t": "3.13",
     "v_inf": "15.84",
     "dist_min": "0.07593",
-    "sigma_t": "3.13",
+    "body": "Earth",
+    "orbit_ref": "80",
+    "dist": "0.07595",
+    "v_rel": "15.85",
     "cd": "2016-Sep-08 15:51"
    },
    {
     "cd": "2020-Oct-26 19:26",
-    "dist_min": "0.13923",
+    "v_rel": "11.51",
+    "dist": "0.13923",
+    "orbit_ref": "80",
+    "body": "Earth",
     "sigma_t": "3.95",
     "v_inf": "11.51",
-    "v_rel": "11.51",
-    "body": "Earth",
-    "dist_max": "0.13923",
-    "dist": "0.13923",
-    "orbit_ref": "80"
+    "dist_min": "0.13923",
+    "dist_max": "0.13923"
    },
    {
-    "cd": "2024-Dec-25 04:46",
-    "sigma_t": "0.0193",
-    "dist_min": "0.00554",
-    "v_inf": "13.72",
+    "dist": "0.00554",
     "v_rel": "13.75",
-    "body": "Earth",
-    "orbit_ref": "80",
+    "cd": "2024-Dec-25 04:46",
     "dist_max": "0.00554",
-    "dist": "0.00554"
-   },
-   {
-    "sigma_t": "2.64",
-    "dist_min": "0.05360",
-    "cd": "2028-Dec-17 12:06",
-    "v_inf": "12.31",
+    "dist_min": "0.00554",
+    "sigma_t": "0.0193",
+    "v_inf": "13.72",
     "body": "Earth",
-    "v_rel": "12.32",
-    "orbit_ref": "80",
-    "dist": "0.05361",
-    "dist_max": "0.05362"
-   },
-   {
-    "v_inf": "13.20",
-    "cd": "2032-Dec-22 08:22",
-    "dist_min": "0.00185",
-    "sigma_t": "2.73",
-    "dist": "0.00186",
-    "dist_max": "0.00188",
-    "orbit_ref": "80",
-    "v_rel": "13.31",
-    "body": "Earth"
-   },
-   {
-    "cd": "2052-Jan-05 07:26",
-    "dist_min": "0.02322",
-    "sigma_t": "14100",
-    "v_inf": "17.98",
-    "body": "Earth",
-    "v_rel": "17.98",
-    "dist_max": "0.31634",
-    "dist": "0.16977",
     "orbit_ref": "80"
+   },
+   {
+    "dist": "0.05361",
+    "v_rel": "12.32",
+    "cd": "2028-Dec-17 12:06",
+    "dist_max": "0.05362",
+    "dist_min": "0.05360",
+    "v_inf": "12.31",
+    "sigma_t": "2.64",
+    "body": "Earth",
+    "orbit_ref": "80"
+   },
+   {
+    "dist_max": "0.00188",
+    "dist_min": "0.00185",
+    "v_inf": "13.20",
+    "sigma_t": "2.73",
+    "body": "Earth",
+    "orbit_ref": "80",
+    "dist": "0.00186",
+    "v_rel": "13.31",
+    "cd": "2032-Dec-22 08:22"
+   },
+   {
+    "dist_max": "0.31634",
+    "v_inf": "17.98",
+    "sigma_t": "14100",
+    "dist_min": "0.02322",
+    "body": "Earth",
+    "orbit_ref": "80",
+    "dist": "0.16977",
+    "v_rel": "17.98",
+    "cd": "2052-Jan-05 07:26"
    }
-  ]
+  ],
+  "object": {
+   "kind": "au",
+   "neo": true,
+   "fullname": "(2024 YR4)",
+   "des": "2024 YR4",
+   "orbit_class": {
+    "name": "Apollo",
+    "code": "APO"
+   },
+   "orbit_id": "80",
+   "spkid": "54509621",
+   "prefix": null,
+   "pha": false
+  },
+  "phys_par": [
+   {
+    "units": null,
+    "notes": "autocmod 3.0f",
+    "title": "absolute magnitude",
+    "sigma": ".27787",
+    "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+    "ref": "E2026E32",
+    "value": "23.93",
+    "name": "H"
+   }
+  ],
+  "orbit": {
+   "not_valid_after": null,
+   "source": "JPL",
+   "rms": "0.45",
+   "t_jup": "3.109",
+   "two_body": null,
+   "model_pars": [],
+   "elements": [
+    {
+     "sigma": "3.5e-08",
+     "title": "eccentricity",
+     "value": "0.661",
+     "name": "e",
+     "label": "e",
+     "units": null
+    },
+    {
+     "value": "2.52",
+     "sigma": "2.7e-07",
+     "title": "semi-major axis",
+     "name": "a",
+     "units": "au",
+     "label": "a"
+    },
+    {
+     "name": "q",
+     "value": "0.852",
+     "sigma": "2.7e-08",
+     "title": "perihelion distance",
+     "units": "au",
+     "label": "q"
+    },
+    {
+     "name": "i",
+     "sigma": "9.9e-07",
+     "title": "inclination; angle with respect to x-y ecliptic plane",
+     "value": "3.41",
+     "label": "i",
+     "units": "deg"
+    },
+    {
+     "value": "271",
+     "title": "longitude of the ascending node",
+     "sigma": "8.1e-06",
+     "name": "om",
+     "units": "deg",
+     "label": "node"
+    },
+    {
+     "sigma": "8.1e-06",
+     "title": "argument of perihelion",
+     "value": "134",
+     "name": "w",
+     "label": "peri",
+     "units": "deg"
+    },
+    {
+     "sigma": "2.2e-05",
+     "title": "mean anomaly",
+     "value": "139",
+     "name": "ma",
+     "label": "M",
+     "units": "deg"
+    },
+    {
+     "label": "tp",
+     "units": "TDB",
+     "name": "tp",
+     "title": "time of perihelion passage",
+     "sigma": "3.2e-06",
+     "value": "2460636.817"
+    },
+    {
+     "units": "d",
+     "label": "period",
+     "value": "1460",
+     "sigma": "0.00023",
+     "title": "sidereal orbital period",
+     "name": "per"
+    },
+    {
+     "value": "0.247",
+     "title": "mean motion",
+     "sigma": "3.9e-08",
+     "name": "n",
+     "units": "deg/d",
+     "label": "n"
+    },
+    {
+     "value": "4.18",
+     "sigma": "4.4e-07",
+     "title": "aphelion distance",
+     "name": "ad",
+     "units": "au",
+     "label": "Q"
+    }
+   ],
+   "n_obs_used": 485,
+   "pe_used": "DE441",
+   "moid_jup": "1.27",
+   "comment": null,
+   "first_obs": "2024-12-25",
+   "condition_code": "1",
+   "epoch": "2461200.5",
+   "sb_used": "SB441-N16",
+   "producer": "Otto Matic",
+   "last_obs": "2026-02-26",
+   "n_dop_obs_used": null,
+   "not_valid_before": null,
+   "n_del_obs_used": null,
+   "moid": "0.00275",
+   "cov_epoch": "2460739.5",
+   "orbit_id": "80",
+   "data_arc": "428",
+   "equinox": "J2000",
+   "soln_date": "2026-07-28 09:44:17"
+  },
+  "signature": {
+   "source": "NASA/JPL Small-Body Database (SBDB) API",
+   "version": "1.3"
+  }
  },
  "headers": {
   "content-type": "application/json"

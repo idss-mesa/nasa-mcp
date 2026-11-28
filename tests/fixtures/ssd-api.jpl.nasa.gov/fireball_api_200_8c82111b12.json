@@ -2,8 +2,8 @@
  "status": 200,
  "json": {
   "signature": {
-   "version": "1.2",
-   "source": "NASA/JPL Fireball Data API"
+   "source": "NASA/JPL Fireball Data API",
+   "version": "1.2"
   },
   "count": "1",
   "fields": [

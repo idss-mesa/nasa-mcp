@@ -46,5 +46,5 @@ SPDX-License-Identifier: CC-BY-4.0
       accession and DOI ([Citing](citing.md)).
     * **TLE API** is a third-party service mirroring CelesTrak, not NASA data.
 * **Test fixtures** are small extracts of upstream responses with source request, transform and
-  fetch date in `tests/fixtures/manifest.json`; the NeoWs and InSight fixtures are synthetic. No
-  key value is stored in any fixture.
+  fetch date in `tests/fixtures/manifest.json`. No key value is stored in any fixture
+  (`api_key` values are masked when recording).

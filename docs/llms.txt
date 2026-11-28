@@ -56,7 +56,7 @@ If you want NASA data rather than documentation, connect to the nasa-mcp server 
 - [Adding a service](https://idss-mesa.github.io/nasa-mcp/develop/adding-services/): What a new nasa-mcp service needs: a catalogue entry, a tool module, recorded fixtures, hermetic and live tests, and docs.
 - [Architecture](https://idss-mesa.github.io/nasa-mcp/develop/architecture/): The nasa-mcp module layout, the service catalogue and the path of a tool call from MCP request to upstream and back.
 - [Contributing](https://idss-mesa.github.io/nasa-mcp/develop/contributing/): Tooling, code style, commit conventions and the checks CI runs for nasa-mcp.
-- [Testing](https://idss-mesa.github.io/nasa-mcp/develop/testing/): How nasa-mcp is tested: hermetic recorded fixtures, synthetic api.nasa.gov fixtures, MCP protocol tests and opt-in live tests.
+- [Testing](https://idss-mesa.github.io/nasa-mcp/develop/testing/): How nasa-mcp is tested: hermetic recorded fixtures with key scrubbing, MCP protocol tests and opt-in live tests.
 
 ## About
 

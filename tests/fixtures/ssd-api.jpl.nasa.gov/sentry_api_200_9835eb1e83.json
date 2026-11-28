@@ -2,11 +2,11 @@
  "status": 200,
  "json": {
   "signature": {
-   "version": "2.0",
-   "source": "NASA/JPL Sentry Data API"
+   "source": "NASA/JPL Sentry Data API",
+   "version": "2.0"
   },
-  "removed": "2021-02-21 08:22:28",
-  "error": "specified object removed"
+  "error": "specified object removed",
+  "removed": "2021-02-21 08:22:28"
  },
  "headers": {
   "content-type": "application/json"

@@ -7,7 +7,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 Status: design for v0.1.0, written 2026-11-27 together with the code; it records what was built and why.
 The repository is to be published as `idss-mesa/nasa-mcp` (docs at <https://idss-mesa.github.io/nasa-mcp/>); it
-has not been created yet (O2). Nothing is pushed by this work.
+was created and pushed on 2026-11-28 (O2).
 
 It is based on:
 
@@ -437,10 +437,10 @@ api.nasa.gov quota; uses `NASA_MCP_NASA__API_KEY` or DEMO_KEY; combine with `net
      reduces the GIBS capabilities to a few layers, and keeps `origin: "synthetic"` entries. `check` (CI): each
      file <= 64 KB, total <= 2 MB, allow-listed hosts, GET only, no credential headers, no `api_key`-like
      parameters, no registered secret in any file.
-   - 51 recorded fixtures (2026-11-27) across 16 hosts. The four api.nasa.gov fixtures (NeoWs feed, lookup,
-     browse; InSight) are **synthetic**: `scripts/make_synthetic_fixtures.py` built them from DEMO_KEY responses
-     saved during research, with `links` and `api_key` removed, because DEMO_KEY allows about ten requests a day.
-     Recording with a personal key replaces them (O4).
+   - 55 recorded fixtures (2026-11-27/28) across 16 hosts, including NeoWs and InSight recorded with a personal
+     key. NeoWs echoes the key in `links.*` URLs, so the recorder masks `api_key=` values and registered secrets
+     before writing and refuses any file that still contains the key. Without a personal key, keyed calls are
+     skipped; `scripts/make_synthetic_fixtures.py` can rebuild synthetic stand-ins from saved samples.
 2. **Tool tests** (`tests/tools/`): every tool through the fixture router, including the quirk paths (DONKI empty
    body, EPIC `[]`, SBDB 200-not-found and 300-ambiguous, SSCWeb typed JSON and 200 errors, TAP 400 VOTable,
    EONET Content-Type).
@@ -495,7 +495,7 @@ page per service, in `docs/providers/`), mcp, deploy, develop, about (ai-agents,
 1. Scaffold from weather-station-mcp (pyproject, config, errors, logging, registry, server adapter, `nasa_ping`,
    conformance tests).
 2. Service catalogue, upstream client with key placement and redaction, caches.
-3. Keyless services in R order with recorded fixtures; NeoWs and InSight with synthetic fixtures.
+3. Keyless services in R order with recorded fixtures; NeoWs and InSight first with synthetic, then recorded fixtures.
 4. Resources, prompts, instructions.
 5. Docs bundle, `llms.txt`, CI files, Dockerfile.
 
@@ -527,19 +527,18 @@ page per service, in `docs/providers/`), mcp, deploy, develop, about (ai-agents,
 | D22 | GIBS capabilities (5.3 MB) parsed with defusedxml, cached a day as a compact layer list; GIBS and Trek tools (and every media tool) return URLs, never bytes | R §8, §9 |
 | D23 | InSight is a frozen archive (sols 675-681, Oct 2020) and every result says so; TLE is a third-party host and every result says so | R §6, §17 |
 | D24 | Caches: default 1 h, static 1 day, archive 7 days, stale-if-error 1 day; Scout not cached | R §12 (Scout changes hourly) |
-| D25 | Recorded fixtures under `tests/fixtures`; NeoWs/InSight fixtures synthetic (from DEMO_KEY samples) until recorded with a personal key; `record_fixtures.py check` enforces no secrets; live markers `network` and `apikey` | R §1; WD D19 |
+| D25 | Recorded fixtures under `tests/fixtures` (NeoWs/InSight recorded with a personal key, `api_key` values masked); `record_fixtures.py check` enforces no secrets; live markers `network` and `apikey` | R §1; WD D19 |
 | D26 | GET only; per-service host allow-list; manual redirects | WD §7 |
 | D27 | Local politeness 2 req/s c2; JPL SSD, Exoplanet Archive, SSCWeb 1 req/s c1 | R §12, §13, §15 (no published limits; TAP ~2.3 s per query) |
 
 ## 20. Open questions and things not run
 
 - **O1** MIT copyright holder (shared with the siblings). Owner decision.
-- **O2** Repository: to be created as `idss-mesa/nasa-mcp` with GitHub Pages at
-  `https://idss-mesa.github.io/nasa-mcp/`; not created yet. Owner decision.
+- **O2** Resolved 2026-11-28: public repository `idss-mesa/nasa-mcp`; GitHub Pages at
+  `https://idss-mesa.github.io/nasa-mcp/` (Pages must be enabled in the repo settings).
 - **O3** Whether to add NASA CMR / Earthdata search (granule and collection discovery) in a later version, and how
   to handle Earthdata login if a tool ever needs it.
-- **O4** Refresh the NeoWs and InSight fixtures with a personal key (`record_fixtures.py record` with
-  `NASA_MCP_NASA__API_KEY` set); they are synthetic today.
+- **O4** Resolved 2026-11-28: NeoWs and InSight fixtures recorded with a personal key (key values masked).
 - **O5** InSight after the legacy-API retirements: keep the frozen archive or drop the tool if api.nasa.gov removes
   the route.
 - **O6** TechTransfer paging semantics (`page=1` changed the result set, R §7) and the meaning of patent row
