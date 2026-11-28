@@ -1,6 +1,6 @@
 ---
 title: "The api.nasa.gov key"
-description: "Which nasa-mcp tools spend api.nasa.gov quota, how an operator sets NASA_MCP_NASA__API_KEY, DEMO_KEY limits and key safety."
+description: "How to get your own free api.nasa.gov key, store it safely on each machine, use it with nasa-mcp, and troubleshoot it."
 type: Guide
 tags:
   - api-key
@@ -9,7 +9,7 @@ tags:
   - rate-limits
 generated:
   by: "claude/opus-5.5"
-  at: "2026-11-27T00:00:00Z"
+  at: "2026-11-28T00:00:00Z"
 sources:
   - id: design
     resource: "DESIGN.md"
@@ -39,24 +39,69 @@ Only two services go through the api.nasa.gov gateway and spend its quota:
 [InSight](../providers/insight.md) (`nasa_insight_weather`). Every other tool calls its service's
 own keyless host, so it works the same with or without a key.
 
-## Getting and setting a key
+## 1. Get your own key (free, about a minute)
 
-1. Get a free key at [api.nasa.gov](https://api.nasa.gov/){target=_blank} (a name and an e-mail
-   address are asked for).
-2. Put it in the environment the server starts in, **never in a file in the repository**:
+1. Open [api.nasa.gov](https://api.nasa.gov/){target=_blank} and find **Generate API Key**.
+2. Fill in first name, last name and e-mail address (an application URL is optional), then
+   submit.
+3. The key, a 40-character string, appears on the page **and** is e-mailed to you. Keep the
+   e-mail: it is the only copy NASA sends.
+
+One key works for every api.nasa.gov API, for 1,000 requests per hour. It is personal: do not
+share it, commit it or paste it into chats, issues or screenshots. If it leaks, generate a new
+one with the same form; the old one can no longer be trusted.
+
+## 2. Store it outside the repository
+
+The server reads the key **only** from the environment variable `NASA_MCP_NASA__API_KEY`. It is
+not accepted from YAML (an `api_key` there is a configuration error), CLI flags, MCP tool
+arguments or HTTP headers, and nasa-mcp never reads `.env` files on its own. The setup below keeps
+the key in one private file per machine, which shells, client launchers and Docker can all read.
+
+=== "macOS / Linux / WSL"
 
     ```bash
-    export NASA_MCP_NASA__API_KEY=...   # from your own secret store
-    nasa-mcp
+    mkdir -p ~/.config/nasa-mcp
+    read -rs -p "Paste your NASA API key, then Enter: " K; echo
+    printf 'NASA_MCP_NASA__API_KEY=%s\n' "$K" > ~/.config/nasa-mcp/env; unset K
+    chmod 600 ~/.config/nasa-mcp/env
     ```
 
-    In an MCP client config, put it in the server's `env` block
-    ([examples](clients.md)).
-3. Check with `nasa_ping`: `apiKey.mode` is `personal`. The value is never shown.
+    `read -rs` takes the key without echoing it, so it never appears on screen or in your shell
+    history. Run all four lines **in the same terminal**, and paste the key at the prompt.
 
-The key is accepted **only** from `NASA_MCP_NASA__API_KEY`: not from YAML (an `api_key` there is a
-configuration error), CLI flags, MCP tool arguments or HTTP headers. nasa-mcp never reads `.env`
-files on its own.
+=== "macOS Keychain (optional)"
+
+    To keep the key in the Keychain instead of a file:
+
+    ```bash
+    security add-generic-password -a "$USER" -s nasa-mcp -w      # prompts for the key
+    export NASA_MCP_NASA__API_KEY="$(security find-generic-password -a "$USER" -s nasa-mcp -w)"
+    ```
+
+    Use the second line wherever the examples below source `~/.config/nasa-mcp/env`.
+
+The file must contain exactly one line, `NASA_MCP_NASA__API_KEY=<key>`: no `export`, no spaces
+around `=`, no quotes needed. Check it without printing the key:
+
+```bash
+env -i bash -c '. ~/.config/nasa-mcp/env; [ -n "$NASA_MCP_NASA__API_KEY" ] && echo set || echo empty'
+```
+
+## 3. Use it
+
+* **In a shell** (for `nasa-mcp --check --live`, tests, recording fixtures):
+
+    ```bash
+    set -a; . ~/.config/nasa-mcp/env; set +a
+    ```
+
+* **In an MCP client:** use the launcher in [Connect an MCP client](clients.md), which sources the
+  file when the server starts, so the key is never written into a client config.
+* **With Docker:** `docker run --env-file ~/.config/nasa-mcp/env ...`.
+
+Then check with `nasa_ping` (or `uv run nasa-mcp --check --live`): `apiKey.mode` is `personal`.
+The value itself is never shown.
 
 ## Quotas
 
@@ -91,3 +136,15 @@ is set. Enabling it lends the operator's hourly quota to every caller of the end
 * The value is registered with the log redactor at start-up; cache keys and rate-limit buckets use
   `tok:` plus the first 12 hex digits of its SHA-256.
 * `--print-config` shows `***` (or `null` when unset).
+
+## Troubleshooting
+
+| Symptom | Cause and fix |
+| --- | --- |
+| `apiKey.mode` is `demo` although you set a key | The server's environment does not contain `NASA_MCP_NASA__API_KEY`. Run the `env -i` check above. If it prints `empty`, rewrite the file. If the client was started from a desktop launcher, use the [launcher command](clients.md), which sources the file itself. |
+| `... env: line 1: NASA_MCP_NASA__API_KEY: command not found` | The line has something between the name and `=` (a space, or an invisible character from copy and paste). Rewrite the file with the `read -rs` commands, or type the line in an editor. |
+| The check prints `set` in one terminal but `empty` with `env -i` | An older value is still exported in that terminal (for example from an earlier `set -a`). Run `unset NASA_MCP_NASA__API_KEY` and fix the file; trust the `env -i` result. |
+| `printf`/`echo` wrote an empty key | `read -rs` ran in a different terminal, or was skipped. Run all the lines in one terminal. |
+| `rate_limited` with `retryAfterS` around 80,000 | DEMO_KEY (or your key) is exhausted for the period. Set a personal key, or wait. |
+| `auth_required` | api.nasa.gov rejected the key (`API_KEY_INVALID`): it was mistyped or revoked. Generate a new one. |
+| `No such file or directory: scripts/...` | Commands that use repository paths must run inside the checkout (`cd ~/nasa-mcp` first). |

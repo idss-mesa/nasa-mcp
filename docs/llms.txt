@@ -10,10 +10,10 @@ If you want NASA data rather than documentation, connect to the nasa-mcp server 
 
 ## Getting started
 
-- [The api.nasa.gov key](https://idss-mesa.github.io/nasa-mcp/getting-started/api-key/): Which nasa-mcp tools spend api.nasa.gov quota, how an operator sets NASA_MCP_NASA__API_KEY, DEMO_KEY limits and key safety.
+- [The api.nasa.gov key](https://idss-mesa.github.io/nasa-mcp/getting-started/api-key/): How to get your own free api.nasa.gov key, store it safely on each machine, use it with nasa-mcp, and troubleshoot it.
 - [Connect an MCP client](https://idss-mesa.github.io/nasa-mcp/getting-started/clients/): Register nasa-mcp with Claude Code, Claude Desktop or any MCP client over stdio, or point a client at the HTTP endpoint.
 - [Configuration](https://idss-mesa.github.io/nasa-mcp/getting-started/configuration/): Every nasa-mcp setting with its environment variable, type and default; precedence is CLI flag, environment, YAML, default.
-- [Install nasa-mcp](https://idss-mesa.github.io/nasa-mcp/getting-started/install/): Install nasa-mcp from a checkout with uv, as a uv tool, or as the container image, and check that it runs.
+- [Install nasa-mcp on a new machine](https://idss-mesa.github.io/nasa-mcp/getting-started/install/): Step-by-step, reproducible setup of nasa-mcp on macOS, Linux or WSL: uv, a pinned checkout, the locked environment, your NASA key and a check.
 - [Quickstart](https://idss-mesa.github.io/nasa-mcp/getting-started/quickstart/): Six tool calls that check the server, list the NASA services, and fetch APOD, space weather, natural events and asteroids.
 
 ## Tools

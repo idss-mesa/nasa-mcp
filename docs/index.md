@@ -44,16 +44,19 @@ the other 14 services need no key at all.
 Image, video and tile tools return **URLs**, never bytes. Results are trimmed to a 50 KB budget and
 paged.
 
-## Install in one minute
+## Install
 
 ```bash
-git clone https://github.com/idss-mesa/nasa-mcp && cd nasa-mcp
-uv sync
-claude mcp add nasa -- uv run --directory "$PWD" nasa-mcp
+git clone https://github.com/idss-mesa/nasa-mcp.git ~/nasa-mcp && cd ~/nasa-mcp
+git checkout v0.1.0
+uv sync --frozen --python 3.12 --managed-python
+uv run nasa-mcp --check
 ```
 
-Then ask your agent to call `nasa_ping`. For NeoWs and InSight, set an
-[api.nasa.gov key](getting-started/api-key.md).
+Then [get your own free api.nasa.gov key](getting-started/api-key.md) (needed only by NeoWs and
+InSight), [connect your client](getting-started/clients.md) and ask your agent to call
+`nasa_ping`. The full, reproducible walkthrough for a new machine is
+[Install nasa-mcp on a new machine](getting-started/install.md).
 
 ## Documentation
 

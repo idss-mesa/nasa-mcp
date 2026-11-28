@@ -35,54 +35,96 @@ Plus `nasa_ping` and `nasa_list_services`.
 * Long lists are paged and trimmed to a 50 KB result budget (200 KB hard cap).
 * Errors are tool results `{"error": {code, message, details, hint}}`.
 
-## Quick start
+## Set up on a new machine
+
+Works on macOS, Linux and Windows via WSL 2. You need `git` and [uv](https://docs.astral.sh/uv/); uv
+downloads its own Python, and every dependency comes from the hash-locked `uv.lock`, so machines on
+the same tag get identical environments. Full walkthrough:
+[Install](https://idss-mesa.github.io/nasa-mcp/getting-started/install/).
+
+**1. Install uv** (skip if `uv --version` works):
 
 ```bash
-uv sync --frozen
-uv run nasa-mcp --check                                  # offline self-test
-claude mcp add nasa -- uv run --directory "$PWD" nasa-mcp
-uv run nasa-mcp --transport http                         # Streamable HTTP on 127.0.0.1:8080/mcp
-docker compose up --build                                # container, 127.0.0.1:8080 only
+brew install uv                                     # macOS
+curl -LsSf https://astral.sh/uv/install.sh | sh     # Linux / WSL (or: pip install --user uv)
 ```
 
-## The api.nasa.gov key
-
-Get a free key at <https://api.nasa.gov/>. The server reads it **only** from the environment variable
-`NASA_MCP_NASA__API_KEY`, never from YAML, flags, tool arguments or HTTP headers:
+**2. Clone a pinned release and build the locked environment:**
 
 ```bash
-export NASA_MCP_NASA__API_KEY=...   # from your own secret store
+git clone https://github.com/idss-mesa/nasa-mcp.git ~/nasa-mcp && cd ~/nasa-mcp
+git checkout v0.1.0                                 # omit to track main
+uv sync --frozen --python 3.12 --managed-python
+uv run nasa-mcp --check                             # offline self-test: "ok": true, 37 tools
 ```
 
-**Never commit the key** (`.env` files are not loaded, and an `api_key` in the YAML config is rejected). Without a
-key the server falls back to `DEMO_KEY`, documented at 30 requests/hour but observed at **10 per hour followed by a
-block of about 22 hours**; only the NeoWs and InSight tools are affected. Over HTTP the operator's key is used only
-with `NASA_MCP_NASA__ALLOW_KEY_IN_HTTP_MODE=true`. The key is sent only to `api.nasa.gov` and redacted
-(`api_key=***`) everywhere else. `nasa_ping` reports which key is in use and the remaining quota.
+**3. Get your own NASA API key** (free, about a minute; recommended):
 
-## Client configuration
+1. Go to <https://api.nasa.gov/> and fill in the **Generate API Key** form (name and e-mail address).
+2. The 40-character key appears on the page and is e-mailed to you.
+3. Store it in a private file outside the repository. `read -rs` keeps it off the screen and out of
+   your shell history; run these lines in one terminal:
 
-Claude Desktop (or any stdio client):
+```bash
+mkdir -p ~/.config/nasa-mcp
+read -rs -p "Paste your NASA API key, then Enter: " K; echo
+printf 'NASA_MCP_NASA__API_KEY=%s\n' "$K" > ~/.config/nasa-mcp/env; unset K
+chmod 600 ~/.config/nasa-mcp/env
+```
+
+Only NeoWs and InSight use the key. Without one, the server falls back to `DEMO_KEY`: documented at
+30 requests/hour, observed at **10 per hour followed by a block of about 22 hours**. The other 14
+services need no key. **Never commit the key or paste it into chats or issues**; if it leaks,
+generate a new one.
+
+**4. Verify live:**
+
+```bash
+set -a; . ~/.config/nasa-mcp/env; set +a
+uv run nasa-mcp --check --live                      # "ok": true and ping.apiKey.mode == "personal"
+```
+
+**5. Connect a client.** The launcher reads the key file at start-up, so no client config holds
+the key. In Claude Code:
+
+```bash
+claude mcp add nasa -s user -- \
+  sh -c 'set -a; . "$HOME/.config/nasa-mcp/env"; set +a; exec uv run --frozen --directory "$HOME/nasa-mcp" nasa-mcp'
+```
+
+Claude Desktop (`claude_desktop_config.json`; use the absolute path that `command -v uv` prints,
+because GUI apps often lack `uv` on their `PATH`):
 
 ```json
 {
   "mcpServers": {
     "nasa": {
-      "command": "uv",
-      "args": ["run", "--directory", "/path/to/nasa-mcp", "nasa-mcp"],
-      "env": { "NASA_MCP_NASA__API_KEY": "<your-api-key>" }
+      "command": "/bin/sh",
+      "args": ["-c", "set -a; . \"$HOME/.config/nasa-mcp/env\"; set +a; exec /ABSOLUTE/PATH/TO/uv run --frozen --directory \"$HOME/nasa-mcp\" nasa-mcp"]
     }
   }
 }
 ```
 
-More clients: `docs/getting-started/clients.md`.
+Then ask the agent to call `nasa_ping`. Other options: Streamable HTTP
+(`uv run nasa-mcp --transport http` serves `127.0.0.1:8080/mcp`) and Docker (`docker compose up
+--build`). If `apiKey.mode` says `demo`, see
+[troubleshooting](https://idss-mesa.github.io/nasa-mcp/getting-started/api-key/#troubleshooting).
+
+### How the server handles the key
+
+The key is read **only** from the environment variable `NASA_MCP_NASA__API_KEY`, never from YAML,
+flags, tool arguments or HTTP headers. `.env` files are not loaded, and an `api_key` in the YAML
+config is rejected. The key is sent only to `api.nasa.gov` and is redacted (`api_key=***`) in
+URLs, logs, errors and test fixtures. Over HTTP the operator's key is used only with
+`NASA_MCP_NASA__ALLOW_KEY_IN_HTTP_MODE=true`. `nasa_ping` reports which key is in use and the
+remaining quota.
 
 ## Documentation
 
 `docs/` is an Open Knowledge Format (OKF v0.2) bundle built with Zensical and published at
 <https://idss-mesa.github.io/nasa-mcp/>; agents can read `docs/llms.txt` and `docs/llms-full.txt`. Start with
-`docs/getting-started/quickstart.md`. Design and decision register: `DESIGN.md`; verified upstream facts:
+`docs/getting-started/install.md`. Design and decision register: `DESIGN.md`; verified upstream facts:
 `RESEARCH.md`.
 
 ## Development

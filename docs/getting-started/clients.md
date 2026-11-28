@@ -9,7 +9,7 @@ tags:
   - http
 generated:
   by: "claude/opus-5.5"
-  at: "2026-11-27T00:00:00Z"
+  at: "2026-11-28T00:00:00Z"
 sources:
   - id: design
     resource: "DESIGN.md"
@@ -25,35 +25,68 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Connect an MCP client
 
+These examples assume the checkout is at `~/nasa-mcp` ([install](install.md)) and the key is in
+`~/.config/nasa-mcp/env` ([key setup](api-key.md)). Replace paths to match your machine. The key
+is optional: without it everything except NeoWs and InSight works normally.
+
+## The launcher: read the key at start-up
+
+Rather than copying the key into each client's configuration, start the server through `sh`,
+which sources the key file and then runs the server:
+
+```bash
+sh -c 'set -a; . "$HOME/.config/nasa-mcp/env"; set +a; exec uv run --frozen --directory "$HOME/nasa-mcp" nasa-mcp'
+```
+
+The key then lives in exactly one private file, and client configs contain no secret. If the
+file is missing the launcher fails at once. Remove the `. ...env` part to run with DEMO_KEY.
+
+GUI apps such as Claude Desktop often start with a minimal `PATH` that does not include `uv`. Use
+the absolute path that `command -v uv` prints (for example `/opt/homebrew/bin/uv` or
+`/home/you/.local/bin/uv`) in place of `uv` in the launcher.
+
 ## Claude Code (stdio)
 
 ```bash
-claude mcp add nasa -- uv run --directory /path/to/nasa-mcp nasa-mcp
+claude mcp add nasa -s user -- \
+  sh -c 'set -a; . "$HOME/.config/nasa-mcp/env"; set +a; exec uv run --frozen --directory "$HOME/nasa-mcp" nasa-mcp'
+claude mcp list            # nasa ... connected
 ```
 
-To pass your api.nasa.gov key, add `-e NASA_MCP_NASA__API_KEY=<your-api-key>` before the `--`,
-taking the value from your own secret store; never paste it into a shared or committed file.
-Add `-s user` to register the server for every project.
+`-s user` registers the server for every project; leave it out to register it for the current
+project only. Then ask Claude to "call nasa_ping": `apiKey.mode` should be `personal`.
+
+Without the launcher, `claude mcp add nasa -e NASA_MCP_NASA__API_KEY=... -- uv run --directory
+~/nasa-mcp nasa-mcp` also works, but it stores the key in plain text in Claude Code's user
+configuration.
 
 ## Claude Desktop and other stdio clients
+
+Edit the client's config file. For Claude Desktop that is
+`~/Library/Application Support/Claude/claude_desktop_config.json` on macOS:
 
 ```json
 {
   "mcpServers": {
     "nasa": {
-      "command": "uv",
-      "args": ["run", "--directory", "/path/to/nasa-mcp", "nasa-mcp"],
-      "env": {
-        "NASA_MCP_NASA__API_KEY": "<your-api-key>"
-      }
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "set -a; . \"$HOME/.config/nasa-mcp/env\"; set +a; exec /ABSOLUTE/PATH/TO/uv run --frozen --directory \"$HOME/nasa-mcp\" nasa-mcp"
+      ]
     }
   }
 }
 ```
 
-The `env` block is optional: without it the server uses DEMO_KEY, which allows only about ten
-NeoWs/InSight requests before a long block ([details](api-key.md)). All other tools work without
-a key. Keep the config file private: it holds the key in plain text.
+Restart the client after editing. A plain alternative puts the key in the `env` block
+(`"command": "/ABSOLUTE/PATH/TO/uv"`, `"args": ["run", "--directory", "/Users/you/nasa-mcp",
+"nasa-mcp"]`, `"env": {"NASA_MCP_NASA__API_KEY": "<your key>"}`). That file then holds the key in
+plain text, so keep it private.
+
+If the server does not appear, run the launcher command in a terminal: errors such as a missing
+key file or an unknown path show up there. The server's own logs go to stderr, which the client
+usually writes to its MCP log.
 
 ## Streamable HTTP
 

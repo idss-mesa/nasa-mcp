@@ -6,10 +6,13 @@ All notable changes to nasa-mcp are recorded here. The format follows
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-11-27
+## [0.1.0] - 2026-11-28
 
 ### Added
 
+- Reproducible new-machine setup in the README and docs: a pinned release tag, `uv sync --frozen` with a
+  uv-managed Python, getting and storing your own api.nasa.gov key, a client launcher that reads the key from a
+  private file, and key troubleshooting.
 - MCP 2026-07-28 server (stateless core, `mcp` 2.x low-level `Server`) with 37 tools over 16 NASA services:
   APOD, Asteroids NeoWs, DONKI, EPIC, InSight, TechTransfer, Solar System Treks, GIBS, EONET, the NASA Image and
   Video Library, JPL SSD/CNEOS, the NASA Exoplanet Archive, OSDR, SSCWeb, TechPort and the TLE API, plus

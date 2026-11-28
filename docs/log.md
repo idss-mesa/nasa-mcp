@@ -5,6 +5,10 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Directory Update Log
 
+## 2026-11-28
+
+* **Update**: [Install](getting-started/install.md) rewritten as a reproducible new-machine walkthrough (uv, pinned release tag, `uv sync --frozen` with a uv-managed Python, offline and live checks, updating). [The api.nasa.gov key](getting-started/api-key.md) now explains how to get your own key, store it per machine (private file or macOS Keychain) and troubleshoot it. [Clients](getting-started/clients.md) adds a launcher that reads the key file at start-up so client configs hold no secret.
+
 ## 2026-11-27
 
 * **Creation**: Established the nasa-mcp documentation bundle (OKF v0.2): root [index](index.md), this log, the Zensical configuration, the vendored OKF validator, the `llms.txt` generator and the post-build agent surface.
